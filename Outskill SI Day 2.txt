@@ -1,0 +1,631 @@
+# Outskill SI Day 2
+
+## Summary
+### Flow Summary
+Workshop demoed a reusable AI workflow design framework (start, inputs, steps, output, check) via three ChatGPT builds: a personalized AI newsletter, a private sales dashboard site, and a job-application portfolio plus mock interview.
+
+### Designing a Workflow
+- Start from what you explain from scratch every week before a decision, briefing or report, illustrated with deciding whether to grow a sales team.
+- Example inputs: monthly sales trend, new products or markets, cost versus revenue, pricing strategy, revenue target versus team capacity.
+- Experience-based rules form a memory layer AI cannot supply alone.
+    - Steady 3 to 6 month sales increase before adding staff
+    - Start new products with 2 to 3 people
+    - Revenue to cost of 3 to 1 justifies growth
+    - Team on track for 70% of target means plan for the other 30%
+- Inputs come from data plus tribal knowledge in people's heads; the orchestrator connects sources, adds hypotheses, and has AI map scenarios, then picks one.
+- Every workflow is framed by five parts: start (when it runs), inputs, steps, output, and a check of whether it is right.
+
+### Connected Apps, Skills and Plugins
+- Garden analogy: connected apps are the tools (spade, mower), skills are the standard operating procedures (mow strip by strip, 20% overlap).
+- In ChatGPT a plugin bundles apps and skills, e.g. Google Slides plus a presentation skill; many skills are built in.
+- Use ChatGPT work mode; demos ran on the Astra model in fast mode, though simpler models work with more feedback.
+
+### Demo 1: Personalized AI Newsletter
+- Prompt stated reader level (completely non-technical beginner), as the starting context shapes the output.
+- Steps: scan public AI news from the last 14 to 21 days, no dates shown, pick five to six headlines, New York Times style layout, short why-it-matters plus takeaways.
+- Optional constraints: no jargon, no hype, summarize in own words, link original sources, warm editorial tone.
+- First draft over-indexed on India; feedback asked for global context and a one-line key takeaway per story, which the revision added.
+- AI may stretch rules (older stories) to satisfy the user; giving corrective feedback is part of orchestrating.
+
+### Demo 2: Private Sales Dashboard Site
+- Used a public Kaggle online sales dataset read via the Google Drive connector; a live Sheet lets the dashboard refresh, unlike an uploaded file.
+- Spec: total revenue, distinct transaction count, units sold, monthly trend, filters for date, region, category applied together, empty state, reset, partial-data labels, revenue in dollars.
+- ChatGPT built it as a private, verification-protected ChatGPT site, using a 'no AI slop' skill along the way.
+- Mid-run feedback retargeted it to a chief revenue officer deciding where to expand, adding region-category comparisons and product drill-downs.
+- Give objective stopping criteria (e.g. loads within three seconds after refresh), not 'keep going until perfect', since models are objective machines.
+
+### Demo 3: Job Application and Mock Interview
+- Inputs: an OpenAI Enablement Lead Knowledge Work posting and a LinkedIn profile saved as PDF (via Resources, Save to PDF), since LinkedIn scraping is often blocked.
+- Step 1 compared the top three role requirements to the profile, listing strengths and gaps; a mismatched job description dooms the workflow.
+- Step 2 had AI ask gap-filling questions, answered by voice with Wispr Flow (e.g. Motorola Solutions compliance agent cutting turnaround from one working day to about 30 minutes).
+- Step 3 built a public personal portfolio ChatGPT site, drawing inspiration from Derek Sivers and Brittany Chiang sites.
+- Step 4 set a mock interviewer persona and rubric, sharpened via self-critique and public OpenAI personas; the sample answer scored 6 out of 10 with feedback to add a decision rule.
+
+### Porting to Gemini and Podcast Workflow
+- Same job workflow ran in one shot on Gemini, building a site in Canvas exportable to Google Sites.
+- Equivalents: Claude artifacts, Gemini Canvas, ChatGPT sites; explore tools beyond these three, e.g. Wispr Flow and a Gemini notebook tool.
+- Gemini summarized a YouTube podcast with Logan Kirkpatrick into steps and returned timestamped links, working easily since both are Google products.
+
+### Closing Advice and Program
+- Adopt an experimentation mindset: about eight of ten attempts fail, but the two that work work like magic.
+- Self-study of the roadmap could take three to five months of effort.
+- Recordings of the sessions will not be provided; a free roadmap resource file is shared instead.
+- Outskill's one-year AI orchestrator program pitched at close to 2,000 rupees per month, with four slots reopened from duplicate enrollments.
+
+### Next Steps
+- (Dileep) Share the session notes as a ChatGPT site before the session closes
+- (Fanny) Drop the roadmap resource file in the chat and share resources
+
+## Transcript
+[00:00] Dileep: To see what ChatGPT can do in today's session, and if in case you have, uh, not attended yesterday's session, you will still understand a fresh perspective of how you can orchestrate, solve problems, and design some simple workflows that you can use. So what we're going to do is: when you're trying to build a workflow, okay, how do you think about even designing a workflow, or how do you think about doing something, okay? So this is a question that I want you to think about for a minute:
+[00:35] Dileep:  what do you explain from scratch every week? Okay, what I mean is, if you're trying to do a briefing, you're trying to do some kind of reporting, you're trying to, you know, kind of, uh, get to a decision. Before that decision, before that report, before that briefing, I want you to imagine that your— whatever is happening in your brain, there is a screen in front of you.
+[01:04] Dileep:  Look at the screen of your brain and see what all you're doing over there. So let me visualize that for you so that you can understand it a little bit better.
+[01:15] Dileep:  So what I'm trying to tell is: let us assume that we are looking at a simple, say, board meeting, or we are looking at a simple— let us do a sales review meeting, okay, a simple sales review meeting where you are looking at the sales review and you want to, you know, look at some decisions you want to make. Let us say the decision you want to make is: do I increase my sales?
+[01:56] Dileep:  Okay, so the question I want to review, the question I want to do, is: do I increase my sales team? So this is a decision I want to take in the meeting, before the meeting, etc.
+[02:07] Dileep:  It doesn't matter. Now, again, you need not have worked in sales before, you need not have seen sales before, but at least common sense: what do you think are the important points you think you need to understand, important data points we need to collect before we take this decision?
+[02:26] Dileep:  Let me know on the chat. Okay, let your imagination run wild.
+[02:32] Dileep:  This is more a workshop where you even think alongside me. What are the important things that we kind of consider?
+[02:40] Dileep:  What are the background that we consider before we even take this decision? Somebody said monthly sales figures.
+[02:48] Dileep:  That's a great way. Monthly sales figures.
+[02:57] Dileep:  Okay, then whether we want to do new markets. Are we going to go into new products?
+[03:07] Dileep:  What is my cost versus revenue?
+[03:12] Dileep:  Okay, am I going to revise my pricing? What about my pricing strategy?
+[03:19] Dileep:  Is it something that I'm going to do? What is my revenue target?
+[03:24] Dileep:  So to achieve my revenue target, do I need to do this, etc. Okay, so that is the typical, you know, the entire information plus a lot of other things that I need to take care.
+[03:40] Dileep:  Now, when I'm thinking of this process, right, let us assume that over multiple review cycles you have kind of— whenever you come to this decision, you always see my monthly sales figures. You check if they are on an increasing trend.
+[04:01] Dileep:  If my monthly sales figures are on an increasing trend, that means my business is going good. That's where I can invest and increase my sales team.
+[04:10] Dileep:  It makes sense to increase my sales team when my monthly sales figures are improving.
+[04:17] Speaker 2:  So, yeah.
+[04:17] Dileep:  Okay, then, uh, if it is a decreasing trend, it doesn't make any sense.
+[04:23] Speaker 2:  So, uh—
+[04:23] Dileep:  Then whether I'm launching new products. So for that, I might require a new skill altogether. For example, I have been always selling direct to consumer.
+[04:34] Dileep:  Now I'm tapping companies also to sell my products. So if I'm tapping companies to sell my products, then definitely I would, you know, require a specialized skill set.
+[04:46] Dileep:  So on a skill set level, I might need to expand my team. I have a revenue target.
+[04:52] Dileep:  With my current projection, with my understanding of what my teams can do, I can reach a particular level, so therefore I need to expand. Then what is the cost of my sales team versus the revenue they are making?
+[05:08] Dileep:  If there is a healthy ratio, then I can expand. Okay, I can think through multiple permutations and combinations, but this is a good starting point where I can look at monthly sales figures of an increasing trend, I can look at the new product that I have a new skill, I can look at cost versus revenue, I can look at revenue target versus the, you know, my current team, how much we can achieve.
+[05:32] Dileep:  Each one will tell me different things. Okay, so now I'm not even touching AI, by the way.
+[05:40] Dileep:  Okay, this is basic thing. Now I will say some rules at my head based on my experience.
+[05:46] Dileep:  If my monthly sales figures— I cannot say, okay, last month I increased sales, wow, awesome, let us double the sales team. That will be suicide.
+[05:55] Dileep:  Okay, what you need to do is, you need to see if there is a steady trend of increase. So if you say, okay, last 6 months I have been increasing, yes, I can double my— or I can add more sales team.
+[06:09] Dileep:  Or last 3 months I have been increasing and I'm confident, then I can do this. So as you take multiple decisions at multiple levels, this becomes like a collective memory layer that helps you take these decisions.
+[06:24] Dileep:  So let us assume that based on your experience, you know, 6 months steady increase, time to improve your sales team. New product has launched.
+[06:35] Dileep:  Okay, for the new product launch, initially you go with only 2 to 3 people and they are picking up, then you kind of increase. Cost versus revenue.
+[06:45] Dileep:  You know that when you are revenue, that your sales person is making versus cost, if it is 3 to 1, then you know that you can increase your sales team. You have a revenue target.
+[06:57] Dileep:  Currently your sales team will hit 70% of your revenue target. For the 30%, I need to plan ahead and increase my sales team.
+[07:07] Dileep:  Okay, very simplistic version. As I go deeper, there are further rules that I come.
+[07:13] Dileep:  Now, what AI can do very well is: what are your monthly sales figures AI can read?
+[07:22] Dileep:  Okay, I am about to launch a new product. Okay, and this is the features of the product AI can understand.
+[07:30] Dileep:  That, okay, this is the features of the product and all that. If you give a spreadsheet of your team salaries versus the revenue you are making, AI can understand even this ratio.
+[07:42] Dileep:  AI can read this ratio. Revenue target and your current sales team, what they are trending, AI can understand.
+[07:53] Dileep:  So AI can read all of this stuff together, but when you kind of try to build this storyline, build this process, so these parts AI can read, these parts you have to give input. So as an AI orchestrator, your job is, you will actually, you know, connect different sources, allow AI to read those sources, then give it that particular background knowledge so that you can run this workflow.
+[08:21] Dileep:  Here the workflow is: give me supporting evidence whether I should increase my sales team or not. For this, here are the inputs.
+[08:30] Dileep:  These are my particular hypotheses. Map me different scenarios.
+[08:37] Dileep:  Okay, because what could happen is, this could be yes, this could be no, this could be yes, this could be no, and there can be multiple permutations and combinations. All you require is different scenarios.
+[08:51] Dileep:  AI will produce all those scenarios. Then you have to decide which scenario you wish to go for.
+[08:57] Dileep:  So what I wanted to say is, when you build the workflow, as an orchestrator, this is the inputs that you try to provide, which is from your domain expertise. So in case you are wondering, you know what, I have so many years of experience versus other people who are new, both of us are starting on the same starting line with AI.
+[09:20] Dileep:  The difference is this left-hand side, this information, this knowledge that you can attach AI to, help AI map different scenarios. And once AI maps different scenarios, AI, you can help AI choose what is the right thing.
+[09:38] Dileep:  So today in the session, we will, uh, first what I'll do is I will show you how to run, and then I will reverse synthesize and try to help you understand what we have done a little bit and how, as you become an AI orchestrator, the gaps you can fill. Okay, everybody clear so far?
+[09:56] Dileep:  Did you understand what I'm trying to say? Do you understand the direction where we are going?
+[10:02] Dileep:  Okay, as an AI orchestrator, we are trying to go step by step and trying to look at various, various workflows overall. And as my assistant for this entire process, I am choosing ChatGPT.
+[10:18] Dileep:  Why? Just because you have seen Claude in detail.
+[10:21] Dileep:  Even if you have not seen Claude in detail, today you will see ChatGPT, a new player in the mix, or an existing player, how they can become this orchestrator assistant for us. So in a way, it is like you have this chief of staff AI, ChatGPT, who is going to orchestrate the rest of the things.
+[10:49] Dileep:  So that is what it means by what do you explain from scratch every week. So whenever there's a decision, there's a briefing, there's a report that you're trying to do, how, what are the inputs that are coming in?
+[11:00] Dileep:  And inputs are two places. One is the data that is present.
+[11:05] Dileep:  Second is the tribal information, as I call, which is present in the minds of other people. Combine both, and that's where you are an orchestrator.
+[11:17] Dileep:  So whenever somebody wants to design a workflow, how do you design the workflow? How do you make it start?
+[11:26] Dileep:  When do you do this job? When does this come up?
+[11:29] Dileep:  Inputs. What are the inputs you need to provide?
+[11:32] Dileep:  Steps. What are the steps to follow?
+[11:35] Dileep:  Output. What is the output you are requiring?
+[11:37] Dileep:  And how do you check whether it is right or wrong? So the start, the inputs, the steps, the output, and the check, that is what we are going to look at in every kind of scenario, in every kind of workflow that we are going to use.
+[11:54] Dileep:  Okay, so to do this, some of the tools you will require would be a connected app, okay, and you have something called a skill as well as a plugin. Okay, so how do you think about skill, plugin, connected app, etc.?
+[12:11] Dileep:  A brief recap so that if you have missed it, you will still understand. So let us assume that you are tending to your garden.
+[12:20] Dileep:  Okay, unfortunately, current days, gardens have become very scarce, but let us assume that there is a garden that you would love to tend to. Okay, and when you want to tend to the garden, there are two things you will require.
+[12:34] Dileep:  One is, you need the tools like spade, pickaxe, some kind of a cutter to trim the, you know, bushes, etc., a lawn mower or anything, so to kind of trim your lawn.
+[12:57] Dileep:  These are the typical tools you would require. Okay, now along with the tools, you need some specific, you know, standard operating procedures.
+[13:07] Dileep:  Okay, for example, if you are kind of looking at lawn mowing, you will say lawn has to be not less than 2 inches. So 2 inches only has to be the length.
+[13:22] Dileep:  Remove all weeds in the lawn.
+[13:27] Dileep:  Okay, do it strip by strip. So don't randomly take the lawn mower like a game and just do whatever you want.
+[13:37] Dileep:  Start from the left. Do it strip by strip so that it is done in a systematic manner.
+[13:41] Dileep:  And when you are taking the second strip, try to overlap at least 20% with the first strip so that anything left on the sides can be taken as a trim. Then you also ensure that there are any stones.
+[13:57] Dileep:  You remove the stones. So you have a particular process regarding how to tend to the garden.
+[14:03] Dileep:  In fact, if it is your garden and suppose you have preferences that I want roses more, then you kind of say more rose plants. How do you tend to the roses?
+[14:13] Dileep:  What are the steps to tend to the roses? No fertilizers, only organic manure to be provided as an input, etc., etc.
+[14:23] Dileep:  So the tools that you provide, those are the connected apps.
+[14:30] Dileep:  And the processes that you follow, that is your skills.
+[14:37] Dileep:  So you have apps and you have skills that you can consider. And these are the typical things required for any AI orchestration.
+[14:46] Dileep:  You need the apps, you need the skills so that you can do the orchestration. So if I am, say, accessing a Google Drive, that means I am looking at a Google Drive for some kind of a tool to get the data.
+[15:02] Dileep:  And if I say I need something like this, their skills will be used. So we will see how it is doing the work, where it is happening.
+[15:11] Dileep:  But this is the basic understanding of apps and skills. And what ChatGPT does is, when you have a few apps and the skills together, that becomes a plugin.
+[15:23] Dileep:  And in ChatGPT, they call it plugins, which is like a combination of app and the skills together. So suppose you are trying to create a presentation.
+[15:34] Dileep:  You can connect to Google Slides. Plus there is a presentation skill which will come in, which will create that presentation for you.
+[15:41] Dileep:  These are inbuilt in ChatGPT, which you can use it off the shelf, just like there are some inbuilt skills in Claude. Okay, so when you are doing a work, you should be very clear what are the tools you require and what are the skills you require.
+[15:57] Dileep:  Okay, so now we will get into this. So before that, thumbs up if you have understood basic the tools, the apps, and the skills, so that now when we go into the workflows, you will be able to understand each of it very clearly.
+[16:14] Dileep:  Okay, great. So basically, you have the connected app, you have the skill, the tool like a drive, you have the instructions for the work you repeat.
+[16:25] Dileep:  Suppose for your house, my house gardening plugin, that will consist of tools that the gardener can access, skills, or the standard operating procedures of how they need to tend to your garden. So as a package, you can give it to your gardener, who is your ChatGPT, who will tend to your garden.
+[16:43] Dileep:  Similarly, for your work, you can say, these are the apps I give, these are the things you need to do, and I can give the plugin. In today's session, I will not focus too much on the combination part, but I'll show you for a typical work how you can do some basic orchestration.
+[17:01] Dileep:  Okay, so the first thing what we will do is, we will try to, as the first use case, build a personalized newsletter for us. A personalized newsletter.
+[17:14] Dileep:  Why? Daily I want to learn something.
+[17:17] Dileep:  Okay, and I don't want to learn everything. Maybe on a weekly level, I want to understand and I want to learn about AI.
+[17:26] Dileep:  Okay, there is a lot of AI stuff that is coming in. But the problem is, on a daily level, if I keep learning, daily there are so many things happening that I would be confused.
+[17:39] Dileep:  Okay, because suddenly one day they will say Gemini beats Claude, Claude beats ChatGPT, ChatGPT beats Gemini. This came, that came, confusion.
+[17:49] Dileep:  I want a clear newsletter cutting through the hype, telling me things as it is, which is well researched. And I don't want to put a timeline.
+[17:59] Dileep:  I will go on a recency level, but I would not go too much into the timeline level with respect to this. Okay, so when I want to create this kind of a newsletter, right, there is some things you need to understand.
+[18:13] Dileep:  So now we will go to the newsletter demo. I will build this personalized newsletter step by step.
+[18:18] Dileep:  So the way I will do it is, first I will start, give the prompt, let it build, and as it is building, we will synthesize back the process and see what is happening. Clear, everybody?
+[18:30] Dileep:  Are we good? Are we following the process?
+[18:33] Dileep:  Okay, so now let us go to our friend ChatGPT. Okay, so in ChatGPT, again, the ChatGPT is testing out different UIs.
+[18:45] Dileep:  So sometimes when you are seeing this right now, on your end, when you check the UI, it could be slightly different because ChatGPT, they keep shipping things very soon, and therefore sometimes you might see a different UI, a different look and feel. But directionally, what I want to tell is, here, if you see, there is this thing called work mode and chat mode.
+[19:10] Dileep:  Okay, by default, stay in work mode for ChatGPT. Hundred features in ChatGPT.
+[19:16] Dileep:  But what I'm going to do is, instead of overwhelming you with the hundred features, today I will show you those five, six features which are good to get started with. And I'll also tell you, if you want to go deeper, what is the process.
+[19:30] Dileep:  So we will definitely share the roadmap with you. So we go to work mode.
+[19:36] Dileep:  Okay, and today what I'm going to do is, I will stay in Astra all through. Okay, so I'm going to use Astra and I will use the fast mode.
+[19:48] Dileep:  So here I'm using the quicker mode so that we can see the outputs slightly faster. Okay, so we are going to do this.
+[19:57] Dileep:  So number one, we will try to build out the personalized newsletter. Okay, so we will try to build out our personalized newsletter.
+[20:06] Dileep:  Now for the personalized newsletter, right, what we need to do is, I want ChatGPT to search the internet. Now for that, it already has a web research and other tools which are connected.
+[20:21] Dileep:  So web research is auto-connected. Even if you don't connect, it is available.
+[20:26] Dileep:  It can search the internet for different sources and can give you some information. And then I will also kind of, you know, look at a skill which is a research skill.
+[20:39] Dileep:  Right, so if you look at plugins, if you go to plugins, you can see, if you go here, there is plugins and there is skills. So skills, if I search for research, there is a skill.
+[20:54] Dileep:  I think it's not showing up, but there is definitely a skill for research. Right now, it is only showing skills that I have, but there are internal skills which are not showing up, which is very well used for research.
+[21:07] Dileep:  Okay, then I have any kind of research, if you see, I have multiple such research things that are available.
+[21:17] Dileep:  For my sake, I use the web research. That is more than sufficient.
+[21:21] Dileep:  You want to attach any research, you just click on plus, it will get attached to your plugin. Sometimes you might need to log in for that research, but for now, it is more or less sufficient.
+[21:35] Dileep:  So we will use the web research mostly, so you don't require anything else. I am using Astra, but in your end, if you are on the free model, you can use whichever ones.
+[21:46] Dileep:  ChatGPT, sometimes, again, it is differing overall. For some free, the amount of things you can see is restricted.
+[21:53] Dileep:  On the paid only, you can see a little bit more. I want to show you the gamut of everything.
+[21:58] Dileep:  That's why I am going to go into paid also. Okay, so now I will define my personalized newsletter.
+[22:06] Dileep:  So where do I start? Okay, so I will start with, you know, saying that, okay, what is it that I want to do?
+[22:14] Dileep:  Okay, so what I want. So first I will do that.
+[22:16] Dileep:  So I'll build it step by step. And for this, what I'll do is, I will use Whispr Flow.
+[22:21] Dileep:  Okay, I'm using Whispr Flow to dictate my prompt so that you can see the prompt getting built. And as you see the prompt getting built, you will see exactly what is happening over here.
+[22:33] Dileep:  So I will think of the start.
+[22:38] Dileep:  I want to get a personalized newsletter built for me. And this personalized newsletter is something that is going to teach me AI.
+[22:50] Dileep:  Okay, so I say that this is the personalized newsletter. So starting point, I want it to teach me AI.
+[22:57] Dileep:  So in the starting point, you need to even put the level of AI you are at. So I can say something.
+[23:05] Dileep:  I am a completely non-technical person getting to, just getting started to learn with AI. So when you provide this kind of thing that I am a completely non-technical person getting started to learn with AI, so the thing it produces will kind of match that also.
+[23:24] Dileep:  Okay, so therefore, this is an important input. Now we can think of the process and step by step and the constraints that are there.
+[23:34] Dileep:  Okay, the process, the step by step, and the constraint. Go through the latest AI news over the last 14 to 21 days.
+[23:45] Dileep:  I don't want to see any kind of dates in the newsletter because dates will give me bias of recency. Go through the last 14 days.
+[23:56] Dileep:  Go through all the public sources, like different sources that you can access to. And then with the sources, filter me like five, six headlines of the major headlines and information like a proper web newsletter.
+[24:15] Dileep:  You can use New York Times as a reference of how I want my newsletter to be laid. And then it should have the AI news headline and give it to me in short, four, five lines, the brief why what is the news and how it helps me as a non-technical person and some bullet points that I can take away while learning it.
+[24:40] Dileep:  So I said last 14 to 21 days. I don't want to see any kind of dates.
+[24:45] Dileep:  Go through all the public sources you can access. With the sources, filter me five to six headlines like a proper newsletter.
+[24:52] Dileep:  Use New York Times as a reference of how I want my newsletter to be laid. I have the AI news headline.
+[25:01] Dileep:  Okay, some bullet points that I can take while learning it. Now, any constraints I can mention.
+[25:10] Dileep:  Keep away from jargon. I don't want any kind of jargon overall.
+[25:15] Dileep:  Stay away from hype. I don't want hype overall.
+[25:19] Dileep:  Cut through the hype. Tell me as it is, as a curious AI learner, what is important to me and lay it down for me.
+[25:28] Dileep:  So when you summarize something, summarize the sources in your own words in a very simple manner. Try to link back to the original issue so that I can check back the citation and see what is happening.
+[25:43] Dileep:  Try to keep it like a clean editorial style with, you know, it should feel warm to me overall. Okay, so whatever I have done currently, that is more like, you know, that is something like additional constraints.
+[26:02] Dileep:  These are optional. Okay, this depends upon your style.
+[26:06] Dileep:  So what is thing is, what you want, the start part is very important. What is the things that you want to do is very important.
+[26:13] Dileep:  And then the constraints based on what you require, you can produce.
+[26:20] Dileep:  Okay, so let us now kind of reverse engineer, synthesize what we have been doing so far for our personalized newsletter workflow. So for the personalized newsletter, the main thing was, okay, what do you actually want?
+[26:44] Dileep:  Okay, so what we want is a personalized newsletter. In the personalized newsletter, I went deep into the steps.
+[26:53] Dileep:  So in these steps, I tried to define the process so that AI can think through that process. And in my steps, the process that I mentioned was, you know, go through public sources.
+[27:07] Dileep:  Public available information is fine enough for me. And I said, you know, one important thing is, I want only five to six headlines.
+[27:17] Dileep:  I said basic five to six headlines. I don't want a cluttered newsletter.
+[27:22] Dileep:  Then I said, go back 14 to 21 days. Okay, so it could go back into 14, 21 days, etc.
+[27:31] Dileep:  And it could even go a little more behind. So when I said 14 to 21 days, what I have observed AI do is, by the time you kind of see this overall and you see the output, sometimes it will even go further because something which has been every very old also, if it has been referred in the last 14 to 21 days, it will get picked up.
+[27:52] Dileep:  Or if it thinks it is important to me, it kind of, you know, it does, it sometimes breaks the rules just to be sure that, you know, you are satisfied with the output. Okay, so 14, 21 days, I said no dates, no bias, etc.
+[28:12] Dileep:  Then I also said, you know, New York Times style. Now, when you say I want a different style, you can apply the different style for the look and feel of your website.
+[28:23] Dileep:  Then I kind of went into constraints, more constraints.
+[28:31] Dileep:  Okay, and in the constraints, I mentioned things like, you know, it should be jargon free. Don't have jargons as part of this thing.
+[28:43] Dileep:  Keep it simple. And one key thing, when you are doing the starting, tell your, explain your scenario very well.
+[28:53] Dileep:  As in, you are a starter, you are a professional, you are experienced, you are getting started with AI. All of that becomes very, very important.
+[29:04] Dileep:  Okay, thumbs up if you are clear with the understanding of how we have structured everything. So this is the way you have to structure when you build a simple workflow and ask AI to do that.
+[29:15] Dileep:  Everybody clear? Thumbs up.
+[29:17] Dileep:  Let me know on the chat. Are you clear with how we are building this personalized newsletter?
+[29:23] Dileep:  So that once you know that you are, how you are building this personalized newsletter, when you give the prompt, then AI as an orchestrator assistant will do the complete orchestration and build it out for you. All right, so that becomes very, very important.
+[29:40] Dileep:  Great. Awesome.
+[29:43] Dileep:  Let us now see what is happening. So the AI reader, your personal newsletter.
+[29:50] Dileep:  So let us try to see this AI reader, personal newsletter overall. There you go.
+[30:00] Dileep:  Personal edition for Dilip, the AI reader. Learning.
+[30:04] Dileep:  When students hand the work to AI, learning can suffer. So there is a Stanford research review which has happened, which has kind of come.
+[30:12] Dileep:  So try asking things like, how can AI recognize the face in a photo? Give me one example, then ask me to explain it back.
+[30:22] Dileep:  Google is making Gemini's Task Helper free in India. So Google is rolling out some features.
+[30:31] Dileep:  In Bengaluru, visitors tried AI that listens and translates, something which is interesting. Adobe Firefly lets you change the light in a photo.
+[30:42] Dileep:  ChatGPT can help you with checkout. You can kind of approve the payment, etc.
+[30:47] Dileep:  And you have the original connections that we can do. All right, so we have now gotten the basic version of the newsletter.
+[30:59] Dileep:  Okay, the basic version of the newsletter is there. Drop a, you know, drop a thumbs up if you love this output.
+[31:10] Dileep:  Okay, basic output. I just gave the basic instructions like a workflow and look at this output of a personal edition that it has built for us.
+[31:20] Dileep:  Now, if I want to give some feedback, okay, so I want to give some feedback. You can kind of look at the feedback and work through that.
+[31:34] Dileep:  You have kind of added more Indian context. I was looking more for a global context which is relevant to India also.
+[31:43] Dileep:  So can you recheck the sources and produce that version of the newsletter? Another part missing is a key takeaway.
+[31:53] Dileep:  So I like the takeaway at the side, but also a key takeaway for me as a user of AI, which is something the one-line sentence takeaway that I can take away from reading this entire newsletter.
+[32:10] Dileep:  So it's from reading the news snippet.
+[32:18] Dileep:  So I can give it feedback. So this is very important.
+[32:23] Dileep:  An orchestrator should also, you know, kind of be able to give feedback to the instruments or your head instrument who is kind of coordinating with other instruments. Okay, you need to tell, reduce the bass a little bit.
+[32:38] Dileep:  Okay, or, you know, you are doing too much improvisation and going off the rails. Stick to the script that I have given.
+[32:47] Dileep:  Sometimes AI acts like, you know, it feels very inventive and it will go and try to improvise so much that what you tell and what it does, it is there like a 180 degrees. So then you have to say, hey, reorient a little bit.
+[33:02] Dileep:  Come back, come back, hold back. Right, that's also part of your job as an AI orchestrator.
+[33:09] Dileep:  So now it is going to look at the original sources. It will add that one sentence to each story that answers what can I take away, etc. and all that.
+[33:19] Dileep:  So one thing that you can see here is when you open it up, okay, you can see what all the different things it has done. So here, if you see, it said recent coverage across original sources, date-free web edition.
+[33:35] Dileep:  I found five stories that teach different skills from checking what you learned to spotting what changed to an edited photo, etc. And then I have also checked which features are rolling out in India.
+[33:47] Dileep:  So I have not said India specifically. This is where it improvised.
+[33:52] Dileep:  Now, either upfront I should say more global outlook, but in case when you look at the output, you feel you have missed something, you will need to provide that information at the backend so that you are able to give that entire piece of information. Okay, now it is saying global edition.
+[34:11] Dileep:  Let us see.
+[34:20] Dileep:  There you go. Personal edition, AI reader, trust.
+[34:24] Dileep:  ChatGPT's got climate facts right, but change their answers when challenged. Okay, if a chatbot changes key takeaway.
+[34:31] Dileep:  If a chatbot changes its answer after you push back, check which version the evidence supports. Great takeaway for me.
+[34:40] Dileep:  Instead of just getting seeing, okay, what it is, I have this one-line takeaway which kind of reinforces what it says and try asking is available. Stanford finds a difference between studying with AI and letting it do the work.
+[34:52] Dileep:  Key takeaway to see what you learned, close the chat and try a fresh example on your own. Then Gemini expands free access to Gemini's background tasks.
+[35:03] Dileep:  When you hand AI a task, tell it what a good result looks like and where to stop. Then Claude can draft a plan while the meeting is ongoing.
+[35:13] Dileep:  Ask everyone to check the AI's list of decisions while the people who made them are still there. Then Adobe asks, adds tools for small fixes.
+[35:23] Dileep:  Ask for one photo edited at a time so you can see exactly what changed. So you not only have a news, okay, but also you have a key takeaway which tells you an actionable insight that you can take away when you are doing your AI work or you are doing your AI learning, etc. through and through.
+[35:43] Dileep:  Drop a heart if you find this to be mind-blowing.
+[35:49] Dileep:  Okay, so you see, as an, as I explain what is required, it has been able to do this.
+[36:02] Dileep:  So internally, two things happened. One thing is it used the connector of web research to do the web research and get me all the information.
+[36:11] Dileep:  And then internally, it checked on how I should design this entire newsletter and an invisible skill which designed this newsletter was used. And both of them came together for me to accomplish this workflow.
+[36:26] Dileep:  All right, let me know on the chat. Is it good?
+[36:31] Dileep:  Helpful? Are we good to go?
+[36:33] Dileep:  Shall we proceed to the next workflow? Yes.
+[36:41] Dileep:  Awesome, awesome, awesome. Let's go, let's go, let's go.
+[36:45] Dileep:  So now what we will do is we will now go to the next workflow and we will try to see this. Now we will slightly change things a little bit and I'll explain to you what I mean as we go along.
+[36:58] Dileep:  Okay, so till now we have here what we did is the way we thought this workflow is like a newsroom editor. Like I have all this news that is floating outside.
+[37:09] Dileep:  As an editor, I thought about what are the news I want to see, how I would like to see it so that I can take the right judgment. So this is a newsroom editor workflow which we have orchestrated with ChatGPT.
+[37:23] Dileep:  Okay, we have just seen this entire demo. Now, the next demo that we are going to look at is a data analysis demo.
+[37:30] Dileep:  Okay, so for this, what we will do is I have this sales, online sales data. Okay, it's a public dataset available on Kaggle.
+[37:41] Dileep:  So this is the data with the transaction ID, the date, the product category, product name, how many units sold, unit price in dollars, total revenue, region, and the payment method. Okay, I have this entire online sales dataset which is available.
+[37:57] Dileep:  Okay, so now I will use the connector of Google Drive. So I have connected Google Drive.
+[38:04] Dileep:  As I mentioned, how you connect Google Drive, go into the plugins of ChatGPT, search for Google Drive, and you will have to log into your Google Drive account so that you can connect ChatGPT to Google Drive. Then it can, ChatGPT can read files on your Google Drive.
+[38:20] Dileep:  So I'll copy this link and I will start a new chat right now.
+[38:29] Dileep:  Okay, so this is the file which I'm providing. I'll say, read this file.
+[38:36] Dileep:  This is the online sales dataset. So I have provided read this file as an online sales dataset.
+[38:49] Dileep:  Now is what I will go ahead.
+[38:54] Dileep:  Go through this file, do the analysis, and build me a full one-page private sales dashboard website using these dataset rows which is visible. Use only the online sales data transaction tab.
+[39:11] Dileep:  Ignore all other tabs. Show the total revenue overall along with the distinct count of the transaction ID, the sum of units sold.
+[39:21] Dileep:  Add a monthly revenue trend and filter for the date range, region, and product category. Apply all selected filters together to every metric and every trend.
+[39:34] Dileep:  Show a clean, clear empty slate and two zero totals if no rows match. Also add a reset that can restore the entire view.
+[39:47] Dileep:  Wherever there is a partial data, label it as partial. Use the currency neutral label revenue and express the revenue in dollars so that it is clear.
+[40:01] Dileep:  Try to use this data in such a way that the way I want to look at it is I want this entire dashboard with the filters.
+[40:14] Dileep:  And once I am okay with this, I will need to send it to my sales head to drive some decisions.
+[40:24] Dileep:  So all I'm saying is go through this file, do the analysis, build me a one-page sales dashboard website. Okay, so I'm saying build me a website.
+[40:33] Dileep:  So ChatGPT, just like you have artifacts in Claude, ChatGPT, you can build something called sites. You are building the sites over here.
+[40:43] Dileep:  So first, let me give it the input. Okay, similarly, let us break down what all we have done for the sales dashboard.
+[40:54] Dileep:  So you have the sales dashboard. Sales dashboard, first thing is you needed the input data is where you start.
+[41:03] Dileep:  Input data present on Google Drive. So connect Google Drive to ChatGPT.
+[41:17] Dileep:  Now you might ask me if I'm unable to connect the Google Drive to ChatGPT, what should I do? At that point in time, you can say, okay, you can even upload the offline file.
+[41:28] Dileep:  But the problem is, suppose later on if you refresh your data, you will not be able to refresh your dashboard in this particular method. Your Google Sheet gets updated.
+[41:39] Dileep:  You can have a simple refresh of your dashboard also. Then the steps, what you saw, I said clearly, metrics I want to see, filters I want to see, trends I want to see.
+[41:56] Dileep:  Okay, so I said metrics I want to see, filters I want to see, trends I want to see. And I also said reset.
+[42:06] Dileep:  Okay, now if you are able to observe, the key part of an AI orchestrator here is to have clarity of what I want and give directions to AI to accomplish what is needed. So you are the person giving directions and that is what an AI orchestrator typically has to do where you give directions overall.
+[42:28] Dileep:  Okay, so as you are providing directions to AI, AI is going to pick up those directions and try to work with the same. So I have the metrics, I have the filters, I have the various trends.
+[42:41] Dileep:  I also said set up a reset so that any filter I apply, I should be able to reset it back. And this entire sales dashboard I want to see.
+[42:51] Dileep:  So later on, the idea is once I build this dashboard, I should be able to share it with others. Okay, that is the idea.
+[43:02] Dileep:  Okay, so it is doing this. And if you see here, it is building the dashboard.
+[43:07] Dileep:  So some skills it is building. So one of the skills it has picked up is trying to remove AI slop.
+[43:13] Dileep:  So there is a skill which helps you to remove AI slop. Okay, you can Google for it.
+[43:18] Dileep:  It's called no AI slop. That kind of ensures that your output from AI is completely free from all the AI slop references.
+[43:30] Dileep:  So that skill is added over here and it is using that skill and trying to build this out.
+[43:41] Dileep:  Okay, so it is building the date filter thing. Now it is going to open the preview.
+[43:46] Dileep:  It is filling the date builder summary app, etc. Right, so if you look at this, all the steps, it is building step after step after step.
+[43:55] Dileep:  As a beginner in AI, take this habit of looking at the steps that AI is doing so that you are able to, you know, see the outputs and understand very clearly how you can go ahead and do that.
+[44:26] Dileep:  By the way, here for demonstration, I'm using Astra, but overall, even the simpler model can do this decently. Okay, but still, because I wanted to kind of show you the most powerful model, how it is working in my arsenal, I'm doing this so that my first outputs itself are polished.
+[44:45] Dileep:  Other models will get decent outputs. You just have to give more feedback.
+[44:50] Dileep:  Okay, and if you look at this, it is building my updated online sales dashboard. So it is building a site of this entire dashboard.
+[45:00] Dileep:  Okay, so it has built this site and the deployment is in progress. So it is going to open the published private dashboard for me.
+[45:13] Dileep:  This means if I share this link with you as is or my link gets leaked, right, my private sales will not get used anywhere else. So if I kind of open it, so you see Dilip online sales review overall.
+[45:29] Dileep:  So here it is asking me for a verification code. So let me check the verification code over here.
+[45:40] Dileep:  Right, I'll check the verification code on my mobile.
+[45:52] Dileep:  Okay.
+[46:01] Dileep:  There you go. So it has given me this site saying sales workspace, online sales, total revenue.
+[46:10] Dileep:  Now here I can set up any kind of filter. So suppose I want to do it till, say, July 31st, I can set it up.
+[46:20] Dileep:  Region wise, I will say only North America. I can do this.
+[46:24] Dileep:  Product category, I'm looking at electronics. I can look at it and I have the chart here.
+[46:31] Dileep:  I can have the table here, whichever view I want, I can toggle. Okay, so this gives me like the basic filter overall that is there.
+[46:41] Dileep:  And there should be a reset here. I can reset the filter so I can see the typical filters overall.
+[46:50] Dileep:  So decent work over here. Now, because I am the person who built this site, I can explain anything else overall in types of here.
+[47:02] Dileep:  So I will say the first part is good, decent, I like it. But I want even more richer graphs and everything below so that the person who is going to look at this dataset will actually, you know, kind of get further deeper insights.
+[47:25] Dileep:  Now, in that case, if you feel there is, it cannot apply filters over there, so you can kind of add a divider and put the other information below.
+[47:45] Dileep:  So when I provide that information, so it is now trying to make those changes. So you see there, I said this thing.
+[47:54] Dileep:  So now I will enter.
+[47:58] Dileep:  Okay, the same part, right, it converted it into a prompt, put me inside ChatGPT, and I can provide that feedback right here. Now, the best part which I like about this as I'm building is if I have some ideas as ChatGPT is working, I can provide those ideas in between itself.
+[48:19] Dileep:  So as I get some ideas, I can provide some direction midway itself. For example, make this dashboard tailored to the chief revenue officer or my head of revenue or head of business so that they get the business snapshot and they're able to deep dive into the business on any part they want.
+[48:41] Dileep:  They can go through even further. So the main decision that I want to help this person is where should we expand and in what category.
+[48:50] Dileep:  So with that, can you redesign the dashboard and add further elements.
+[48:57] Dileep:  So what I've done is as my thing is working, I'm giving this input and this input will get attached to the previous prompt and it will take it there. So it will make the expansion the central decision, compare region, category pairs, units, and recent sales movement.
+[49:14] Dileep:  Let the CRO drill into products and transactions, distinguish a pair with recorded sales from one the dataset has never observed, etc., etc. Okay, so if you see here, I have given one level of feedback, but as it is working, I thought, okay, why can't I give some more information.
+[49:34] Dileep:  So I am doing this. Now it is designing the expansion panel and doing this.
+[49:39] Dileep:  So this is what an orchestrator does. Okay, so I am not just saying, okay, build the dashboard, do the analysis in that particular manner, but I'm also kind of hinging like, you know what, tailor it to this person, make these changes, etc.
+[49:55] Dileep:  So in a way, right, you need to develop this judgment and taste of working with AI. So you should be able to look at what is good.
+[50:08] Dileep:  If you are missing the part of what is good, at that point in time, you will always get stuck in this loop wherein you are telling multiple instructions without an end in sight. Because perfection is a never-ending journey.
+[50:24] Dileep:  You say, I will keep on. So let us assume you say to AI, keep on going until it is perfect.
+[50:30] Dileep:  You can imagine AI getting into an infinite loop because who defines perfection? Instead, you can instead of saying, keep until perfect, say things like if you are, say, doing some kind of, you know, content, if you are saying, okay, I want a dashboard, you can say, keep going and building the dashboard until unless the dashboard loads quickly after refresh in three seconds.
+[51:01] Dileep:  So when you say three seconds, you're giving a perfect goal. So AI can reach the goal and stop.
+[51:06] Dileep:  Okay, you cannot say, make the dashboard load fast. That is another thing you need to understand.
+[51:13] Dileep:  You need to know what is judgment, what is taste, and you have to very clearly, objectively specify. See, end of the day, the trick is any AI model you are working with is a mathematical machine at the end of the day.
+[51:29] Dileep:  Just because we see it doing so many things, right, we forget that fact. We think it's a living breathing assistant.
+[51:36] Dileep:  It's a mathematical machine. Mathematical machines are not subjective.
+[51:41] Dileep:  They are objective. So the more objective you are, the more clear you are, you get better output.
+[51:51] Dileep:  Thumbs up if this point is clear. Okay, this is one of the important things when you kind of go into building an AI orchestrator.
+[52:02] Dileep:  So you should be able to delegate tasks very well. Okay, you should be able to give feedback very well.
+[52:16] Dileep:  So you will see how a dashboard evolves with this. So earlier dashboard looked like this, which is the simple dashboard with all the filters, etc.
+[52:27] Dileep:  And if you see here, this simple dashboard gave us, seeded us new ideas for us to pick it forward from here. So that seeding helps us to go for further new ideas, which I am going to use and add those elements later on.
+[52:43] Dileep:  Having that little experimental mindset of, okay, let us try this, let us try that. See, AI can give you multiple outputs.
+[52:51] Dileep:  Choosing which output works from you is where your job lies.
+[52:59] Dileep:  Okay, so it is saying, open the updated dashboard. Look at this.
+[53:06] Dileep:  Okay, even more detailed thing. So I have the filters which are there.
+[53:12] Dileep:  The main things are available. Now, expansion review.
+[53:17] Dileep:  Where to test expansion? Clothing in Asia or this thing.
+[53:21] Dileep:  So I can say, compare markets. I can go into the market comparisons overall.
+[53:26] Dileep:  I can go into the monthly revenue. What moved the revenue?
+[53:30] Dileep:  What are the volume and value by category? Product and transaction details, what are available, etc.
+[53:37] Dileep:  I can see. So if I say, clothing in Asia, explore the sales, I can see that particular thing.
+[53:44] Dileep:  So if I want to find a product, I can search the product. I can go back to the market comparison overall of region versus category on revenue.
+[53:53] Dileep:  Here I can compare on revenue. If I want to compare on revenue per transaction, I can see wherever required all that.
+[54:00] Dileep:  But on revenue, if I wanted to see, I can kind of show that which categories, what is happening. I can compare that very well.
+[54:10] Dileep:  Okay, so if I say I want to exclude August and I want to keep it till July 31st. So till July 31st, whatever is happening, I can see the trends overall here.
+[54:22] Dileep:  So everything around is kind of looking at, you know, all of that. So I can kind of see the trends overall.
+[54:32] Dileep:  Okay, drop a love on the reactions if you loved how we have taken a simple sales dashboard and elevated it with feedback and trying to tell what is it that we are looking for and we are able to build something living and breathing. And by the way, this is a site.
+[54:52] Dileep:  You can look at it. It is calling it Dilip online sales review.dilipkari.chatgpt.site.
+[55:00] Dileep:  So this is a living breathing site that people can see. In fact, if you stick till the end of the session, the entire notes of today's session, I'm going to provide it like a website of a ChatGPT site that I have made.
+[55:16] Dileep:  I will make, right, and I will share it right with you. Okay, but for that, stay till the end of the session.
+[55:23] Dileep:  Before we close the session, I will provide that to you. So stick around.
+[55:28] Dileep:  All right, folks, how are we doing so far? Are we good?
+[55:32] Dileep:  Are we understanding? Are we looking at the process and understanding the directions of how you go step by step?
+[55:39] Dileep:  Right, now shall we go to the next workflow, everybody? The next one.
+[55:47] Dileep:  All right. Okay, let's go.
+[55:51] Dileep:  So the next workflow that we are going to look at, by the way, the next workflow that we are going to look at is something that I know a lot of you are pretty anxious about. Okay, so one way what we had done is here, what we did is we tried to build a closed dashboard.
+[56:12] Dileep:  Okay, so I have tried to build a closed dashboard which can only be shared with few people so that because it's a private information, I cannot share it across with everybody else. So if I'm looking at my own internal data within the company, ChatGPT sites, if I give a private dashboard that is only accessible, I can give access only to few people on their email, only they can see, and it will not be publicly available.
+[56:39] Dileep:  I can also make a publicly available one. I will build something along the lines and show you a publicly available one also, which you can see.
+[56:48] Dileep:  Okay, so we have done this entire data demo and showed you how that entire dashboard is working. Next workflow we are going to pick up is mock interview for a job.
+[57:01] Dileep:  How many of you would love this workflow? Okay, how many of you would love this mock interview workflow so that you can drop a thumbs up because we are going to see how you can design a simple mock interview workflow.
+[57:19] Dileep:  Okay.
+[57:24] Dileep:  Right, so for this mock interview workflow, what I'm going to do is I am going to actually, you know, kind of do this mock interview for this job. Okay, so there is a job called Enablement Lead Knowledge Work.
+[57:40] Dileep:  So this, what this person does is they enable organizations to turn OpenAI products into real sustained impact with training execution. Okay, so in a way, it is some kind of a education or adoption that is needed.
+[57:57] Dileep:  So I will try to use this education and adoption to kind of become a subject matter expert, etc., and all that. And, you know, try to do this.
+[58:09] Dileep:  So this is the job that I'm looking for. Okay, so this is the job that I'm looking for, number one.
+[58:18] Dileep:  And other thing, what I'm going to do is I will open a file and show you.
+[58:30] Dileep:  So this is a file. If you see, this is my entire PDF of my LinkedIn output download.
+[58:39] Dileep:  Okay, so I have taken my LinkedIn output, my LinkedIn profile, and kind of converted it into a form of a resume. The reason I'm doing this, LinkedIn is a little difficult to work with AI.
+[58:55] Dileep:  You cannot say, give a LinkedIn URL and say to scrape it. Sometimes, most of the times it gets blocked.
+[59:01] Dileep:  Instead, I would rather kind of give it this entire profile so that this profile can, you know, give me this idea of inputs. Okay, and how do I get that entire input overall?
+[59:18] Dileep:  For if your LinkedIn profile, you are trying to do this. So on your LinkedIn, there is this section called open to add section, custom button, and resources.
+[59:28] Dileep:  In click on resources and say save to PDF, you will also be able to get a similar PDF which kind of represents your LinkedIn profile or your resume types. Thumbs up if you have understood how I can get the resume input overall.
+[59:46] Dileep:  Okay, so if I want to get this resume input directly, I can get this LinkedIn profile. So what I have, I have my starting point.
+[59:55] Dileep:  So this is the start part, as I said in the beginning, right? My starting point is my resume and the job description.
+[60:02] Dileep:  Now, if you say, Dilip, I don't have my resume, how can I do this? I don't have a job to apply to, how do I do this?
+[60:09] Dileep:  Then I even I cannot help you. Okay, orchestrator means you should be able to understand where and how you can pick this up.
+[60:19] Dileep:  At least the right inputs you should be able to provide. So a little background before we get started on this.
+[60:26] Dileep:  So what we do is changes overall.
+[60:46] Dileep:  So I would love to kind of do this mock interview in a way like a dress rehearsal. Right, so I can do this mock interview with AI in like a textual format and that is how I'm going to show you how we can do that.
+[61:02] Dileep:  Okay, so for this, right, what we can do is like suppose there are some questions that my AI is asking. I should be able to take those questions and, you know, clearly answer.
+[61:14] Dileep:  It is like, you know, the way why I'm giving this context is before you set up anything, you need to set the persona of this interviewer or how to do about it. Think go back to your colleges before you sat for placements.
+[61:28] Dileep:  You know, you would have some mock interviews or in your career. At least I do.
+[61:36] Dileep:  I ask my mock interview for me so that I'm available and I can get some feedback.
+[61:44] Dileep:  Okay, so that is how I want to do this. So let us set it up on ChatGPT, this entire process.
+[61:52] Dileep:  So we can close the other tabs so that it is clean always. Then I have my resume that you can see.
+[62:02] Dileep:  So first step, new chat, inputs I need to provide. First is the job description.
+[62:09] Dileep:  What is a job that I'm applying for? So I can say job I am applying for.
+[62:17] Dileep:  So this is the job that I'm typically applying for. This is the job I'm applying for.
+[62:23] Dileep:  Then the next part, what I'll do is I will then do the next thing. I have given this thing.
+[62:32] Dileep:  So these sites typically ChatGPT should be able to read. And my hypothesis also is this is OpenAI.
+[62:40] Dileep:  OpenAI runs ChatGPT. If they block their own AI, I don't know what to do else.
+[62:45] Dileep:  Okay, so with that assumption, I'm putting the same job that with OpenAI itself. Next, I can attach the file and this is the LinkedIn profile that I have got.
+[63:00] Dileep:  Okay, so I have the career. I have attached the file.
+[63:05] Dileep:  Thumbs up if you have followed the process so far. So I have given the start point, right?
+[63:10] Dileep:  The job that I'm applying for, the thing that I'm doing, etc. And all that.
+[63:16] Dileep:  So I'll do it in a multi-step process so that this feels a little exciting and this will feel very, you know, it feels very good for everybody. All right, so the first thing that I'm going to do.
+[63:29] Dileep:  And just so that, you know, in a way, you are able to follow and everything else, what I'm also going to do is I will put my LinkedIn profile in my chat. Okay, so that whatever work we are seeing on the screen, you can live compare my LinkedIn profile with whatever is happening and check how the work is progressing.
+[63:54] Dileep:  Okay, so that you will also have a reference of what my profile is versus what is happening as the demo is going on. So you'll be able to compare apples to apples because if AI tells something else, I can easily kind of circumvent.
+[64:09] Dileep:  But if you want to really see that this workflow works, you need the profile as a reference so you can keep a watch on the profile as well as the process that is happening to here. So job I'm applying for, profile I have given, and now I will set up the steps overall.
+[64:27] Dileep:  So first step, read the verified OpenAI posting, the job role as well as the profile that I have uploaded overall. First, identify the top three things the role asks me to demonstrate and compare with my profile and tell me in those top three things what is it, what are present, what are the, you know, on the top three things, where do you think the major gaps are and where do you think the major pluses are.
+[65:02] Dileep:  I want the pros and cons together. So this workflow will do it slightly detailed so that I can show you multiple steps.
+[65:12] Dileep:  And this example, we will go a little bit deeper as a multi-step workflow. So personalized newsletter, we did simple feedback.
+[65:21] Dileep:  Data dashboard, we did a deeper feedback to go even detailed and try to build a dashboard with filters. This one, we will go even more detailed as a multi-step workflow where we will use different features of ChatGPT and try to step by step go and build with that.
+[65:44] Dileep:  So first thing is I have my resume, I have the job description. So it will have to go and think through the profile versus what I'm doing and compare that, give me the pros and cons.
+[66:07] Dileep:  Okay.
+[66:18] Dileep:  All right, so here is what it has given me. So priority is own adoption inside the enterprise.
+[66:26] Dileep:  What OpenAI wants you to demonstrate, take a customer from onboarding to repeated use, help usage spread across teams and try to show what improved for the business. What my profile already shows, it showed my work across multiple organizations already.
+[66:46] Dileep:  Where the evidence is thin. No, this is important.
+[66:48] Dileep:  It is showing me the pros and it is showing me the cons. And here it is saying, you know, what is the biggest gap?
+[66:55] Dileep:  I can see who you train, but I cannot trace one client from the starting point to a later result, etc. And all that.
+[67:03] Dileep:  Okay, so it has shown me the pros, it has shown me the cons. Next, design and deliver learning for executives, business teams, business users, and technical teams.
+[67:14] Dileep:  Adapt the engagement to the audience from an executive briefing to a hands-on workshop. Turn what works into materials others can use.
+[67:22] Dileep:  Strongest plus, there are, you have talked to so many learners, you have kind of worked on free and paid programs. You have trained enterprise leaders across.
+[67:32] Dileep:  You trained leaders, but give little detail on the advisory part. So give me that information.
+[67:38] Dileep:  Then it is saying, act as a subject matter expert on enterprise and agents, workflows and use patterns, codex hands-on, everything you add technical depth. You have no work example overall.
+[67:54] Dileep:  Thumbs up if you understood the first step. First step is pros and cons.
+[68:00] Dileep:  What is my profile? What is the job description?
+[68:04] Dileep:  Where are the biggest gaps and where are the biggest strengths? Now, here is where this workflow would fail.
+[68:13] Dileep:  If you try to give a workflow in this manner, that is, if you try to do this workflow in a way that, you know, you were trying to do something like this. You gave a job description which has nothing to do with your skill.
+[68:30] Dileep:  It is completely 180 degrees. Then this entire workflow would fail because you are already setting AI up for failure because you have given a job description which has nothing to do with your job.
+[68:42] Dileep:  Okay, it is like me who is more into this field of education. And if I go and, you know, try to apply for a robotics manufacturer job, I have never touched robotics in my life.
+[68:56] Dileep:  Now, when I give this job, how much ever I am using Astra, the biggest model in the world, because it is a flawed input, I will never be able to succeed. Another thing to remember as an AI orchestrator, you try to give flawed inputs and you expect AI to kind of pick up from there.
+[69:15] Dileep:  You expect AI to use that fully. That flawed input will always become a problem.
+[69:24] Dileep:  Okay, so what you need to do and what you need to understand here is whenever you are using an input which is flawed, you are already setting up for failure. So at least you know that if I, so the way you think is, if I give this job to the best expert in the world, will they be able to succeed or not?
+[69:46] Dileep:  Then I can make AI work. You get the biggest career coach, you get the biggest, you know, mentor available out there.
+[69:55] Dileep:  You get the biggest career coach or the mentor, and then you are trying to do this entire process. You will not be able to do it at all.
+[70:06] Dileep:  So you are setting up for failure, and because you are setting up for failure, that is when you will have to do this. Okay, that's the understanding that I want you to have.
+[70:20] Dileep:  All right, so now let us go into the next step. So now that I have done this, how do I kind of plug in the gaps?
+[70:28] Dileep:  See, that is where you should understand as an AI orchestrator. AI knows this much stuff.
+[70:32] Dileep:  There is something it does not know. So what I'll say is, frame me questions and ask me the questions so that my answers will at least directionally give you inputs to plug these gaps that you have highlighted.
+[70:57] Dileep:  Right, so I have asked it to kind of directionally give me the inputs to plug these gaps. There you go.
+[71:07] Dileep:  So instead of me trying to give it, I will ask AI to give me the questions and I'll answer those questions. It is easier that way.
+[71:23] Dileep:  Okay, so this is the entire part. So now I will kind of give some inputs from this.
+[71:31] Dileep:  So what I'll do is I will scan through these questions and I'll give with Whisper Flow my detailed answers. So the advantage is right now, earlier if I had to tap, I had to type so much information, but thanks to Whisper Flow with voice to text, I can just dump my entire answers one by one.
+[71:51] Dileep:  Answer to question one, we had Motorola Solutions, their entire project management team, who had a compliance issue wherein different teams used to give project updates and the compliance required. And what we had done was we had done a very involved workshop which I designed and led, wherein we have built agents where they compare inputs of what reports different teams are giving and checking with the compliance standards the project management team had.
+[72:23] Dileep:  And if there was a gap in compliance along with the feedback, automatically the feedback on an email used to go back to the internal team members, which reduced the back and forth. Usually, it used to take at least one working day for the project management team to send back the report because somebody manually had to check.
+[72:43] Dileep:  With the agent, the tat was reduced to around 30 minutes post-submission. With this, they were able to improve their entire process and take it further from there.
+[72:54] Dileep:  The decision, second question, the decision that I helped personally someone make. So we worked with an airline company and there the main decision they were struggling with was they wanted to build a complete roster with all their constraints of how they should rotate their pilots, rotate their planes with the different constraints of the pilot had to take rest within particular hours, within particular days, within particular months.
+[73:24] Dileep:  The planes had to go for mandatory maintenance checks within particular months. So how to rotate the pilot, how to rotate the planes across different destinations overall, we were able to help this airlines work through with this.
+[73:42] Dileep:  Then answer three, I think I have told in the airlines case, we had the IT team, IT ops team kind of build this out. On the adaption of the engagement, we had worked with different teams.
+[73:59] Dileep:  So the adaptation of the engagement, what we did was we worked with the decision makers along with the execution team so that both teams were on the same side. And it was a co-building workshop where we were building the solutions along with them.
+[74:17] Dileep:  So afterwards, what we saw was the project management team, as I mentioned, tat of 30 minutes once the different teams provided the project status. Then the other turnaround time we have seen, airplane stream built a complete pilot rostering and plane rostering route management, which was like almost 90% semi-automated, only 10% human intervention was there, which was earlier almost 40% machine and 60% human.
+[74:53] Dileep:  So I have given all this thing and there you go.
+[75:08] Dileep:  So here the thing is, it will keep asking me questions. I'll provide the answers.
+[75:13] Dileep:  Just to kind of keep it simple, I will say skip and make suitable assumptions on this.
+[75:26] Dileep:  And I would say now, now this is the important part. Make a ChatGPT site, make a ChatGPT site which is like a personalized website of mine that I can share with the OpenAI team which will actually give them the rich information and the way it should be is so that it will help them make a decision to at least have a conversation with me.
+[75:55] Dileep:  Try to follow the same principles of the ATS resume, but this time I want to, instead of a resume, build a personalized website from me on the sites. Do research on some of the best portfolio websites that you can aware of, best personal websites that you can access.
+[76:14] Dileep:  From those best personal websites, take inspiration, build my customized personal website for this role and my profile along with the answers I have given. So what I'm doing is I am now for this job thing, I'm building a personalized website for myself.
+[76:34] Dileep:  So that personalized website, I can now share it with others. And how to publicly share it, I'll show you so that any case when you build your personalized website, we can easily build websites inside ChatGPT and share it along with others.
+[76:50] Dileep:  Thumbs up if you have followed the process so far. I will do a quick recap as we go along.
+[76:55] Dileep:  So step number one, you need to provide the LinkedIn profile or your resume, anything would work. You need to provide a complete job profile of everything that you have done, either it's a LinkedIn profile download or your resume.
+[77:10] Dileep:  After that, you need a job posting, the various job posting you are applying for. Once you do that, you should say, I need to read the verified OpenAI posting, the job role, identify the top things, the top gaps, what the major pluses are and what the major gaps are.
+[77:27] Dileep:  Then it will give you the priority of the job role, what OpenAI wants you to demonstrate and what your profile already shows. Take these three, what your OpenAI already shows, what is the gap, what is the profile, etc. that you are able to see.
+[77:41] Dileep:  And then you can apply this to the different, you know, workflows. Okay, the next step is you say, ask me questions so that directionally you are getting inputs on how to plug these gaps that you have highlighted.
+[77:56] Dileep:  So then it will ask me these questions based on the job description. See, the anchor is very clear.
+[78:03] Dileep:  The anchor here is the job description. If you don't give the job description, the later on questions that you are going to ask will become very generic.
+[78:13] Dileep:  It's very customized. So in a way, if there are 1000 and, you know, 2000 people who are applying for the particular role, give me a thumbs up if you know for a fact that this particular role that you are going to see, right, this entire role that you are going to see, you will be able to stand out.
+[78:34] Dileep:  Okay, give a thumbs up if you know that out of the 1000, 2000 people who apply to this role, this process helps you stand out. Okay, so what problem, etc.
+[78:47] Dileep:  Then we have provided the solution. We have given the answers completely overall.
+[78:52] Dileep:  So we are doing this entire information completely. Once we do that, and if you, so here, if it asks you further questions, please ensure that you are providing those answers also so that everything is clear and up to date.
+[79:09] Dileep:  Once you do this, then you say, I will build the site around the Motorola case, etc. So it is building this personal website for us.
+[79:18] Dileep:  So I said, do research on some of the good personal websites. Now, in case you find a good personal website that you have taken reference from, you can provide that as a reference.
+[79:30] Dileep:  If you don't have that, you can ask AI to research on your behalf and let's leave it to do that. So if you see, it has taken history on Derek Sivers and Brittany Chiang.
+[79:43] Dileep:  Now, I don't know who they are, okay, but it will kind of, you know, try to take it out. So it is going to look at the steps it is taking, right?
+[79:57] Dileep:  So it is kind of looking at different places. It is looking at the profile.
+[80:02] Dileep:  It is looking at everything else. It is doing all the research that can be done.
+[80:07] Dileep:  And then it is building this responsive editorial website layout. Best part, even on mobile, people can open it very easily.
+[80:16] Dileep:  So if I'm sharing this with the OpenAI hiring team, they can share it to the people who will interview me to this particular role. And the best part is I'm building it on ChatGPT site.
+[80:29] Dileep:  So I'm kind of showing on their own material that entire thing that I'm trying to build. And then I can show them back to that overall.
+[80:40] Dileep:  So I'm giving a short introduction, the scannable work history, drawing on the portfolios overall here.
+[81:01] Dileep:  Okay, I can do this. And now it will open this published portfolio for me.
+[81:07] Dileep:  So moment of truth, we should be getting our portfolio very soon. There we go.
+[81:16] Dileep:  We have the portfolio overall.
+[81:23] Dileep:  So opening in the site tab. Okay, so what I'll do is I will click on share.
+[81:32] Dileep:  When I click on share, I can say link access to be public. Anybody on the interview can do this.
+[81:38] Dileep:  I will copy the link. Now let me share it on the system.
+[81:48] Dileep:  So this kind of becomes my portfolio website. So if you see here, enterprise AI enablement, what I typically do, right, it has picked up an email that I have, whatever work I have done, selected enterprise engagements, try a sample report review.
+[82:08] Dileep:  So it has kind of done this, the right, what I have done overall, how I teach knowledge work, what is my experience and education overall. It has connected me to my LinkedIn.
+[82:23] Dileep:  I can do the print profile also. Let us see if I say print profile, what it will do.
+[82:30] Dileep:  It can print the profile based on what they can use. And I can connect to my LinkedIn also.
+[82:36] Dileep:  So people who want to look at my LinkedIn, they can directly connect. And if you see here, I would welcome a conversation with the Sydney team.
+[82:43] Dileep:  I'll walk you through the Motorola workshop, the workflow we built and how I'd measure adoption after a customer's first session. So I'm kind of giving it very personalized, very building session overall.
+[82:54] Dileep:  So tell me everybody, do you think if I share this with the OpenAI team, I will get a chance to interview? Thumbs up if you feel I will get the chance to interview over there.
+[83:06] Dileep:  And drop a love if you feel this workflow can change your job approach. Awesome.
+[83:15] Dileep:  Now I will take it to the next level. Okay, so I'll take it to the next level.
+[83:20] Dileep:  So I have done all this. The last step is mock interview.
+[83:23] Dileep:  I have not forgotten mock interview, by the way. We will do the mock interview.
+[83:32] Dileep:  Now that we have established this clearly, what I want to do is play the role of a mock interviewer at OpenAI, ask a question, wait for my answer, and then rate my answer on a scale of 1 to 10. And in that scale, take based on the job description, define the rubric, explain to me the rubric before you start the mock interview.
+[83:59] Dileep:  Tell me what is the mock interview persona you are taking along with the rubric that you are going to measure. We will set the calibrate the mock interviewer and the rubric, and then we will start the mock interview.
+[84:15] Dileep:  So what I'm saying is, look at my job description, reverse engineer the mock interview persona and the rubric. I will play a Sydney-based hire manager for the technical success team, interviewing you for the enablement lead knowledge work.
+[84:31] Dileep:  This is a simulated persona and rubric I have designed, etc. Okay, now in case I have the profile of the person who can do the interview, same way you can download the LinkedIn profile of the person and say, this is the persona who could be interviewing.
+[84:47] Dileep:  My interview style will be direct and curious, etc. And this will be done.
+[84:52] Dileep:  My rubric, customer adoption, business impact, product and workflow judgment, customer advisory, ownership, and all of that. Okay, so for calibration, I will do this.
+[85:08] Dileep:  Now here is one thing I'll do. Do a self-critique and see how you can make this hiring persona a little bit better.
+[85:17] Dileep:  Can you search for actual people from the OpenAI team and take on a simple persona of this?
+[85:28] Dileep:  So what I'll do is I'm saying, do a self-critique and see how you can make this hiring persona a little bit better.
+[85:37] Dileep:  So now it will look at public personas over there, how it can sharpen the interview persona over there. So it will do the searching of the various websites.
+[85:47] Dileep:  So it will search the different websites. It will use this one persona.
+[85:52] Dileep:  Earlier persona was generic. So now it has taken an actual personas it has taken as reference and setting up the metric.
+[86:08] Dileep:  All right. Good to go.
+[86:11] Dileep:  Let us start the mock interview. Ask me a question on the chat.
+[86:15] Dileep:  I will provide the answer. Then you give me the feedback.
+[86:25] Dileep:  So that way, on a chat-based level, we can see. Dilip, you said project teams typically waited at least one working day for compliance feedback.
+[86:33] Dileep:  Suppose I'm the customer sponsor deciding whether to roll this out to another team. Based on what you observed firsthand, what would you recommend and what gives you confidence in the call?
+[86:46] Dileep:  If, you know, if I was facing the customer sponsor, before I do any kind of rollout to different teams, etc. and all that, I would strongly recommend for a pilot of a reduced scope project. I will try to identify what is the key pain point that the customer sponsor is trying to solve and ensure that the solutioning that we were doing is kind of meeting those points.
+[87:11] Dileep:  So with that, I would go ahead and recommend us to design a pilot, a constrained pilot. We will agree on the success metrics earlier itself.
+[87:23] Dileep:  And then we will try to start off with a conservative success metric and then say we will go further rather than go with an aggressive success metric beforehand.
+[87:39] Dileep:  Okay, so I have given one answer. Let us see. 6 out of 10, you gave the sponsor a clear recommendation.
+[87:46] Dileep:  The main gap was, you know, here one improvement. Instead of a customer success metric with a decision rule the sponsor can act on, for example, recommend piloting one remote type.
+[87:58] Dileep:  Have the project manager independently review the same submissions, compare turnaround time, and any important gaps the agent missed. Okay, drop a love if you loved the question, my answer, and the feedback it has given.
+[88:14] Dileep:  Do you think you have built a personalized interview coach for yourself?
+[88:23] Dileep:  All right. So I have built a full-fledged interview coach for myself with this entire job workflow.
+[88:31] Dileep:  Right, so you see here, we started, look where we started. Right, so we started with the profile, the job posting, gaps.
+[88:41] Dileep:  Then we looked at how you can cover those gaps. Then we built the website that is like a personal website that we can consider.
+[88:51] Dileep:  And once we have the personal website that we can consider, etc. and all that, we can, you know, kind of look at it and then build this entire persona. By the way, if you were to port it to any other place, okay, suppose I want to, I have done this in ChatGPT.
+[89:14] Dileep:  I want to check how does it work in Gemini. Okay, so let us go to gemini.google.com.
+[89:22] Dileep:  So in gemini.google.com, again, depending on the plan, you can see different models, but most of you should have access to the hydrogen model. I will take hydrogen thinking because it's a little complex problem that I'm going to give.
+[89:37] Dileep:  Okay, same connector skills are available inside Gemini also. And what I can do here is I can have the Gemini also has something called canvas.
+[89:51] Dileep:  Okay, so if I want to describe the canvas, what I want to do, like code, write, or make slides, I can do that here also. So similar kind of prompts I'll put, but instead of doing step by step, I'll do everything together.
+[90:05] Dileep:  So what I'll do is first I'll upload my profile, the same profile that we built. Okay, then what I'll do is I will kind of, you know, instead of doing everything here, I can kind of just pick up the prompts.
+[90:29] Dileep:  I copy this message, put it here.
+[90:35] Dileep:  Right, and just a second.
+[90:45] Dileep:  So what I'll do is I will paste the prompt, okay, pros and cons together. Then I'll just put everything in a single shot so that it saves up our time.
+[91:05] Dileep:  I frame me questions.
+[91:09] Dileep:  After you get the answers, build me a customized website on the Gemini canvas, which I can share with the OpenAI team.
+[91:31] Dileep:  So if you see here, it is going to look at the profile, the job I'm applying for, I have given the entire information. So first it is searching for the web, trying to figure out the things, and eventually it will also build out the canvas that I'm looking for.
+[91:54] Dileep:  Okay, some of the interesting things that I have seen, like as it is doing, we can, you know, quickly check another work also. So suppose I go to YouTube.
+[92:07] Dileep:  Okay, and I go to Vaibhav's YouTube channel and let us take one of the typical videos, some podcasts, etc. So there is a podcast that Vaibhav had done with the Gemini, Google Gemini lead.
+[92:24] Dileep:  Okay, Google's AI Studio, it has built. So this is an entire full workshop with the head of Gemini, Logan Kirkpatrick.
+[92:36] Dileep:  So he's the product lead.
+[92:41] Dileep:  So you can see this entire thing. So he built this entire stuff.
+[92:47] Dileep:  I can go drop it in Gemini. I can, you know, add a canvas.
+[92:58] Dileep:  For the YouTube video that I have just given, on the canvas, can you give me like a simple language of steps of what all has been discussed in this podcast?
+[93:12] Dileep:  Okay, for this, I don't require thinking. Even simple everyday help is fine.
+[93:17] Dileep:  I don't require a very complex model, and I can give it. The good part is YouTube is from Google, Gemini is for Google, so it can connect to YouTube very easily.
+[93:28] Dileep:  You try it in OpenAI, you will struggle because YouTube will block Gemini, sorry, it will block OpenAI, but for Gemini, it is easier. It will now generate the step-by-step.
+[93:40] Dileep:  Look at this, how fast it has built. Okay, so if you look at this, step-by-step breakdown of the podcast, introduction and live demos of Gemini 4, overall daily workflow inside AI Studio, Logan's biggest worry about AI.
+[93:56] Dileep:  He's saying that, Logan, what keeps him up at night is people missing out. Okay, so the head is saying that it is not about killer robots.
+[94:04] Dileep:  It is about the fact that people are completely missing out on what AI can do. He believes that AI is a massive opportunity to start businesses, get better jobs, learn new skills, etc.
+[94:18] Dileep:  In a way, he's kind of pointing towards an AI orchestrator. He's kind of telling that AI orchestrator is what you need to build, where you can start businesses, get better at jobs, learn new skills by moving towards this AI orchestrator.
+[94:33] Dileep:  Okay, how Gemini 4 was built, the future, where not to use AI. So he never uses AI to write his own thoughts, emails, or posts.
+[94:43] Dileep:  He thinks writing as applied thinking. So in a way, I kind of agree.
+[94:49] Dileep:  So even when I write my posts, I ensure that the posts that I'm writing, I have given enough input only for polishing. I use AI.
+[94:59] Dileep:  Then some rapid fire which was done, then some, you know, testing on Gemini for carbon. You have this entire podcast, everything step-by-step given.
+[95:10] Dileep:  So you don't have to go through everything. You can even ask for timestamps, etc., all that.
+[95:16] Dileep:  So I can ask for any kind of timestamp over here. So it has generated this.
+[95:22] Dileep:  And if I say, I want the link to the particular timestamps where I can go and check it out, I would love to do this. For example, I would say, can you give me the URL with the timestamp where Logan talks about where he does not use AI?
+[95:53] Dileep:  Can you give me the timestamp with the YouTube URL so that I know exactly the point where Logan talks about where he does not use AI?
+[96:07] Dileep:  So, you know, Gemini is intelligent enough. It should be able to give me again some things wrong.
+[96:14] Dileep:  It's okay. I think there's a problem, but you get the idea.
+[96:18] Dileep:  Let me redo this. There you go.
+[96:24] Dileep:  So he has said 5118. So let us see if we are correct.
+[96:31] Speaker 2:  I think part of the most important answer to this question is like knowing where not to use AI. And so I'm really thoughtful about, like, I have a unique job. And so I think I'm not sure how well my job, like, correlates to what everyone else is doing.
+[96:49] Speaker 2:  But like, I try not to, like, my job is a lot of thinking. And so I try not to outsource the thinking and the perspective that I have to AI.
+[96:57] Speaker 2:  There's like very explicit stuff that I use AI for very regularly. And it's like software.
+[97:02] Speaker 2:  The creation.
+[97:05] Dileep:  So you get the idea, right? So I can go through the podcast and I can actually pinpoint that particular point. I can watch it.
+[97:12] Dileep:  So this is like a great workflow. If you are a great podcast consumer, go into Gemini, ask it this list, then whichever points you want to go and revisit the exact sentences they are using, you can go and do that.
+[97:26] Dileep:  So this is a great way to consume podcasts if you are a great podcast consumer. So then OpenAI job application analysis, let us see what it has done.
+[97:37] Dileep:  So it has done the role fit analysis for us completely.
+[97:43] Dileep:  The top three requirements, the major pluses overall. So it has given all that things that we can do, plus minus, plus minus, discovery questions overall.
+[97:55] Dileep:  So now what I can say is, assume, so what I can say is, assume the answers, at least the basic answers overall. And can you build me a personalized website for this job?
+[98:14] Dileep:  So what I'll say is, assume the answers, at least the basic answers, and build me the personalized website for the job. So Gemini canvas, you can build the basic website directly.
+[98:26] Dileep:  So what I'm trying to say is, Claude has artifacts, Gemini has canvas, ChatGPT has sites. Okay, in a way, what it is going to happen, if you see here, as and when you are, you know, trying to do your work, doesn't matter you're using Claude, ChatGPT, Gemini.
+[98:47] Dileep:  In fact, my major recommendation is, don't get stuck onto those three. You have to explore tools beyond that.
+[98:54] Dileep:  For example, one tool you have already seen is Whisper Flow, which is like voice to text, which is a great addition to the other tools that you have been seeing. There is Gemini Notebook.
+[99:05] Dileep:  There are a bunch of other tools that you will have to go deeper. And for that, you will need to go through this entire roadmap and, you know, try to get better with the journey of becoming an AI orchestrator.
+[99:22] Dileep:  Okay, so as you try to go deeper and become this good AI orchestrator, you will be seeing that opportunities kind of open up. Okay, and by the way, trying to become an AI orchestrator by yourself is possible, right?
+[99:40] Dileep:  But the thing is, the effort required is high, and you will have to, you know, curate the material by yourself. And if you put like three to five months effort, you should be able to do this.
+[99:52] Dileep:  Okay, so let us see how the website has been made. Look at this.
+[99:57] Dileep:  This is like a dossier it has made of my LinkedIn. What are the different things that I have done overall?
+[100:06] Dileep:  Everything it has built. I can further do this.
+[100:09] Dileep:  Then I can say export, where I can say export to Google sites, and I can create a Google site with this overall. So you have OpenAI sites, you have Google sites.
+[100:19] Dileep:  So I can open the Google site. Okay, and I have this website kind of ready for me, which I can then share it to the OpenAI team.
+[100:30] Dileep:  But of course, if I'm using the, if I'm applying to the OpenAI team, I will ensure that I'm building that website inside OpenAI, not Google. I should not give competitors, right?
+[100:41] Dileep:  If I'm applying for Google Gemini, maybe I will give the Google website as the input. All right, so closing thoughts, what I believe you should be able to do is you need to become an AI orchestrator.
+[100:56] Dileep:  If you want to do by yourself, I think Fanny will recap the basic roadmap, and you can do it yourself in like three to five months. But if you could do it with us, okay, you can spend a good amount of time.
+[101:10] Dileep:  We will do the research, we will curate the resources, and you can pick it up with us also. All right, so thanks everyone for being a great audience, loud interacting.
+[101:20] Dileep:  I hope you enjoyed the workflows. If you enjoyed the workflows, please drop in reaction so that I know that I know for a fact you have enjoyed the workflows I have taken you through.
+[101:30] Dileep:  And yeah, Fanny, back to you.
+[101:33] Fanny:  Wonderful. Thank you so much, Dileep and folks. On a scale of one to ten, how was the session so far?
+[101:41] Fanny:  Drop that in on the chat as I have just gone ahead and opened that up. And I'm also launching a poll for all of you to go ahead and drop in your feedback.
+[101:51] Fanny:  But I hope today's entire session has opened the eyes to all of you because yesterday we just went, we in the in the two hour span that we had, we were just able to go deep into one specific tool. But as an AI orchestrator, you have understood the importance of taking a very tool agnostic approach and being able to build out your own workflows.
+[102:14] Fanny:  We will share the resources very soon. But Dileep, any final piece of advice that you might want to share with everyone before I take them through the rest of the things?
+[102:23] Dileep:  So my advice to everybody trying to become or moving towards an AI orchestrator, you need to have that experimentation mindset of trying various different things. Out of that, I can tell you for a fact, eight out of ten things won't work, but the two things that work will work like magic. Okay, so that is the workflow design principle that I wanted to take.
+[102:46] Dileep:  And do take this seriously. Try to become an AI orchestrator because otherwise you will miss out.
+[102:56] Dileep:  Logan from Google has been telling the same thing. So I think it's not like me telling it.
+[103:02] Dileep:  It is Logan from Google. And Vaibhav had done like a complete podcast trip across San Francisco.
+[103:09] Dileep:  Everybody were saying the same things overall.
+[103:13] Fanny:  Exactly. Exactly. I think a lot of people took the opportunity of getting enrolled into the orchestrator program yesterday itself.
+[103:20] Fanny:  I see a lot of you mentioning that on the chat. So those of you who got that exclusive opportunity to get into the orchestrator program, you will of course meet Dileep inside of it and a lot of our other mentors as well.
+[103:32] Fanny:  And we'll go deep into the entire roadmap that we make people follow for them to become orchestrators. But for the others, I'll drop in the resource file on the chat shortly, and you will have the entire journey with you, and you can go ahead and take your time out to go deep into it.
+[103:47] Fanny:  But Dileep, thank you so much for being here. I'll take it forward from here now.
+[103:55] Fanny:  All right, everyone, Vaibhav and a few others who are asking for the recordings of yesterday's and today's sessions. We will not be able to provide the recordings of it, but there is a resource file that we are giving away absolutely for free to everyone.
+[104:09] Fanny:  And this is in fact something that we, you know, are doing to help everyone go deep into the space of generative AI and become orchestrators. As you open up this particular roadmap, you will find all of the different levels that you need to go through and also the different tools that you can go ahead and explore, the different harnesses that you can go ahead and explore to be able to build out your workflows as well.
+[104:34] Fanny:  I see a lot of people asking about the orchestrator program as well on the chat. How many of you here have gone ahead and joined the orchestrator program?
+[104:42] Fanny:  Drop in a me on the chat. And how many of you missed out on joining the orchestrator program?
+[104:47] Fanny:  Drop in missed out on the chat. I see a lot of people, Super Ira, Keerthana, Ina saying me, Murli saying me, Vaibhav saying joined yesterday.
+[104:58] Fanny:  Amir, the resource file is on the chat already. Caroline says missed out on the run.
+[105:03] Fanny:  Sonal says missed out. Okay, a lot of you are saying I have gone ahead and signed up already.
+[105:09] Fanny:  And many of you are also mentioning that you missed out on what the orchestrator program was all about. So those of you who have already joined the orchestrator program, I'm sure you have gotten your, you know, confirmation email and your entire package as well.
+[105:26] Fanny:  You can go ahead and explore all of that and also explore the roadmap file that I've shared on the chat at this point of time. But as the dates of the orchestrator program you have selected, you will get more details as we move closer to that date.
+[105:39] Fanny:  But for those of you who missed out on the orchestrator programs announcement yesterday, we have something special for everyone today as well. And I'm quickly going to talk about what the AI orchestrator program is all about that we built out at Outskill and why is it that we built out.
+[105:58] Fanny:  I'll also talk about why is it that we are doing something very special in this entire run of this series of the orchestrator workshops that you have been attending. But those of you who have gone ahead and gotten the opportunity to enroll yesterday already, I think you know about the program and everything around it.
+[106:16] Fanny:  The program will start as per the dates that you have already gone ahead and selected. And you can write to our team as well in case you want any batch deferral or anything around that.
+[106:26] Fanny:  But for those of you who missed out, I would like to go ahead and quickly give you a rundown of what this program is all about, who is it for, how is it structured. And even if you are someone who is not able to join in, even at the exclusive price that we announced yesterday, I would want you to listen and understand about the different elements of this program because these are things that I would want you to be able to replicate for yourself at your own
+[106:54] Fanny:  convenience, right? By looking at the resources that are already available on the internet so that you are able to go deep into AI. And today, the common misconception that Vaibhav was trying to clear yesterday, Dileep tried to clear today, and I am also trying to clear at this point of time is that a lot of people are not tapping into the space of generative AI because they think they need coding experience.
+[107:18] Fanny:  But that is absolutely not true. We have built out a community of thousands of people who are completely non-technical, who had never written a single line of code.
+[107:28] Fanny:  And today, they're building some incredible products. They're helping companies with internal products that they are able to go ahead and build out for them.
+[107:36] Fanny:  They're building automations. They've started their own agencies as well.
+[107:41] Fanny:  And all of this can happen without writing a single line of code. And you saw glimpses of that yesterday and today as well.
+[107:47] Fanny:  So the AI orchestrator program that we have built out at Outskill is to effectively help all the non-technical people and also the technical people to truly understand how you can orchestrate in the AI-first world. And this is a very exhaustive program that we have built out.
+[108:04] Fanny:  It goes on for one entire year with both live sessions, build days for you to build projects, daily Q&A sessions for you to have everyday support from our team for the next one year, multiple other sprints that we conduct all throughout the year to keep you updated. So we truly wanted to create that one space inside of Outskill through which we can keep anyone and everyone updated all throughout in the generative AI space.
+[108:32] Fanny:  And as we looked at multiple programs that are available in the market, in fact, many of our flagship programs at Outskill also, the enrollment fee used to cost more than 2 lakh rupees and many people attended these programs at that price point. But we later on realized that we have to do something to make this all the more affordable for people from all over the world.
+[108:57] Fanny:  And hence, what we have gone ahead and done is we announced a very special price yesterday. Now, this is not a price that we can always keep live, but this is a price that we wanted to do yesterday.
+[109:10] Fanny:  And today, we have four slots for the same price open, primarily because there were a few duplicate enrollments that had come in. And yesterday, I did tell everyone that in case there are duplicate payments, you could go ahead and fill up a waitlist form.
+[109:24] Fanny:  Those duplicate payments is what we have gone ahead and opened up today. We wanted to bring the price down to just somewhere close to 2,000 rupees per month, which is something that I feel everybody could go ahead and afford.
+[109:40] Fanny:  And that is what we went ahead and announced. But this is what you do for the next one year.
