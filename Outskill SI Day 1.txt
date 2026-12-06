@@ -1,0 +1,1357 @@
+# Outskill AI Course
+
+## Summary
+### Flow Summary
+A Claude-focused AI workshop laid out a five-level 'AI orchestrator' roadmap with live demos (skills, projects, connectors, artifacts, scheduled agents), then pitched the Outskill AI Orchestrator Program at 24,000 for a 15-minute flash offer.
+
+### Orchestrator Framing and Five-Level Roadmap
+- Core message: don't compete with AI as a specialist; act as the 'CEO' or 'orchestrator' and ask it for outcomes, not tasks.
+    - Task: 'write this email'; outcome: 'close the deal, run this every Monday'
+- Five levels: AI knows you, sees your world, delivers work, builds for you, works without you, all demoed in Claude.
+
+### Level 1: Teaching Claude Your Skills
+- A baseline LinkedIn post written without context was rated about 5 to 6 out of 10 for lacking personal style and structure.
+- Process to capture a skill: export past LinkedIn posts to a sheet and ask Claude to build an SOP-style playbook of voice, hooks, structure and vocabulary.
+    - Limited to pre-ChatGPT posts; analyzed 419 posts in about 15 to 20 minutes
+    - Output covered tone, format, hooks, CTAs, vocabulary, emoji and punctuation habits
+- The playbook was turned into a reusable skill via '/skill creator' (files like skill.md, playbook.md); the skilled post was judged far better.
+- Skill creation works with any model (Opus, Sonnet etc.); it is not demanding.
+- Point generalizes beyond LinkedIn: the same process teaches AI any process you know.
+
+### Level 1: Claude Projects as Mini Employees
+- A 'personal fitness coach' project was built by uploading a folder of medical reports (blood work, DEXA, ECG, VO2 max, workouts) as context.
+    - Project coordinator feature proactively reviewed reports; may not be available to everyone yet
+- Project instructions were rewritten using the paid Prompt Library 'prompt engineer' plugin (about 2,000 rupees per month), which rated the original prompt 4.8 out of 10.
+- Coach answered why muscle gain stalled using report data, e.g. leg press dropped from 140 kg to 85 kg; asking for more depth spun up a new thread.
+- Free alternative: Gemini notebooks (about three free) with uploaded sources and instructions; NotebookLM adds audio and video overviews you can join and question.
+
+### Levels 2 and 3: Connectors and Artifacts
+- MCP (model context protocol) lets AI use your tools; called connectors in Claude, plugins in ChatGPT, apps in Gemini.
+    - Connected examples: Gmail, Calendar, Drive, Slack, Kite, IND Money, Metricool, Semrush, VidIQ, Wispr Flow
+- Gmail connector audited a subscriptions inbox: 3 months showed 7,29,000 INR, $2,000 and 84 euros across 21 tools.
+- A 12-month audit became a Claude sheet with tool, description, cost, cancel link and keep/review/cancel verdict; 24 of 46 tools were AI tools.
+- Kite and IND Money connectors analyzed 134 stocks with sell/keep/buy-more advice and built a personal finance dashboard with values blurred.
+- Research mode produced a document from 280 sources; inline comments let Claude revise title, TL;DR and summary like a teammate.
+- A Skill Hunter 'humanize' skill (paid, about 2,000 a month, 5,000 skills) was imported to make the article sound less AI-written.
+- Article was turned into slides, then into on-brand slides via a design system Claude built from outskill.com; whiteboards were also shown.
+
+### Level 4: Building with Claude Code
+- For websites and advanced work, use Claude Code rather than chat; a resume PDF became a personal website in the Outskill design system, then a Cred-style one.
+
+### Level 5: Automated Job-Hunt Agent
+- Claude Code with the Indeed plugin found AI roles from a resume (US, at least $250,000, posted in the last 24 to 72 hours).
+    - Examples: DocuSign, Conduct AI, Ralph Lauren roles
+- Three parallel subagents researched each company, found decision makers' emails via Apollo.io (free version), tailored resume and cover letter, and saved Gmail drafts only.
+- The workflow was converted into a 'daily job hunt' scheduled task running daily at 9:00 a.m., with a Slack ping when drafts are ready.
+- Multi with Open Router (472 models) was shown for comparing models, second opinions and a 'council' debate with a judge; one council run cost $0.2.
+
+### AI Orchestrator Program Pitch
+- Program spans one year: 7-day live bootcamp, 7-day build sprint ending in a hackathon, personal AI roadmap call, AI Vault (54+ courses, about 200 hours).
+    - Also: daily office hours for 365 days, Slack community, weekly workshops, daily briefs, AI mentor, exam-based certificate
+    - NSDC partnership, GST exempt per the pitch; cohorts every 30 days, one free move
+- Bonuses claimed worth 70,000: Skill Hunter, Mod Serena, Google AI Plus, Prompt Library, Automate IQ, Raj Shamani's Speak to Influence course, Growth School app.
+- Pricing: stated value 5.52 lakh, global launch 1.95 lakh or $2,400; flash price 24,000 for 15 minutes, then 50,000 for the rest of the day.
+    - Block seat with 1,999 (or $100 outside India); balance in 24 to 48 hours or 12-month EMI of 2,000
+- Success stories cited include Pavni (Amazon L6 offer), Vidya (company sold for $1.4 million) and Faisal Rehman (declined $500,000 investment).
+
+### Next Steps
+- (Speaker 3) Email all session resources and prompts to attendees within 24 hours, and share them in chat
+
+## Transcript
+[00:00] Speaker 1: For people who don't know me, you know that you are in good hands. I hope you guys are excited. I hope you guys know that you're learning from someone who runs a company who lives, breathes, and does everything with AI, and today my job, over the course of, I don't know, the next 100 minutes, is going to give you as much value as possible.
+[00:24] Speaker 1:  Without further ado, let us get started, folks. Let us get started.
+[00:29] Speaker 1:  I'm going to turn off all the distractions so that you guys can focus on the screen. Folks, here's the reality, okay?
+[00:37] Speaker 1:  Millions of people are learning AI at this point of time, and they should. They're learning things like which AI to use, how to write a great prompt, how to get, uh, a draft email written by an AI.
+[00:52] Speaker 1:  These are the kind of things most of the people are learning with AI today. They're just figuring out what Gemini is, what Claude is, what ChatGPT is, how to write a great prompt, how to get a research done, how to— basically, most of the world is trying to learn AI, but the way they're doing it is by using AI like a search engine.
+[01:12] Speaker 1:  How many of you guys agree? Instead of going to Google, now most of the people are going to an AI to ask the same questions.
+[01:19] Speaker 1:  How many of you guys agree? See, while most of the people are learning how to write prompts, AI was doing a ton of things.
+[01:29] Speaker 1:  You know what has been doi- what has been happening in the background in just the last 12 months? AI has pretty much solved, has pretty much solved coding.
+[01:38] Speaker 1:  Today, the best coder in the world, hands down, is an AI. It has won every single coding contest out there.
+[01:46] Speaker 1:  And on top of coding, AI has basically been solving math problems and science problems which were not solved for hundreds of years. Of course, it solved the Navier-Stokes problem, it recently solved one more problem, it recently broke RSA encryption.
+[02:04] Speaker 1:  AI is going bonkers. Uh, just imagine this, right?
+[02:07] Speaker 1:  Humans for 100 years could not solve Navier-Stokes, and AI managed to solve it in 88 hours. And of course, you guys must be reading news about how AI is hacking everything, how cybersecurity is down, how the U.S. basically didn't fly planes for some time because one of the systems were malfunctioning, how PHP was hacked, how encryption is being hacked, how pe- how everyone in the world is coming out and saying we have to, you know, secure our systems because AI has become very good with cybersecurity.
+[02:42] Speaker 1:  Why am I talking about all of this? The reason why I'm talking about all of these things is because AI today is the best specialist in the world, no matter what you think about.
+[02:53] Speaker 1:  You could be— you could be talking about marketing, you could be talking about product, you could be talking about design, you could be talking about coding, you could be talking about research, you could be talking about literally anything that has to do when it comes to using a computer and the internet. AI is pretty much the best specialist in all of these.
+[03:11] Speaker 1:  How many of you guys agree with this? It's pretty much the best specialist.
+[03:16] Speaker 1:  A human cannot compete it. So when a human cannot compete with an AI, what should we do?
+[03:22] Speaker 1:  How do we learn? This is exactly why people are losing jobs.
+[03:26] Speaker 1:  How— what is that that I should do to make sure it doesn't happen to me? That is what we are going to talk about using Claude today.
+[03:35] Speaker 1:  You see, there's one other very important distinction that you need to know. AI is no more called as AI anymore.
+[03:42] Speaker 1:  You know, Donald Trump, in one of the United Nations assemblies, literally said, "Artificial intelligence as a word is outdated." Right now, it should be called as superintelligence.
+[03:53] Speaker 1:  So AI was literally rebranded as superintelligence, that is, SI, back in September '29. And this is very clear, guys.
+[04:01] Speaker 1:  Whoever figures out their way around using this superintelligence to their benefit are going to win the world. In fact, the superintelligence word was taken so seriously that once the U.S. government said it, it's something about superintelligence, SpaceX, which is run by Elon Musk, right, has a— was SpaceX AI before.
+[04:20] Speaker 1:  They rebranded themselves to SpaceX SI, SpaceX Superintelligence. Meta's AI lab is right now called as Meta Superintelligence Lab.
+[04:29] Speaker 1:  Nvidia's founder, Jensen Wong, the CEO right now, said, "Right now, data centers should be called as superintelligence factories." So superintelligence is here.
+[04:40] Speaker 1:  AGI is here. What is that that we can do to win in this superintelligence world?
+[04:46] Speaker 1:  Well, here is the first advice as we get started, guys. You— when AI is superintelligence, you don't compete with it.
+[04:56] Speaker 1:  You command it. What do I mean by you don't compete with it?
+[05:00] Speaker 1:  You command it. Well, folks, you need to become the CEO of your superintelligence.
+[05:08] Speaker 1:  You don't work for it. You get it to work for you.
+[05:12] Speaker 1:  And because this is superintelligence and it is available in form of software, you can literally have unlimited members, unlimited people helping you out who are all superintelligent. So you have to become the CEO of all these superintelligent agents.
+[05:30] Speaker 1:  It doesn't matter if you're in a job, it doesn't matter if you're running a business, you have to operate in a CEO mindset. If this is making sense, drop a heart so that me and our team knows that you guys are understanding what I'm trying to say.
+[05:46] Speaker 1:  We all have to become the CEO of superintelligence. It's not about giving the superintelligence tasks, asking it, "Write this email, summarize this PDF, or fix the slide."
+[05:56] Speaker 1:  We ask our team to do our work end to end. That is, we ask our AI to give us an outcome.
+[06:04] Speaker 1:  Close the deal, launch that product, run this every single Monday. This is what we should be doing.
+[06:12] Speaker 1:  Instead of giving tasks to AI, we should be asking it to deliver outcomes. Because that is what a CEO does.
+[06:19] Speaker 1:  A CEO expects their employees to deliver outcomes, and that is what I want all of you guys to do. And you know what?
+[06:27] Speaker 1:  There is a word. There is a word.
+[06:31] Speaker 1:  For you to become CEO of superintelligence, there is a word that you— that I want you guys to remember forever. If you're able to manage all these superintelligence yourselves very, very well, you will be called as the orchestrator.
+[06:47] Speaker 1:  And I want every single one of you guys to become a great AI orchestrator. Guys, orchestrator in the chat, every single one of you.
+[06:57] Speaker 1:  Of course, I cannot even see all the messages of yours, but I still want you to drop it because I want you guys to remember this. Orchestrator in the chat, every single one of you.
+[07:09] Speaker 1:  The era of just being an operator is over. The era of orchestrator has begun.
+[07:13] Speaker 1:  What is an orchestrator? If you think about it, you know, if there is a band, there is a person who is managing the orchestra, everybody is tuning.
+[07:23] Speaker 1:  They're the best musicians in the world on a stage, but one person stands in front of them and just, you know, moves his van, and the whole team sings and plays music in that tune. That person is called as an orchestrator.
+[07:37] Speaker 1:  And I want you guys to become an AI orchestrator so that you can make your van move and all the superintelligence will work on your behalf. Yes, I hope this is clear.
+[07:55] Speaker 1:  Once that you have remembered this word, orchestrator, you're going to hear this over and over and over again. Now, for you guys to become an incredible orchestrator, and I want all of you guys to become an incredible orchestrator, you need to follow a roadmap.
+[08:10] Speaker 1:  And the roadmap is of five levels. Level number one is you need to get an AI to know you.
+[08:18] Speaker 1:  Level number two is you need to get an superintelligence or AI to see your world. Number three is you need to get your superintelligence to deliver work for you.
+[08:30] Speaker 2:  Sorry, AI—
+[08:30] Speaker 1:  Four, you need to get your superintelligence to build for you.
+[08:33] Speaker 2:  I want to know what AI is and what it is—
+[08:35] Speaker 1:  And five, you need to get your superintelligence to work without you. These are the five levels of orchestrator. It needs to know you, it needs to see your world, it needs to deliver work for you, it needs to build for you, it needs to work without you.
+[08:55] Speaker 1:  And let me tell you one thing. You're going to learn every single level today.
+[09:00] Speaker 1:  I know you guys might have joined it saying that this is the Claude workshop, this is the mastermind, this is whatever it is. Let me tell you what this session is about.
+[09:09] Speaker 1:  This session is designed to get you started to become an AI orchestrator in the next 90 minutes.
+[09:19] Speaker 1:  And that is why I said, repeat the word, orchestrator. And we are going to get AI to know you, see your world, deliver work for you, build for you, and work without you using the app Claude.
+[09:32] Speaker 1:  And that is what we are going to be focusing on. So folks, as I get started with the first demo, my last round of request is, if you guys are on phone and if you guys have just joined the session, if you guys are on a mobile phone, strongly recommend you to drop off and join from a larger screen or a computer.
+[09:50] Speaker 1:  That way you can have super focused learning. Okay?
+[09:55] Speaker 1:  And also, as you guys are taking notes or whatever, towards the end of the session, if you enjoy it, because you guys will have ton of learnings, share this learnings in form of a LinkedIn post. Uh, if you like to tag me, tag Outskill.
+[10:08] Speaker 1:  I would love to see and comment as well. I have 600,000 followers.
+[10:11] Speaker 1:  I would love to comment. It will get you good reach.
+[10:13] Speaker 1:  But more importantly, it's good for you. As you take notes and share your learnings, the world will see that you're adopting to AI.
+[10:20] Speaker 1:  And that is really good for everyone. And of course, people who could not join could learn from your post as well.
+[10:25] Speaker 1:  So go ahead and make a LinkedIn post after the session is over of the notes that you have taken. With that being said, let us get started with hands-on demos.
+[10:37] Speaker 1:  All right, folks, we will— we are keeping the chat off majorly because there are just too many people on the call right now. And you know, the amount of messages that are coming is becoming extremely hard for the team to manage.
+[10:49] Speaker 1:  As a result, we are keeping the chat off so that all of us can stay focused. Now, as I get started, I want you guys to be extremely focused at what is happening because if you guys miss out on a thing or two, you might not be able to cope up.
+[11:03] Speaker 1:  So be focused, don't drop off, continue to learn. I'm going to share links to all the tools, all the prompts towards the end.
+[11:10] Speaker 1:  Clear? With that being said, let's get into level one.
+[11:15] Speaker 1:  Level one is get— is to get your LLM to know you completely. Folks, for an AI or a superintelligence to work on your behalf really, really well, it needs to know who you are, it needs to know what you do, it needs to know what the preferences that you like, it needs to know how you work so that it can replicate the process of you.
+[11:38] Speaker 1:  What if I tell you, you can literally teach an AI? Because we are in— because a lot of people recommended Claude, we are going to be on Claude today.
+[11:47] Speaker 1:  What if I tell you, your Claude, or any AI for that matter— let me open Claude. There you go.
+[11:54] Speaker 1:  What if I tell you, any AI for that matter, you can teach it your own processes. You can literally teach your own processes.
+[12:04] Speaker 1:  Let's say you do a work in one style. You can literally teach an AI to exactly work like you.
+[12:10] Speaker 1:  You can give AI your skills. Because all of us are hired for the skills that we have.
+[12:16] Speaker 1:  And if we want AI to do our work for us, and we want to become its CEO, we need to teach it the work that we do. And it is called as a skill.
+[12:26] Speaker 1:  We have a skill. We can teach that skill to an AI.
+[12:29] Speaker 1:  And that is the first thing that I want to teach you. So I want you guys to be focused.
+[12:34] Speaker 1:  This is going to be quite mind-blowing, like I said. So be ultra focused right now.
+[12:38] Speaker 1:  Okay? With that being said, let's say I want my AI to write LinkedIn posts for me.
+[12:43] Speaker 1:  So what would most people do? They would come here and say, "Write a—" or I'll just use my voice.
+[12:50] Speaker 1:  I told you guys, Wispr Flow is not just to take notes, but it's also voice to text. I have a button on my mouse.
+[12:56] Speaker 1:  When I click on this button, look at this. Do you see the little black thing that has popped up right here?
+[13:03] Speaker 1:  Everything that I'm going to speak, right, Wispr Flow can convert that into text right inside of my Claude. Again, if I click on this mouse, look at that.
+[13:13] Speaker 1:  Everything that I just spoke was just typed right here. That is what Wispr Flow can do, right, uh, apart from taking notes.
+[13:20] Speaker 1:  But anyways, I'll come here and I'll be like, "Okay, uh, I want you to write a LinkedIn post on why becoming an orchestrator would allow you to win in this AI-first world." That is a LinkedIn post that I want you to write.
+[13:39] Speaker 1:  There you go. That's the prompt.
+[13:40] Speaker 1:  And of course, I will say, don't use— don't use any of my skills or memory.
+[13:49] Speaker 1:  Because my, you know, uh, my Claude account has a lot of skills and memory already. So I don't want it to use any skills and memory.
+[13:57] Speaker 1:  I just want it to basically— I just want it to come up with a basic LinkedIn post.
+[14:05] Speaker 1:  So I wrote a prompt. I want you to write a LinkedIn post on why becoming an orchestrator would allow you to win in the AI-first world.
+[14:11] Speaker 1:  It is going out there, doing research, and here it comes. Here comes a LinkedIn post, guys.
+[14:17] Speaker 1:  Nobody is going to out-type an AI. It writes faster than you, it codes faster than you, it researches faster than you.
+[14:23] Speaker 1:  The real question is, the next decade is, if AI does the work, what do you do? You orchestrate.
+[14:28] Speaker 1:  And here are four pointers it has come up. It has come up with a LinkedIn post.
+[14:31] Speaker 1:  Fine. How much would you rate this LinkedIn post from a scale of 1 to 10?
+[14:37] Speaker 1:  Let my team know. How much would you rate this LinkedIn post from a scale of 1 to 10?
+[14:42] Speaker 1:  As I get a sense of it, I don't think this LinkedIn post is more than a 6 out of 10. While it is not bad, it is definitely not a 6 out of 10.
+[14:50] Speaker 1:  I will definitely not read this LinkedIn post. And the reason is very, very simple.
+[14:55] Speaker 1:  While it is okay, while it has information, it's not formatted right, uh, it's not structured in a way it is exciting. On top of that, you know, it doesn't basically know how I write.
+[15:07] Speaker 1:  But you know what? When I write LinkedIn posts, my LinkedIn content gets me millions of views.
+[15:15] Speaker 1:  I have 600,000 followers on my LinkedIn. Each of my posts gets 100K, 200K, 300K, half a million reach.
+[15:24] Speaker 1:  So I have a skill. And that skill is on how to write viral LinkedIn posts.
+[15:30] Speaker 1:  Now, if I want my AI to write LinkedIn posts for me, while it is super intelligent, it doesn't have the skill. This Claude account or any of these AIs are the smartest people in the world, but they're not experts at everything till we teach them how to do the stuff.
+[15:50] Speaker 1:  Because it is very smart, all I need to do is I have to train it. I need to teach it on how to write great LinkedIn posts because it writes very bad LinkedIn posts right now.
+[16:01] Speaker 1:  How do I train it? Well, if I need to train it, I need to give my skill of writing great LinkedIn posts.
+[16:09] Speaker 1:  Now you'll be like, "Vebhav, how the hell are you going to give your skill?" Folks, imagine this.
+[16:15] Speaker 1:  If you basically hired a person to do a job for you. Let's say I hired a person to do LinkedIn content writing for me.
+[16:24] Speaker 1:  What would I do? I will tell this person, "Hey, your first week, I want you to spend time, go read my LinkedIn posts, and understand how I write my LinkedIn content.
+[16:35] Speaker 1:  And once you understand how I write my LinkedIn content, then start writing my LinkedIn content for me." Because the person has to spend a lot of time going through all my LinkedIn content, understanding my style of writing, understanding the kind of words that I use, understanding the kind of pacing that I use, and everything around it.
+[16:51] Speaker 1:  Right? That is what I will— isn't that what you will do if you hire a person, guys?
+[16:56] Speaker 1:  Isn't that what you will do if you hire a person? If you hire a person, you will tell that person, "Go through all my LinkedIn content, understand how I write, figure it out, and then start writing."
+[17:08] Speaker 1:  And you will train that person. You will give that person feedback and whatnot.
+[17:11] Speaker 1:  That's exactly what we do with an AI as well. I'm going to ask my AI to read my LinkedIn content and learn from it.
+[17:21] Speaker 1:  And because it's an AI, I'm going to make it even better. You see, what I've done is that this is a sheet with all the LinkedIn posts that I have written in the last, I don't know, five, six years.
+[17:36] Speaker 1:  I've downloaded all my LinkedIn posts, guys. You can go to LinkedIn settings and literally download the LinkedIn posts.
+[17:43] Speaker 1:  Right? So I downloaded all my LinkedIn posts right here.
+[17:46] Speaker 1:  Now that I've downloaded all the LinkedIn posts right here, all I could do is I could simply copy the URL of this LinkedIn post, uh, of this Google sheet, come to Claude, share the sheet, and I can simply write a prompt using Wispr Flow.
+[18:05] Speaker 1:  "Hey, uh, I have shared a sheet with you which has all the LinkedIn content that I've written in the past. This has not just the posts that I've written in the past, but it also has likes, comments, and everything that it got based on that.
+[18:19] Speaker 1:  This is basically a download of all my LinkedIn content." What I want you to do is, I want you to act like an expert content strategist.
+[18:27] Speaker 1:  Go through all the LinkedIn posts that I've shared with you. Also, not all of them.
+[18:33] Speaker 1:  Go through all the LinkedIn posts that I had written pre-ChatGPT era. Because after ChatGPT came, I've used a lot of AI.
+[18:40] Speaker 1:  Go through all the LinkedIn posts that I've written pre-ChatGPT era. The dates are also mentioned on the sheet, so you know which one of them were created pre-ChatGPT.
+[18:49] Speaker 1:  Once you go through all of them, I want you to understand a few things. And that is how I write my LinkedIn content, the kind of words that I use, how I frame my sentences, how I structure my posts.
+[19:02] Speaker 1:  Essentially, what I want you to do is I want you to build me a LinkedIn content playbook, which is called as "Write like Vebhav Sesanthi" or "Write viral posts like Vebhav Sesanthi playbook," where if someone goes through the playbook that you have created, it's like an SOP. It's like a manual.
+[19:22] Speaker 1:  Once you go through all my LinkedIn posts, I want you to build an SOP or a manual on how I write my LinkedIn posts, what kind of content goes viral on my LinkedIn, what kind of content doesn't go viral on my LinkedIn. And if someone goes through this document, I'm planning to hire a person.
+[19:39] Speaker 1:  I'm going to give this document. That person can just follow this document.
+[19:42] Speaker 1:  It has to be super extensive. And once a person follows this document, they should be able to replicate the style of my writing and write LinkedIn posts which could go viral on any topic that I get.
+[19:55] Speaker 1:  That is the roadmap, SOP, or playbook that I want you to build for me.
+[20:04] Speaker 1:  Folks, did you just see what I did? This is why I like using voice, right?
+[20:09] Speaker 1:  I just speak and it's going to fill up right inside. If you're understanding what I just did, drop a heart so that my team knows that you are on the same page.
+[20:18] Speaker 1:  You see, what I did is I shared the Google Sheet link. Once I shared it, I basically said, "Go through all the LinkedIn content right here.
+[20:27] Speaker 1:  Read the content. There's likes, comments, and shares as well.
+[20:30] Speaker 1:  There's the data as well that has been posted." So all the data is right here.
+[20:34] Speaker 1:  Go through all this information and build an SOP. Build a playbook which any human or anyone can follow to replicate the style of my writing.
+[20:47] Speaker 1:  And look at that, guys. AI has started to build the whole playbook right in front of your eyes.
+[20:56] Speaker 1:  Isn't this absolutely wild? AI has started to build the whole playbook right in front of your eyes.
+[21:04] Speaker 1:  It has gone through all the LinkedIn posts. By the way, it has thousands of LinkedIn posts.
+[21:07] Speaker 1:  It has gone through all the LinkedIn posts, and it's right now is building the playbook or the SOP or the roadmap. What am I doing, guys?
+[21:16] Speaker 1:  I'm basically forcing AI to go through all my LinkedIn posts so that it can understand how I write. The thing that I want you guys to pick up from this is, I'm sure a few of you people are thinking, "But I have not written LinkedIn content.
+[21:29] Speaker 1:  How is this useful for me?" I want you guys to think big.
+[21:35] Speaker 1:  You don't have to use this to write LinkedIn content. What I'm teaching you is a process.
+[21:40] Speaker 1:  I want you to get this very clearly. What I'm teaching you is a process to teach anything that you know to an AI.
+[21:48] Speaker 1:  The example that I'm taking is to teach AI how to write LinkedIn content like me so that everybody can understand. If I do a marketing example, only marketers will understand.
+[21:58] Speaker 1:  If I do a founder example, only founders will understand. But if I do a content example, everybody can relate to it.
+[22:04] Speaker 1:  That is why I took this example. I hope that is clear.
+[22:08] Speaker 1:  The first step that we are doing here is to get an AI to write our playbook. And you know what?
+[22:13] Speaker 1:  Just to save time, I did this some time back. Okay?
+[22:17] Speaker 1:  Just to save time, I gave the same prompt. You can see this.
+[22:20] Speaker 1:  I gave the same LinkedIn post analytics. It worked for literally 15 minutes, guys.
+[22:27] Speaker 1:  It literally worked for 15 minutes. Took 26 different steps, like you guys can see.
+[22:33] Speaker 1:  Did all these things. It loaded the post data, read and measured pre-ChatGPT posts, and wrote the LinkedIn content DNA playbook for me.
+[22:42] Speaker 1:  It worked for literally 20 minutes. And as I scroll through, this is what it gave me.
+[22:49] Speaker 1:  The LinkedIn content DNA playbook, it went through 419 posts from 9 January to 31 October. Because that's when I said, I said pre-ChatGPT era, and it built me the whole playbook.
+[23:02] Speaker 1:  The DNA in 60 seconds. Look at this.
+[23:05] Speaker 1:  The voice and tone. Format fingerprint.
+[23:08] Speaker 1:  How I format my content. How I write my hooks.
+[23:12] Speaker 1:  The hook playbook. The body.
+[23:16] Speaker 1:  And it keeps going on. Personal stories.
+[23:18] Speaker 1:  Contrast. How to.
+[23:20] Speaker 1:  How I close CTA. The kind of words that I use.
+[23:24] Speaker 1:  Look at this. Thoughts.
+[23:24] Speaker 1:  Agree. Do you agree?
+[23:25] Speaker 1:  Are the kind of questions that I ask. The vocabulary that I use.
+[23:29] Speaker 1:  Super. Super excited.
+[23:31] Speaker 1:  Kickstart. Crack.
+[23:32] Speaker 1:  Leverage. Hustle.
+[23:33] Speaker 1:  These are the kind of words that I use. The grammatical habits of mine.
+[23:38] Speaker 1:  The emoji, punctuations, and typography. Guys, it literally— look at this.
+[23:44] Speaker 1:  It literally gave the full dump on how to write my LinkedIn content. It did all this work for 20 minutes, and it gave me the full dump of how to write my LinkedIn content.
+[23:56] Speaker 1:  I'll be very honest. If I give this job to a human being, that human being will probably take, I don't know, one year maybe, or maybe three, four months to finish this job of going through 1,000 LinkedIn posts and building a roadmap like this.
+[24:12] Speaker 1:  It is so hard. But AI did that in like 20 minutes for me.
+[24:16] Speaker 1:  Now that I have this playbook, AI only has a playbook. I need to make sure it remembers.
+[24:24] Speaker 1:  You know what AI has done? AI basically has done the first step of training.
+[24:28] Speaker 1:  Let's say you hired a person to do a job for you. You asked that person to go through all the content and take notes.
+[24:35] Speaker 1:  So that is what the AI has done. Uh, the AI has gone through all your content and has taken notes.
+[24:41] Speaker 1:  Now the next step is for the person to remember these notes. Because you can't keep telling that human or the person that you have hired, "Check your notes.
+[24:50] Speaker 1:  Check your notes. Check your notes."
+[24:52] Speaker 1:  You just have to say to the person, "Write LinkedIn content like me." So I have to make sure AI remembers this roadmap every time I ask it to write a LinkedIn post.
+[25:02] Speaker 1:  So what do I do? Well, now that I have this roadmap, I'm just going to copy this.
+[25:08] Speaker 1:  Okay? I have the roadmap.
+[25:09] Speaker 1:  Now I'm just going to copy this. Open a new chat.
+[25:14] Speaker 1:  I'm going to paste the playbook or roadmap.
+[25:27] Speaker 1:  I pasted that. And now that I've pasted it, guys, what we're going to do right now is we're going to create something called as a skill.
+[25:36] Speaker 1:  Now that AI has done the hard work of building this research, I want it to remember that forever. And for you to make AI learn a skill, all you have to do is slash skill creator.
+[25:50] Speaker 1:  You can see this. Slash skill creator.
+[25:53] Speaker 1:  When you select slash skill creator, it gets into a mode of learning. And now that I've selected skill creator, I can just say, "Hey, what I want you to do is I want you to use the skill creator to go through the roadmap that I've shared with you.
+[26:10] Speaker 1:  It is a playbook of how I write my LinkedIn content and everything around it. I want you to go through the roadmap, learn, understand, buy heart, and remember it forever, and convert that into a skill for yourself so that every time I ask you to write a LinkedIn content for me, you can follow exactly everything that is written on this roadmap and write a LinkedIn post exactly in my own style so that it can go viral on my LinkedIn.
+[26:42] Speaker 1:  The playbook that I've attached with you has all the details of how I write my LinkedIn content, what the kind of words that I use, how I structure my sentences, what makes my posts go viral, and everything around it. I want you to remember all of this and convert this into a skill so that next time I tell you, "Write a LinkedIn post exactly like me on this topic," or "Write a LinkedIn post like me on this topic," you remember the roadmap, you go through all that
+[27:08] Speaker 1:  information, and write a LinkedIn post exactly like me. That is the job that I want you to execute. Make sure you don't miss anything inside of that roadmap.
+[27:19] Speaker 1:  That's it, guys. Click on enter.
+[27:22] Speaker 1:  Click on enter. What I've done is, if you remember the roadmap that we got right, the whole playbook that we got from AI, 272 lines of text, I gave it and I said slash skill creator.
+[27:33] Speaker 1:  If I just type slash right, you'll see a bunch of them. You can just type skill.
+[27:38] Speaker 1:  You will see something called as skill creator. I create, I selected slash skill creator and I said, "Convert this roadmap into a skill."
+[27:46] Speaker 1:  Because I don't want to keep giving this document to AI. Now that it is converting it into a skill, next time I say, "Write a LinkedIn content piece exactly like me," it will remember.
+[27:59] Speaker 1:  And you can see this. It has started the job right now.
+[28:04] Speaker 1:  You can see that it has started the job right now. Guys, are you able to understand how incredibly powerful what this process is?
+[28:15] Speaker 1:  We are literally getting our AI to remember a process of ours. And once it goes on for about 15 minutes to create the skill, right?
+[28:27] Speaker 1:  I've done this some time back. You saw this.
+[28:29] Speaker 1:  Convert this LinkedIn post into a LinkedIn playbook is what I said. It spent about 15 minutes to go through the roadmap.
+[28:35] Speaker 1:  And you know what? It built this into a playbook, into a skill.
+[28:39] Speaker 1:  It created something called as skill.md, verifypost.py, playbook.md. I don't need to know anything.
+[28:45] Speaker 1:  I just said, "Remember it as a skill." It created a skill.
+[28:48] Speaker 1:  It tested it. And it came up with a LinkedIn post as a test post as well.
+[28:54] Speaker 1:  Guys, the skill is right now created. It's called as the V LinkedIn post writer.
+[29:01] Speaker 1:  The skill is right now created. I gave that roadmap.
+[29:05] Speaker 1:  I gave a prompt, slash skill creator, convert this LinkedIn playbook into a skill. It is now created.
+[29:10] Speaker 1:  Should we test it? Should we now test it?
+[29:13] Speaker 1:  You remember there's a LinkedIn post that we wrote without the skill some time back. And we got a LinkedIn post which was a 5 out of 10.
+[29:20] Speaker 1:  Now let us put this to test. In fact, let me split view this so that we can see it together.
+[29:27] Speaker 1:  Okay? This is the old LinkedIn post, guys, that you can see right here, which was written without the skill.
+[29:32] Speaker 1:  Now that we have the skill, okay, now that we have created the skill on the right side, I'm going to open a new chat. Let's open a new chat window.
+[29:40] Speaker 1:  And I'm going to copy the same topic, write a LinkedIn post on, and I'm going to just add a line exactly in my own style. That's all I need to do because I've taught it to write LinkedIn content exactly like me, right?
+[29:55] Speaker 1:  So I say, "Write a LinkedIn post exactly in my own style," and I give the same topic. Click on the send.
+[30:06] Speaker 1:  Guys, for you to create skill, it doesn't matter which model you are using. At this point of time, while it is set to a Fable model, I could use Opus.
+[30:16] Speaker 1:  I could use Sonet. For a skill, it's not going to be rocket science.
+[30:20] Speaker 1:  You can pretty much use any model for this. It's not the most toughest thing.
+[30:24] Speaker 1:  Uh, but because I have like unlimited, pretty much unlimited access to Claude and all, so I end up using the best models for everything. But you don't have to.
+[30:32] Speaker 1:  Now that I've done it, Claude, and folks, here is the LinkedIn post.
+[30:59] Speaker 1:  The one on the left is the old one. The one on the right is the new one.
+[31:04] Speaker 1:  How much would you rate it from a scale of 1 to 10 with the skill? Let me know.
+[31:08] Speaker 1:  The orchestrator will win the super intelligence AI era. AI already writes codes and designs, and it gets better with every new model.
+[31:17] Speaker 1:  So competing with it is a losing game. You will outwrite it.
+[31:20] Speaker 1:  You will outcode it. You will outwork it.
+[31:22] Speaker 1:  Either it doesn't sleep. So what is left for us?
+[31:26] Speaker 1:  Orchestration. Someone still has to decide what gets built.
+[31:30] Speaker 1:  Someone has to hand out the work, check it, and own the result. Think of a CEO.
+[31:35] Speaker 1:  A CEO doesn't need to do every job in a company. They set a goal, put the right people on it, and the responsibility and the responsibility for the outcome.
+[31:44] Speaker 1:  Folks, isn't this insane? Look at how terrible this LinkedIn post is.
+[31:49] Speaker 1:  All of a sudden, this old LinkedIn post feels like it was a 5 out of 10. Are you, if you are able to see the difference of quality when we create with a skill, when we don't create with a skill, drop a 10x in the chat so that my team knows that you have figured out and you understood the power of building the skill.
+[32:12] Speaker 1:  Guys, this is the one on the left is an untrained employee. The one on the right is the trained employee.
+[32:19] Speaker 1:  And you see the kind of output that you're getting from a trained employee. And that is what I wanted to tell you.
+[32:26] Speaker 1:  That is the power of coming up with a great skill. I hope that makes sense.
+[32:34] Speaker 1:  I hope that made sense. Yes.
+[32:38] Speaker 1:  Awesome. If you think that is it on level one, I wanted to show you one more thing.
+[32:44] Speaker 1:  I wanted to show you one more thing. If you thought that is it from level one, I want to show you one more thing.
+[32:50] Speaker 1:  Okay? What is it?
+[32:53] Speaker 1:  Now, when we built a skill, we were able to train a Claude like our employee. What we're going to do right now is, how about we build our mini employee ourselves?
+[33:08] Speaker 1:  We train something. What if I want to build a mini employee inside of Claude?
+[33:13] Speaker 1:  A full employee? Well, you could do that.
+[33:17] Speaker 1:  For example, I'll tell you a very interesting example that, again, everybody can relate to. But I'm going to give you a very generic example which everybody has to relate to.
+[33:26] Speaker 1:  But you can use this in anything you want. Okay?
+[33:29] Speaker 1:  Let us say, guys, this is a folder with all my medical reports. Okay?
+[33:38] Speaker 1:  I work out. I do a lot of hard work in the gym.
+[33:41] Speaker 1:  And I want to see how my health is. So I do my blood test.
+[33:45] Speaker 1:  I do something called as a DEXA scan. I do something called as a ECG.
+[33:48] Speaker 1:  I do something called as VO2 max. I do, I basically track all my workouts.
+[33:53] Speaker 1:  And I have all this medical report data. Now, I have questions about what I should eat, how I should work out, what if I'm feeling weak about something, why is that?
+[34:05] Speaker 1:  Maybe I'm not putting on enough muscle. Why is that reason?
+[34:08] Speaker 1:  And I want an expert, expert doctor or nutritionist to be able to answer me questions based on my reports. Now, I tried doing myself by going through reports and reading about it, but it was almost impossible to do that.
+[34:22] Speaker 1:  It is almost impossible to do that. So I could pretty much build an AI employee inside of my Claude which can handle all these things for me.
+[34:35] Speaker 1:  Should we do that? Should we build a fitness expert inside of Claude for me who can answer all the questions that I want about my health, in this case my health, and you can use the same skill to build pretty much any mini employee that you want?
+[34:52] Speaker 1:  That, my friends, is called as a Claude project. When you go to Claude.ai, right, if you click on the sidebar, there's something called as projects.
+[35:01] Speaker 1:  You can see this. I can click on this add button, and I can create a new project.
+[35:06] Speaker 1:  For example, I'll call this the personal fitness coach.
+[35:14] Speaker 1:  Okay? I'm building a personal fitness coach.
+[35:17] Speaker 1:  Now, you'll see this. What do you want it to work on?
+[35:20] Speaker 1:  I can leave it as is. There's something called as context.
+[35:24] Speaker 1:  We told you, what are we trying to learn right now, guys? We are trying to get our LLM to know me completely.
+[35:30] Speaker 1:  Now, what we need our personal fitness coach to know for a personal fitness coach to do a very good work? Well, a personal fitness coach should know how my blood work is, what I'm working out, how are my reports, and everything around it.
+[35:44] Speaker 1:  So what do I do? In the context, I click on this add button.
+[35:48] Speaker 1:  And you can see this. I can upload a folder.
+[35:50] Speaker 1:  I click on upload folder, go to my desktop. You can see this.
+[35:54] Speaker 1:  My medical reports desktop folder is right here. I just select it, and I click on upload.
+[36:02] Speaker 1:  And you know what happens? This project has uploaded all those files right inside of it.
+[36:08] Speaker 1:  And there is something called as a project coordinator as well, like the manager of this employee. I'm going to keep that on because it's very, very cool.
+[36:15] Speaker 1:  You will see that very, very soon. Guys, these are brand new features that probably have not shipped for everyone.
+[36:21] Speaker 1:  Project coordinator is probably not shipped for everyone. If you don't see it, it will soon be available.
+[36:26] Speaker 1:  We often get access to all the features usually a month before the world does because we work with these companies directly. Uh, because I'm a creator, I get access to almost all these AI tools at least a month or two before.
+[36:39] Speaker 1:  Uh, so I get to test a lot of them before the world does. So in case if you have not got access to it, don't worry about it.
+[36:45] Speaker 1:  You will get it. The project coordinator that I'm talking about, but you will have access to the project at least.
+[36:51] Speaker 1:  Okay? Now, I'll click on create project.
+[36:53] Speaker 1:  And that's it, guys. You know what it will do?
+[36:56] Speaker 1:  Now that I've uploaded all the files, look at this. Hello, WebHub.
+[37:00] Speaker 1:  Welcome to your new project. Starting with one thing, the whole list, I'll coordinate it.
+[37:03] Speaker 1:  I'll take a look at the context and come back with some suggestions. Back at it.
+[37:08] Speaker 1:  And you know what it did? As step number one, without even me saying anything, because I uploaded a bunch of files, right?
+[37:16] Speaker 1:  Because I uploaded a bunch of files, it has started to review all my reports automatically like a very good employee. I didn't even start.
+[37:26] Speaker 1:  I just uploaded the reports inside of the project, and it has started to do the work of analyzing all my reports right inside of it. Now, I didn't even ask a question.
+[37:37] Speaker 1:  That is what the proactive agent is all about. You remember the project coordinator?
+[37:41] Speaker 1:  This is the project coordinator doing the job automatically. It's proactive.
+[37:45] Speaker 1:  Now, I don't think this is enough, guys. Just giving reports is not enough.
+[37:50] Speaker 1:  For this employee to work really well, I need to tell the employee what its job is. I need to give it more context.
+[37:58] Speaker 1:  So you can see this button. There's something called as threads here, and then there is something called as context here.
+[38:03] Speaker 1:  As it is going through all my reports right now, I'll quickly click on context. I've already uploaded the medical reports, right, with all the files.
+[38:11] Speaker 1:  This is already done. I want to add some instructions right now.
+[38:16] Speaker 1:  What is instructions? I can literally ask an AI to work the way I want it to.
+[38:21] Speaker 1:  So I need to write a prompt so that this fitness expert works really, really well. So how can I write a prompt?
+[38:27] Speaker 1:  Well, I could use my Whispr Flow, and I could be like, "Hey, you are my expert personal fitness coach. Your job is to answer questions that I might have about my fitness journey on how I feel, what I should eat, how I should work out, and anything around it.
+[38:46] Speaker 1:  And when you answer these questions, I want you to go through all the reports that I've attached to you. I want you to go through and all the attached reports, understand how my body functions, and based on those reports, I want you to give an answer rather than coming up with your own random answer from the internet.
+[39:06] Speaker 1:  You are my personal fitness coach, so make sure every single answer is personalized." So guys, I can write a simple prompt like this.
+[39:15] Speaker 1:  Okay? And I can leave it, right?
+[39:20] Speaker 1:  And you know what? It can do a very good job right now.
+[39:23] Speaker 1:  Now that it has my medical reports, now that it has access to my prompt, I can literally come here and start asking questions. Look at this.
+[39:30] Speaker 1:  It has already analyzed my reports automatically without even me saying anything. It has gone through all my files.
+[39:36] Speaker 1:  I got this, guys. This is an old report.
+[39:38] Speaker 1:  Okay? This is a very old report.
+[39:40] Speaker 1:  Like you guys can see, it was done back in 17 November. Okay?
+[39:44] Speaker 1:  Uh, it's an old report. Now, with that report, it has gone into all of this.
+[39:48] Speaker 1:  It knows my body fat is 19%, VO2 max is 41.4, everything. It has gone through every single detail about my report right now.
+[39:57] Speaker 1:  Now, I could ask any question that I want to right here. You can see this.
+[40:01] Speaker 1:  Ask Claude a question or start a task. But you know what?
+[40:05] Speaker 1:  I want this personal fitness coach to work really, really well. And for it to work really, really well, it has all the medical reports, but this instructions is not great.
+[40:17] Speaker 1:  If I can write great detailed instructions, then I believe the personal fitness coach can work really, really well. It can work 10 times better.
+[40:28] Speaker 1:  But the prompt here has to be very good. But for me to be able to write a great prompt, I need to know how to write a great prompt.
+[40:37] Speaker 1:  There are hundreds of prompting techniques out there. And you know what?
+[40:42] Speaker 1:  I don't know any of them. And I honestly, I know one or two, but I don't have the time to teach you either.
+[40:48] Speaker 1:  So what do I do? In these cases, I basically figure out solutions.
+[40:53] Speaker 1:  I want this prompt to be good. I want this project instructions to be super detailed.
+[40:58] Speaker 1:  And I don't know how to write a great prompt because prompting is hard. There are new techniques that are coming in every single day.
+[41:04] Speaker 1:  So in these cases, guys, you can use a platform like Prompt Engineer. There is something called as prompt library.
+[41:12] Speaker 1:  Okay? This is called prompt library.
+[41:15] Speaker 1:  This platform, of course, is a paid platform. All good things often cost us money, right?
+[41:20] Speaker 1:  This is a paid platform where you can, this platform has literally tens of thousands of prompts right inside which you can literally copy paste it. Okay?
+[41:31] Speaker 1:  It costs you some, I think, 2,000 rupees per month or something like that to use this platform. Okay?
+[41:36] Speaker 1:  Now, what is superb about this platform is that not that it has 10,000 prompts, but it has something called as the engineer. You know what this engineer is?
+[41:47] Speaker 1:  This engineer is a plugin. A plugin that I can install inside of my Claude, that I can install inside of my ChatGPT, that I can install inside of my Gemini.
+[41:59] Speaker 1:  And the moment I install that plugin, just like a skill, you can click on install prompt engineer. If you have the paid account, you should be able to install this.
+[42:07] Speaker 1:  Once I'm able to install this, I can literally say, "Use prompt engineer to rewrite this prompt." And you know what?
+[42:15] Speaker 1:  It will go through 10,000 different prompts that it already has. It will go through hundreds of research papers on figuring out what is the right prompting structure for this prompt, and it will write the rewrite the whole prompt automatically, just like you have an expert prompt engineer working for you.
+[42:36] Speaker 1:  That is the engineer plugin of the prompt library. I have already installed it.
+[42:41] Speaker 1:  Okay? For you to install, you can do that as well.
+[42:44] Speaker 1:  You can, once you have the paid account of this, it is a paid tool. You can go to the sidebar, click on settings.
+[42:53] Speaker 1:  There will be something called as plugins. It will give you a plugin.
+[42:57] Speaker 1:  Here inside of this, you can go and install your own plugin. Okay?
+[43:02] Speaker 1:  It's very simple. All the, if you are part of, if you take the prompt library anytime, it will tell you step by step on how to install it.
+[43:09] Speaker 1:  So I'm not going to waste my time. But what I'm going to spend time on is to rewrite the prompt.
+[43:15] Speaker 1:  Because guys, I have the prompt engineer. So I can simply write the basic prompt that we wrote already, right?
+[43:22] Speaker 1:  Inside of this, we already wrote this prompt, right? I'm going to copy this prompt.
+[43:27] Speaker 1:  I'm going to paste this prompt which we already wrote. And I'm going to be like, "Hey, hey, what I want you to do is I wrote a prompt above that is for Claude project for my fitness coach.
+[43:41] Speaker 1:  What I want you to do is I want you to use the prompt engineer that we have, the prompt architect or the prompt engineer plugin that we have installed. I want you to use that plugin to rewrite this whole prompt as if it is written by the best prompt engineer in the world so that I could use this prompt inside of my Claude project and my Claude project could literally work 10 times better because of this.
+[44:04] Speaker 1:  Please get this done for me." So guys, you guys realize what we are doing.
+[44:09] Speaker 1:  We're using skills. We're using plugins to be able to train an AI to work for us.
+[44:16] Speaker 1:  I don't need to be an expert at prompting. I can get an AI which is an expert in prompting to do the work for me.
+[44:23] Speaker 1:  Now that I just said I've installed the prompt architect because I have access to the prompt library platform and the prompt engineer as well, now that I've installed it, all I have to say is use the architect. And you can see this.
+[44:35] Speaker 1:  It has loaded the prompt architect or whatnot. It's going to go out there, do all the work.
+[44:40] Speaker 1:  And you know what? Just in a while, you will see something like this.
+[44:47] Speaker 1:  Give me a second. You will see something like this.
+[44:50] Speaker 1:  I gave a very simple prompt some time back, and I said, "Use the prompt engineer skill from the prompt library that I given. Give me a kickass prompt that I can prompt straight into my Claude project."
+[44:59] Speaker 1:  It worked for about 10 minutes, guys. And you know what?
+[45:02] Speaker 1:  It rated my original prompt 4.8 out of 10. It rated my original prompt 4.8 out of 10.
+[45:10] Speaker 1:  It gave me all the reasons. Then it said the best framework for the prompt that I had written is called as Ryzen.
+[45:16] Speaker 1:  I have no idea what that is. It also compared it to a new framework called as TIDDEC, which I have no idea either.
+[45:24] Speaker 1:  It used all that knowledge. And look at the prompt that it wrote, guys.
+[45:29] Speaker 1:  Look at the prompt that it ended up writing. If you're able to understand what you are seeing, drop in a heart so that my team knows that you guys are able to understand what's happening here.
+[45:44] Speaker 1:  Look at how long the prompt is. It understood what we want our Claude project to do.
+[45:51] Speaker 1:  It knew how to write a great prompt, and it ended up writing this super extensive prompt for our Claude project, the fitness expert. Now that I got this prompt, thanks to prompt library, now that I got this prompt, I can copy this.
+[46:08] Speaker 1:  Come inside of fitness expert, and instead of this bad prompt, I can basically paste this full detailed 10,000 word prompt right inside of it. And that's it.
+[46:20] Speaker 1:  Now that I have the prompt installed, we have our full engine kicking. We have the instructions.
+[46:27] Speaker 1:  We have the medical reports. We have pretty much everything right now.
+[46:30] Speaker 1:  Now that I have everything, I can simply come to my personal fitness coach right here, and I can ask a question. I can ask a question like, "Hey, you know what?
+[46:41] Speaker 1:  I've been working out very rigorously. Uh, but the problem is I believe that I'm not putting on enough muscle.
+[46:49] Speaker 1:  Could you tell me what could be the possible reasons for this?" This is my personal fitness coach, so I can ask any question that I want to.
+[46:59] Speaker 1:  So I just asked, "I've been working out rigorously. I've been doing weight training.
+[47:03] Speaker 1:  Why am I not putting on muscle?" And look at this.
+[47:06] Speaker 1:  Your reports point a very few clear reasons. Your Dexa is 7.56 against a reference of 8.5.
+[47:12] Speaker 1:  So the gap is real. You are not progressively overloading.
+[47:16] Speaker 1:  And it says my leg press has dropped from 140 kg to 85 kg because it has access to my workouts. My legs are undertrained.
+[47:24] Speaker 1:  My consistency is bad. I'm likely undertraining and effort isn't being tracked.
+[47:31] Speaker 1:  And it basically pretty much went through all my reports to give me this answer. Guys, how insane is this?
+[47:42] Speaker 1:  How insane is this? I could still say, "No, that's not fair.
+[47:49] Speaker 1:  Do a more thorough study and tell me." It gave me a baseline answer.
+[47:57] Speaker 1:  I'm like, "That is not good enough. Make it a even more thorough study and tell me."
+[48:01] Speaker 1:  And look at this. It says starting a thread.
+[48:04] Speaker 1:  And you will see this. It has just started a new thread, guys.
+[48:09] Speaker 1:  It has just started a new thread. Now, why did I ask it to make it thorough?
+[48:13] Speaker 1:  Because I wanted an extensive report. So I said, "This is not good enough.
+[48:18] Speaker 1:  Make it thorough." As a result, it has spun up a new thread right inside of it to understand what could be the reason.
+[48:27] Speaker 1:  Now it will go through every single detail all over again. The instructions, the reports that I've uploaded, and everything around it, and it will give me a super detailed answer.
+[48:40] Speaker 1:  How awesome is this, guys? How insane is this?
+[48:44] Speaker 1:  I literally built my own personal fitness coach with all the files, all the data right here. You have to imagine the kind of things that you can enable by building a mini employee for yourself.
+[48:57] Speaker 1:  Now, as it is giving me the answer, because Claude projects are only inside of the paid Claude account, I want to show you a free alternative. For you to build a project, you need a paid Claude account.
+[49:11] Speaker 1:  So I wanted to quickly show you a free alternative. And the free alternative for something like this, as it is giving you the answer, is called as, of course, Google Gemini.
+[49:20] Speaker 1:  And inside of Gemini, there is something called as notebooks that you can see right here. And it's a free feature.
+[49:27] Speaker 1:  I think you can create up to three notebooks if I'm not wrong for free. You can simply click on new notebook, and you can call this the personal fitness coach or whatever you would like to call it.
+[49:43] Speaker 1:  All right? And now you can add sources.
+[49:47] Speaker 1:  Just like we added the files of my report, right? In the same way, I can add sources as well.
+[49:53] Speaker 1:  I click on add sources, upload files, and I can just select all the files and upload it. Just like I uploaded all my files inside of my Claude, I can also upload all these files inside of my Gemini notebook.
+[50:05] Speaker 1:  Now that I've done this, now that these are uploading, you might be like, "But WebHub, what about the prompt?" There is this prompt that we wrote, right?
+[50:12] Speaker 1:  Where do we put the prompt? Well, let me copy this prompt.
+[50:15] Speaker 1:  Come back to Gemini. If I click on these three dots, there is something called as notebook settings.
+[50:21] Speaker 1:  I can go to notebook settings, and you'll see the box instructions here. I can paste the instructions here as well, and I can click on the save button.
+[50:31] Speaker 1:  Just like we created the project inside of Claude, I created something simpler inside of Gemini, which is called as a notebook. And right here, I can ask the same question that I asked my Claude fitness expert, which is this.
+[50:50] Speaker 1:  Why am I not putting on enough muscle? There you go.
+[50:52] Speaker 1:  I can ask the same question to a Gemini personal fitness coach as well. In the same way, it will go through the instructions, go through all the documents, and give me the answer based on that.
+[51:03] Speaker 1:  And like I told you, the best part is that this is completely free.
+[51:11] Speaker 1:  Folks, I hope this is helpful. Now you can see this.
+[51:15] Speaker 1:  It's going through, uh, it's understanding our unpredictable lifestyle. It's synthesizing all the rap reports to be able to answer the question.
+[51:23] Speaker 1:  Now, there's one very cool thing. As it is coming up with the answer, I can simply say answer now.
+[51:30] Speaker 1:  As it is, as it is coming up with an answer, notebooks has a very cool feature. You know what that is?
+[51:36] Speaker 1:  If I go to this fitness expert, right, if I click on this Gemini notebook button right here, it opens up a new platform, and that's called as notebook.google.com, which looks something like this. It has all the resources that you have uploaded already.
+[51:53] Speaker 1:  It has the prompt. It has everything already.
+[51:55] Speaker 1:  But you know what is the power of notebook for people who don't know? It can literally create audio overviews.
+[52:01] Speaker 1:  It can literally create videos on the topic that you want. So I can click on audio overview, and I can say, "Hey, can you, hey, can you tell me why am I not putting on muscle based on my report?"
+[52:15] Speaker 1:  And I can say something like this. Literally select the language that I want my audio overview to be out of anything that I want, like Spanish or Hindi or whatever that you want.
+[52:25] Speaker 1:  I will keep it in English. I'll click on the generate button, and you know what?
+[52:28] Speaker 1:  It will literally create an audio overview for me. I created this some time back.
+[52:33] Speaker 1:  You can see this. I'm going to click on the play button.
+[52:41] Speaker 1:  Let me know if you guys can hear. Let me quickly share my screen properly with my audio just in case you can't hear me.
+[52:48] Speaker 1:  There you go. Let me play this, guys.
+[53:01] Speaker 1:  Can you guys hear that, folks? Can you guys hear that?
+[53:06] Speaker 1:  Give me a thumbs up if you guys can hear that.
+[53:14] Speaker 1:  It's literally an AI talking to each other. Can you guys hear or no?
+[53:21] Speaker 1:  Yes or no in the chat, folks, very quickly. Can you guys hear that or no?
+[53:26] Speaker 1:  Oh, no. You guys are giving me a thumbs up, so I thought you guys can hear me.
+[53:31] Speaker 1:  Okay, give me a second. Let me quickly see what the issue is on why you're not able to hear.
+[53:43] Speaker 1:  Okay.
+[53:48] Speaker 2:  What we are looking at today.
+[53:49] Speaker 1:  I thought so too, because today we are opening up a biological black box to figure out why those locks keep changing. Welcome to this custom tailored deep dive.
+[54:00] Speaker 2:  Thanks. I mean, the mirror often lies, right? And then the standard bathroom scale definitely lies, but the underlying physiological data, well, when you know how to read it, it tells the truth.
+[54:11] Speaker 1:  And reading that data is our specific mission.
+[54:14] Speaker 3:  Folks, there are literally two AIs debating about why my body is not putting on enough muscle based on my reports. How cool is that? Now, this is a very cool thing because this podcast, you can join and ask a question.
+[54:27] Speaker 3:  For example, if I click on this join button, look at this.
+[54:30] Speaker 1:  We've been handed this massive, um, just a huge.
+[54:34] Speaker 2:  Oh, wait, someone wants to join. Hey, go for it.
+[54:37] Speaker 3:  Hey, my name is WebHub. You guys are looking at my report right now. Uh, do you think that I'm not working out well enough?
+[54:45] Speaker 3:  Is there a thing like that on why I'm not able to put on muscle? Can you tell me quickly?
+[54:56] Speaker 1:  Hey, Vevo, welcome to the show. We are so glad you jumped in with that question.
+[55:00] Speaker 2:  Absolutely. And to answer you directly, Vevo, it is definitely not a simple case of you just not working out hard enough.
+[55:08] Speaker 1:  No way. In fact, your data shows you are putting in some serious high-intensity effort.
+[55:13] Speaker 2:  Exactly. The real reason you are struggling to build muscle is hidden deep inside your physiological data.
+[55:20] Speaker 1:  So let us dive right into that massive stack of your personal clinical performance data.
+[55:26] Speaker 2:  Which is incredibly rare to get all at once.
+[55:28] Speaker 1:  Right. We are talking about your Dexa.
+[55:31] Speaker 3:  Folks, you just get the idea. You just got the idea. You just got the idea.
+[55:37] Speaker 3:  If you think that was insane, drop a comment insane in the chat so that my team can see it. Folks, what we are trying to do here at this point of time is to get our super intelligence to work for us in every single way possible.
+[55:53] Speaker 3:  We built a personal agent inside of our Claude called as a personal fitness coach and was able to give us an answer right here. Right?
+[56:00] Speaker 3:  Look at this. The main problem is training itself, not your hormones or genes is what it says.
+[56:04] Speaker 3:  Here is the whole detailed report. And not just that, we used pretty much a Google Gemini notebook to literally make a audio for us to be able to hear it, ask questions, and it can give me the answer as well.
+[56:20] Speaker 3:  And on top of that, it can also create a video. For example, look at this.
+[56:24] Speaker 3:  Like it also created a video. If I go to studio, if I click on video overview, it can literally create a video for me.
+[56:32] Speaker 3:  And if I play this.
+[56:33] Speaker 2:  Imagine mounting a high performance high speed engine onto an unoptimized model.
+[56:38] Speaker 3:  That video is all created based on my report.
+[56:40] Speaker 2:  The massive power output makes the physical structure vibrate and weaken under stress. That is the exact physiological profile we found when we ran your body through our clinical diagnostic suite.
+[56:52] Speaker 3:  So what I'm trying to tell you is this is what I was trying to tell you repeatedly, right? Obviously, guys, because I wanted to make sure the everything is ready for the session, uh, I have run all of this well before time so that we can save. A lot of these things were created before as well, uh, like you saw.
+[57:10] Speaker 3:  That is just to save time or else it will take us 10 hours just to do the session because AI takes a lot of time right now for everything. But that was level one, folks.
+[57:20] Speaker 3:  That was level one. What do you guys think of that?
+[57:25] Speaker 3:  How accomplished do you feel? Folks, from a scale of 1 to 10, how is the session going?
+[57:29] Speaker 3:  We just finished level one right now. There are five more levels to go.
+[57:33] Speaker 3:  From a scale of 1 to 10, how well is your session going? I would love to know.
+[57:40] Speaker 3:  Yes. Incredible.
+[57:42] Speaker 3:  Now, let's jump to level two. Now, because we have spent enough time on level one, we're going to speed things up right now.
+[57:49] Speaker 3:  Okay? And we are going to jump to level two.
+[57:53] Speaker 3:  Now, what are we going to do in level two? Well, in level two, we can connect our super intelligence to the world of tools.
+[58:01] Speaker 3:  See, guys, for us to do our work, we use a lot of AI tools. Not a lot of AI tools.
+[58:06] Speaker 3:  We use a lot of tools. For example, I use Gmail for my emails.
+[58:09] Speaker 3:  I use Calendar. I use Super Grow for this.
+[58:12] Speaker 3:  I use Whisper Flow to take notes. I use a bunch of tools to be able to do our job.
+[58:17] Speaker 3:  If I'm a knowledge worker, if your job revolves around using a computer and internet, you also use different websites and different tools to be able to do your job. And for an AI to do the job on your behalf.
+[58:29] Speaker 3:  And if you want to become the CEO of your super intelligence, your AI should be able to use the tool that you use to do your work. And the way you do that is using something called as MCP, model context protocol.
+[58:47] Speaker 3:  And that is a technical word for it, but inside of Claude, they're called as connectors. Inside of ChatGPT, they are called as plugins.
+[58:55] Speaker 3:  Inside of Gemini, they are called as apps. Using this technology called as model context protocol, an AI can literally use every single app that you use to do your work.
+[59:10] Speaker 3:  Every single app. It could be an app that is installed on your computer.
+[59:14] Speaker 3:  It could be an app that it could be a web app that you use to do your work. It can use tens of thousands of apps on your behalf to do your work.
+[59:23] Speaker 3:  And that is what is level two about. And we're going to go deep into level two and also level three together.
+[59:30] Speaker 3:  We're going to get AI access to the apps that we use, and we're also going to get AI to deliver tasks for us. So we're going to merge level two and level three together where we are going to get AI access to the tools that we use and get AI to deliver end-to-end outcomes for us.
+[59:49] Speaker 3:  That is what we are going to do. For example, the starting to begin with, what I want to do is I want to focus on getting your world accessible to LLMs.
+[59:58] Speaker 3:  For that, you can go to a Claude or any app for that matter like this. Okay.
+[60:03] Speaker 3:  Go to settings. Here comes settings.
+[60:07] Speaker 3:  And you can see there's something called as plugins right here. Inside of plugins, there is something called as connectors.
+[60:15] Speaker 3:  And these are all the apps that have already connected to an AI. Look at this.
+[60:20] Speaker 3:  My Gmail is connected. My Google Calendar is connected.
+[60:23] Speaker 3:  My Google Drive is connected. Happenstance, a tool which I use, is connected.
+[60:27] Speaker 3:  Hyperframes is connected, using which I do video editing. My personal finance tools like Kite and IND Money is connected to AI.
+[60:34] Speaker 3:  Metricool, which is a tool that I use to track my social media, is connected. Post hog, Sandcastle, Semrush, Slack, Super Grow, a tool that I use LinkedIn content for is connected.
+[60:44] Speaker 3:  VidIQ to analyze my, you know, all my YouTube content. Whisper Flow is also connected and a bunch of them are there.
+[60:51] Speaker 3:  And you know what? Just like that, if I click on this browse button, there are literally thousands of them, guys.
+[60:58] Speaker 3:  There are literally thousands of these that you can connect at this point of time. Let's say you want to connect Gmail.
+[61:05] Speaker 3:  You come to settings or inside of the sidebar, you go to plugins and just search for Gmail. If you want to connect your Gmail, right, you can select the Gmail.
+[61:14] Speaker 3:  You can see I have already connected it. It'll ask you to log in into your Gmail account.
+[61:19] Speaker 3:  I have connected all my three different email IDs right here. Again, the way you do this is click on this sidebar.
+[61:26] Speaker 3:  For a few people, you will be able to see something called as plugins right on the sidebar. If you're not seeing it, you can go to this button, go to settings, and you will see plugins right here.
+[61:37] Speaker 3:  You should see it anywhere, and you can just search for what you want to connect. There are thousands of them.
+[61:43] Speaker 3:  Uh, I've connected, let's say for this example, I want to go to Gmail. I've selected Gmail and I've connected all my email IDs already.
+[61:50] Speaker 3:  Now that I've connected it, let's say I have this email ID connected called as tools@growthschool.io. Well, I use tools@growthschool.io.
+[61:58] Speaker 3:  Our company uses tools@growthschool.io to be able to, you know, look at, uh, to be able to use a single email to take all software subscriptions. So I want to know what kind of software that my teams are using.
+[62:11] Speaker 3:  So I could literally write a prompt. I could say, "Hey, I want you to use the Gmail connector.
+[62:19] Speaker 3:  And using the Gmail connector, I want you to check this email ID of mine, which is tools@growthschool.io. I want you to go through all the emails that have come in the last three months and give me a super extensive report of all the subscriptions that we are paying for.
+[62:36] Speaker 3:  My team, my team has been giving me large bills of AI tools which are going into lakhs of rupees, thousands of dollars every single month. And I want to know what all tools they're using.
+[62:46] Speaker 3:  Are they even using it or are they, have they just paying for it and they forgot about it? So give me a full analysis of all the tools that we are paying for based on the last three months.
+[62:59] Speaker 3:  That is the report that I want you to build and share it with me. That's it, guys.
+[63:05] Speaker 3:  That's as simple as that. Because my Gmail is already connected, like you saw.
+[63:10] Speaker 3:  I showed you how I connected. Look at this.
+[63:12] Speaker 3:  Checking which Gmail connector reaches your right inbox. It did all the work.
+[63:16] Speaker 3:  And look at that. It found my email ID, tools@growthschool.io, because it's already connected to it.
+[63:21] Speaker 3:  And now it is using the Gmail tool. AI is using my Gmail tool to be able to find stuff right inside of my emails.
+[63:33] Speaker 3:  You can pretty much do anything and everything that you want just like this. You can connect any tool and get any information that you want.
+[63:44] Speaker 3:  And look at this. It's going through the whole report right now.
+[63:46] Speaker 3:  Now, honestly, it will take about 10 minutes because it has to go through three months of report. And when it finishes, right, you're going to see something like this.
+[63:54] Speaker 3:  I ran this sometime back. You're going to see something like this.
+[63:58] Speaker 3:  I literally ran this sometime back. You can see this 9 hours ago so that we don't have to waste time here.
+[64:04] Speaker 3:  It went through tools@growthschool.io from September. It did a lot of research and realized I have spent 7,29,000 INR, $2,000, and 84 euros over 21 tools.
+[64:18] Speaker 3:  Every single month, we are paying 4 lakh rupees plus $2,000, which comes to almost 6 lakh rupees right there. And these are all the tools I have been paying over the course of time.
+[64:32] Speaker 3:  In you can see all the tools that I'm paying are right here. It went through my emails, guys, three months of emails to give me a super extensive report like this.
+[64:45] Speaker 3:  Now, let let me tell you, the moment I saw this, I got an idea. Wait, I got this report, but this is very hard for me to talk to the team.
+[64:56] Speaker 3:  I want this report in a sheet. I want this report in the sheet.
+[65:01] Speaker 3:  I want what this tool does also because it says periscope. I have no idea what it does, right?
+[65:06] Speaker 3:  I don't know who is using it. So I want an explanation of the tool.
+[65:10] Speaker 3:  I also want a link to unsubscribe. And I want all this data on a Google sheet or a sheet inside of Claude.
+[65:18] Speaker 3:  How do I do that? Well, I told you we are not just talking about level two, guys.
+[65:23] Speaker 3:  We're also talking about an AI being able to deliver the work for you. So for that, what I'm going to do is you see this.
+[65:32] Speaker 3:  I have this report and everything, right? I could literally write a prompt.
+[65:36] Speaker 3:  Okay, right here. You know what?
+[65:38] Speaker 3:  Claude basically has something called as artifacts. Can you see this?
+[65:42] Speaker 3:  It has something called as artifacts. And Claude can literally create documents, slides, can design for you, can build sheets for you, can build data dashboards for you, can build whiteboards for you.
+[65:54] Speaker 3:  It has all these capabilities. So I'm going to use the skill capability.
+[65:59] Speaker 3:  And all I have to say to use the artifact, which is the Google Sheet artifact or Claude Sheet artifact, I can simply say, "Hey, I really like the work that you have done for the last 3 months. Could you do the same work for the last 12 months?
+[66:16] Speaker 3:  Go through all my emails, find all the subscriptions that my team has been paying for, and put all that information very neatly inside of a Claude sheet. I want the name of the tool, the description of the tool, how much money have we paid for the tool, and a link to unsubscribe or cancel that tool as well.
+[66:37] Speaker 3:  I want all of this put in a neat sheet format or any other information that you think is possible of all the tools that we have been paying for the last 12 months. Once this is done, let me know.
+[66:52] Speaker 3:  That's it, guys. I just said I want all of this presented on a sheet.
+[66:57] Speaker 3:  I don't have to copy paste anything. I'm just telling AI to do this hard work for me.
+[67:02] Speaker 3:  And you know what will do? What will it do?
+[67:04] Speaker 3:  It will go into 12 months of emails right now. Go through every single invoice.
+[67:10] Speaker 3:  Hunt that information on what are the subscriptions that we are paying for and will put all of that inside of a sheet. In fact, like I said, I did this yesterday.
+[67:21] Speaker 3:  I did this about, you know, 9 hours back when I was preparing for the session. And look at this.
+[67:25] Speaker 3:  It worked for 30 minutes, guys. It worked for 30 minutes.
+[67:29] Speaker 3:  Did all this work for me. Okay.
+[67:32] Speaker 3:  And build this. Can you see this?
+[67:34] Speaker 3:  It built this Claude sheet for me, which is the subscription audit of last 12 months. As I click on it and if I expand this sidebar, look at this, guys.
+[67:47] Speaker 3:  This is a sheet that Claude ended up building. Let me make it full screen.
+[67:51] Speaker 3:  This is a sheet that Claude ended up building just for me. The name of the tools, what it does, the price, and where to cancel.
+[68:01] Speaker 3:  And it also gave me a verdict. Should I keep it?
+[68:04] Speaker 3:  Should I review it? Should I cancel it?
+[68:06] Speaker 3:  Should I fix the payment or it has already stopped? It has given me a verdict.
+[68:10] Speaker 3:  It has given me why. It has given me status.
+[68:13] Speaker 3:  It has given me what is the last charged invoice. Something was charged back in December.
+[68:18] Speaker 3:  Something was charged back in November. And how much are we spending money as well?
+[68:23] Speaker 3:  Everything is right here. And you know what?
+[68:27] Speaker 3:  The best part is I can simply click on ask Claude here and I can ask a question something like, "Hey, can you tell me, can you quickly tell me how many of these are AI tools?" I can simply ask a question like this.
+[68:41] Speaker 3:  And you know what? Claude will start working right inside of the sheet.
+[68:45] Speaker 3:  You don't even need to know how to write formulas or anything like that. You can literally say, "Change the sheet like this.
+[68:51] Speaker 3:  Change the sheet like that." And it's going to do everything for you and it's going to tell you.
+[68:56] Speaker 3:  And I can simply click on show chat here. And because I asked this question, the answer will be visible right here.
+[69:03] Speaker 3:  Guys, are you understanding the power of this? Are you able to understand the power of this?
+[69:10] Speaker 3:  Look at this. 24 out of 46 tools are AI tools. So not only I have built a Google Sheet, I'm able to ask questions about that Google Sheet as well.
+[69:21] Speaker 3:  And also one more thing as we are because we are talking about the sheets of Claude, I can literally give a Google Sheet of mine and I can say make it into a Claude sheet. So it will make it into a Claude sheet and then you can ask all the questions about that sheet to a Claude right inside.
+[69:37] Speaker 3:  Ask it to make changes. It can do all that good stuff right here.
+[69:41] Speaker 3:  And the best part is I can quickly click on the share button and I can share it with anyone in my team and they can use it. They can collaborate as well.
+[69:53] Speaker 3:  Yes. So what did we do?
+[69:55] Speaker 3:  Isn't this just wild? We got AI to go through our Gmail.
+[70:00] Speaker 3:  I'm going to stop it right here. We got AI to go through our Gmail, find all the subscriptions that we have of the last 12 months, put it inside of a sheet, analyze, and literally tell me if I should keep it, review it, or fix payment or cancel it.
+[70:17] Speaker 3:  Look at this. It says cancel.
+[70:19] Speaker 3:  Cancel. Claude did all this work for me.
+[70:23] Speaker 3:  Something that will take me, I don't know, days maybe. This is the power of connectors.
+[70:30] Speaker 3:  Do you guys want to see one more example? Let me show you one more example.
+[70:34] Speaker 3:  Okay, I told you one of the plugins that I've installed inside is basically my stock plugins. So if you see this, I have my IND Money connected where I invest my stocks.
+[70:46] Speaker 3:  I have my Kite account connected where I invest my stocks. IND Money is where I invest for international stocks.
+[70:52] Speaker 3:  Kite account is where I invest in India stocks. Because they are both connected, I could literally write a prompt like this.
+[71:01] Speaker 3:  Hey, I want you to act like my personal, you know, financial advisor. Look into my IND Money account.
+[71:09] Speaker 3:  Look into my Kite account. Go through every single stock that I've invested in.
+[71:15] Speaker 3:  Research about them on the internet from credible sources and tell me what are the stocks that I should keep, what are the stocks that I should sell, and what are the stocks that I should buy more. Do this full thing for me and give me a super detailed report right now for me.
+[71:34] Speaker 3:  Guys, I can ask a question like this. I can basically ask a question like this.
+[71:40] Speaker 3:  Go through all my stocks. Imagine this how terrible this job is.
+[71:44] Speaker 3:  I'm terrible at personal finance. I don't know how many of you guys are.
+[71:47] Speaker 3:  I'll invest in a stock and I'll forget about it. I will read some news.
+[71:52] Speaker 3:  Let's say I will watch some YouTube podcaster. I will love the content.
+[71:56] Speaker 3:  The person will suggest me something. I will buy it.
+[71:59] Speaker 3:  And then the person will make one more video asking me to sell it. But I'll not watch that video.
+[72:03] Speaker 3:  As a result, I will lose money. I'm not an expert at it, but I still end up doing this.
+[72:08] Speaker 3:  Instead, I can have my personal finance advisor. I can simply come to Claude and ask a couple of questions like this every couple of days.
+[72:16] Speaker 3:  Analyze my portfolio and tell me what I should sell, what I should keep, what I should hold. And my AI will do all the work for me.
+[72:22] Speaker 3:  In fact, I ran this, like I said to you yesterday, right about 9 hours back. I did the same.
+[72:29] Speaker 3:  Go through all my investments. In fact, in this case, I said, uh, hash out the dollar values because I didn't want you to see the values.
+[72:36] Speaker 3:  It worked for about 10 minutes. Used IND Money, used Kite, did all these steps, read hundreds of articles on the internet.
+[72:44] Speaker 3:  And look at this. I have 134 stocks invested in.
+[72:49] Speaker 3:  And it basically analyzed all my stocks. Obviously, the market value is not something.
+[72:53] Speaker 3:  I asked it to hash it out so that you can see it. It did all this stuff for me, guys.
+[72:58] Speaker 3:  My bad. Sorry about that.
+[73:00] Speaker 3:  It did all this stuff right here for me. And look at this bottom line.
+[73:05] Speaker 3:  The backdrop is this. These are the stocks it's asking me to sell or trim.
+[73:10] Speaker 3:  I have 11% of book value of Tesla where I've made 220% profit. It's asking me to sell a little.
+[73:17] Speaker 3:  There are stocks that I've lost money. Look at this.
+[73:20] Speaker 3:  It's asking me to sell all these stocks, right? And these are the stocks which is asking me to keep.
+[73:25] Speaker 3:  All these stocks it is asking me to keep. And these are the stocks that is recommending me to buy more.
+[73:34] Speaker 3:  Isn't this wild, guys? Isn't this wild?
+[73:38] Speaker 3:  AI was able to read about 134 stocks that I've invested in. All of these go through them and literally make me recommendations.
+[73:48] Speaker 3:  And when I saw this, I got a very interesting idea. I'm going to turn this off and I'm going to tell you what that idea is.
+[73:56] Speaker 3:  When I saw this, I got a very interesting idea. I'm like, wait, I have all my IND Money stocks and, uh, Kite stocks in one place.
+[74:05] Speaker 3:  What if I ask AI to build me my personal finance dashboard? Because inside of artifacts, you see there is something called as data.
+[74:14] Speaker 3:  You know what this is? It can build dashboards for you.
+[74:19] Speaker 3:  It could build dashboards inside of Power BI and Tableau as well, by the way, and can build very data-driven dashboards for me without writing a single line of code. So I got excited and I basically asked AI to do that.
+[74:31] Speaker 3:  Well, all I have to say is something like this.
+[74:36] Speaker 3:  I can say, "Hey, look, what I want you to do is now that you have access to all my stocks, portfolio, and everything else, I want you to build a super detailed, super extensive personal finance dashboard for me. A dashboard which captures all my investments, everything in a super detailed way so that I can visually analyze every single stock with recommendations and everything around it.
+[75:02] Speaker 3:  Make this as if it was designed by the Google designer and make it super premium and build this end to end for me." I can write a prompt like this, click on the send button, and you know what?
+[75:14] Speaker 3:  It will get to work. All I have to say is build me a dashboard and it knows what it needs to do.
+[75:20] Speaker 3:  Look at this. It has already picked up the artifact, which is the data artifact, to start building the finance dashboard for me.
+[75:27] Speaker 3:  And again, it went on for about 10-15 minutes yesterday as I gave the task. But once it finished, guys, do you guys want to see the dashboard?
+[75:37] Speaker 3:  I literally said the same thing. Go through my stock investments via Kite and IND Money.
+[75:41] Speaker 3:  Build me an extensive dashboard in stunning design which looks like the Apple dashboard using Claude dashboard using Claude dashboard tool to help me understand my investments. Of course, I said blur the dollar values completely since I'll be showing this on the session.
+[75:55] Speaker 3:  Only show the percentages clearly. It ran for, I think, about 15 minutes.
+[76:01] Speaker 3:  And guys, if you like what you will see, you're going to draw hearts so that my team can know that you're absolutely loving it. Here is the dashboard it ended up building, folks.
+[76:13] Speaker 3:  Check this out. I'm going to make it full screen.
+[76:17] Speaker 3:  I said make it like it was designed by a Google designer. Of course, you can see it has blurred all these values because I asked it to blur all the value.
+[76:25] Speaker 3:  How much profit am I in? How much return have I got in total?
+[76:29] Speaker 3:  And look at this. What is my investment in India stocks, US stocks, mutual funds, and cash?
+[76:34] Speaker 3:  I barely have cash with me. Where it sits, how is it run?
+[76:41] Speaker 3:  What am I really expected to do? Every single stock is right here.
+[76:46] Speaker 3:  The size is the weight, color is the return. You can see where I'm making money and where I'm losing money.
+[76:51] Speaker 3:  Very few cases I'm losing money. So my AI is doing a good job in making all the recommendations.
+[76:56] Speaker 3:  How concentrated it is, how fast it adds up, what moved the return, what gave me the highest return. Tesla, Meta are the stocks that has given me the highest return.
+[77:06] Speaker 3:  The best returns, the worst returns, the sector mix, the US stock breakdown, the mutual funds breakdown, and all my holdings right here and how much portfolio. And again, I asked the value to be blurred out.
+[77:19] Speaker 3:  So it has blurred it out very, very nicely. Isn't this just wild?
+[77:27] Speaker 3:  I used a connector. Use that connector to literally build a dashboard for me, guys.
+[77:35] Speaker 3:  That is the power of using the super intelligence in the right way. And you know what?
+[77:42] Speaker 3:  Because we are not just talking about level two, we are also talking about level three. I want you to, guys, to understand how powerful this is.
+[77:50] Speaker 3:  We built a portfolio which is great, right? It can do so many things, guys.
+[77:54] Speaker 3:  For example, if I want to write a blog article, it can literally write a document and it's magical. Let me show you.
+[78:01] Speaker 3:  I can go to artifacts, click on add, and I can click on document. It can create a document for me, right?
+[78:06] Speaker 3:  I can click on this doc files. This is something that I can do as well.
+[78:10] Speaker 3:  Okay. Now I can click on show chat on the sidebar and you can see this.
+[78:16] Speaker 3:  And I can literally ask a prompt to create a document for me. For example, I could just say, "Hey, I want to write an article, a blog article on my LinkedIn and on my Twitter on this topic how becoming an AI orchestrator will increase the odds of winning for everyone out there.
+[78:35] Speaker 3:  Do an extensive research and build the whole article by doing a research on the internet with evidence on how becoming an AI orchestrator will be super useful for a working professional, for a student, for a founder, or even for someone who wants to make money online using AI by becoming an AI consultant and an AI freelancer. Do an extensive research and give me the report.
+[78:58] Speaker 3:  I could simply say something like this. And folks, I don't know if you know this.
+[79:01] Speaker 3:  If you click on this add button, right, you can have this option called as research turned on. When you turn on this research button, AI can do deep research for you.
+[79:12] Speaker 3:  Okay, something like this. And I can click on the send button.
+[79:16] Speaker 3:  You know what? AI can go through Claude in this case can go through hundreds of blog articles out there for you.
+[79:24] Speaker 3:  Literally hundreds of blog articles out there for you. Do the research and come back with a super detailed report for you.
+[79:34] Speaker 3:  It will spin up multiple AI agents on your behalf. Look at this.
+[79:38] Speaker 3:  It is going through all of this, loading the skill. The doc is right here.
+[79:43] Speaker 3:  It's loading all the content. Right now, it has started to do the research as well.
+[79:47] Speaker 3:  Look at this. It will do all the stuff all by itself.
+[79:51] Speaker 3:  You don't have to sit and wait for it. You can move on to do your next task.
+[79:55] Speaker 3:  And AI will get started to do deep research and find you all the things. Again, just to save time, I did this yesterday.
+[80:02] Speaker 3:  I said build an extensive Claude document on the topic. Here it is.
+[80:06] Speaker 3:  And you know what it did? Look at what it did in the process, guys.
+[80:10] Speaker 3:  It basically created a plan, went through 280 sources, 280 articles, guys. So it read all these articles for me on my behalf. 280 articles is what it read on my behalf.
+[80:27] Speaker 3:  It did everything. Used the consultation framework, read 65 more articles again, then read 47 articles just to fact-check them and built me this whole report in this document.
+[80:41] Speaker 3:  Just like AI, look at this. Just like AI started to build this document right now, right?
+[80:45] Speaker 3:  After it finished it, it built this whole document for me. The AI orchestrator thesis, why directing AI is the biggest leverage skill in the super intelligence era, and it built this whole document for me.
+[81:02] Speaker 3:  Isn't this wild? Now, here is something that a lot of people don't understand about these documents.
+[81:11] Speaker 3:  It's not the fact that I can just use these documents as is. There are so many things that I can do with these documents.
+[81:20] Speaker 3:  I can literally publish it. I can share it with anyone that I want.
+[81:26] Speaker 3:  I can literally share it with anyone that I want. And multiple people can work on this.
+[81:30] Speaker 3:  But you know what? I can literally collaborate with an AI.
+[81:33] Speaker 3:  What do I mean by that? Let's say I don't like this title.
+[81:36] Speaker 3:  I can literally select this title, click on this little button that you see called as comment, tap on this, and I can say, "Hey, I just don't like the title.
+[81:48] Speaker 3:  Can you come up with something better, please?"
+[81:54] Speaker 3:  That's it, guys. I gave a comment just like I gave it to a human.
+[81:58] Speaker 3:  Click on the send button and that's it. AI will start working.
+[82:01] Speaker 3:  Let's say I'll go through this TLDR. Let's say I have a problem with this.
+[82:04] Speaker 3:  I select this TLDR and I'll be like, "I think the TLDR is way too long. I think you should, uh, shorten it out for me."
+[82:14] Speaker 3:  I can keep adding comments like this. And you know what?
+[82:17] Speaker 3:  AI will go through each one of these comments and start working. I can say, uh, I just went, I just went through the executive summary right now.
+[82:30] Speaker 3:  Can you make it into pointers for me instead of a big paragraph? Guys, I'm just giving comments to AI.
+[82:39] Speaker 3:  And look at this. Now the look at this.
+[82:41] Speaker 3:  AI just rebuilt the title. Don't compete with super intelligence orchestrate.
+[82:45] Speaker 3:  And it just rebuilt the title and still working on me. And it just is doing the work for me.
+[82:51] Speaker 3:  Are you able to understand what we're doing? I'm using AI like my teammate right now.
+[82:56] Speaker 3:  I'm telling it feedback. I'm asking to do this, do that, and it's literally doing the work for me just like you would tag a human being.
+[83:05] Speaker 3:  I'm literally tagging an AI to do things. Look at this.
+[83:08] Speaker 3:  I wanted it to be like pointers. It has converted that into pointers for me.
+[83:12] Speaker 3:  I wanted the executive summary like pointers. It is still working on it.
+[83:15] Speaker 3:  It has not done it yet, but I'm sure it will do it very, very soon as well. Look at this.
+[83:20] Speaker 3:  The TLDR has been converted into little pointers. I can literally work with AI to make this document better.
+[83:32] Speaker 3:  Do you want to see one more insane trick? Do you want to see one more insane trick?
+[83:38] Speaker 3:  Guys, here's the thing. As I was going through this LinkedIn, uh, going through this blog article, right, I realized it sounds like AI.
+[83:47] Speaker 3:  How many of you feel when something is written by an AI, it literally sounds like an AI? And I don't want because I'm going to post this inside of my LinkedIn and Twitter.
+[83:56] Speaker 3:  I don't want it to sound like AI. I want it to sound like a human.
+[84:01] Speaker 3:  Well, I need to teach it on how great humans write and how I don't want it to sound like an AI, but I don't know how to teach it. You see, when it came with LinkedIn, right, I could teach it how to write a LinkedIn post because I knew how to write a great LinkedIn post.
+[84:20] Speaker 3:  But I don't know how to write a great blog article, and I don't even know how to detect these AI words. It's going to be very complicated.
+[84:30] Speaker 3:  Guess what? Skills that we learned how to create can't only be created, but can also be imported.
+[84:38] Speaker 3:  For example, there is this incredible platform called a Skill Hunter. Of course, again, guys, this is a paid platform.
+[84:44] Speaker 3:  It costs you about 2,000 a month. This Skill Hunter literally has 5,000 skills inside of it.
+[84:52] Speaker 3:  Look at this. It has skills for coding, automation, writing, general purpose, marketing, Claude, data, design, and everything.
+[85:00] Speaker 3:  So, 5,000 different skills created by experts in the world. Even if I don't have that skill, I can import this skill created by someone else and get my AI to work like an expert.
+[85:14] Speaker 3:  If you don't have the skill, you hire someone, right? In the same way, instead of hiring someone, you're basically importing a skill.
+[85:22] Speaker 3:  And for that, you can go to a platform like Skill Hunter, which literally have 5,000, uh, uh, you know, skills right inside of it. What do I want to do here?
+[85:33] Speaker 3:  Well, what I want to do here is to humanize these blog article. The blog article is very AI-like.
+[85:41] Speaker 3:  I don't want it to be AI-like. So I can I don't know how to do it.
+[85:44] Speaker 3:  So I can come to the Skill Hunter, right? I can just say humanize.
+[85:50] Speaker 3:  Maybe someone created a skill which can humanize it. And as I search on humanize, look at this.
+[85:55] Speaker 3:  There are a bunch of skills that are created which can humanize. Unslop commit, unslop humanize right here.
+[86:03] Speaker 3:  What do I do? Well, I just click on it and I click on show prompt.
+[86:07] Speaker 3:  You can see this. We are inside of Skill Hunter.
+[86:10] Speaker 3:  I can simply click on show prompt. And you know what?
+[86:12] Speaker 3:  It's going to show me a super technical prompt. Look at this.
+[86:15] Speaker 3:  It gave me a super technical prompt. I'm going to simply copy it.
+[86:18] Speaker 3:  I don't need to know how to do it. I don't need I don't need to understand what it is.
+[86:22] Speaker 3:  I simply come here and I just paste what Skill Hunter gave me and I can simply go inside and tell, "Hey, I went through the blog article. It sounds like it is written by AI and I want you to humanize it.
+[86:36] Speaker 3:  And for you to be able to humanize it, I've given you access to a skill and instructions to install the skill above. Install that skill.
+[86:45] Speaker 3:  Use that humanized skill to rewrite the whole blog article like a human instead of an AI so that every time someone reads it, they should not be able to say that it was written by AI. That's a task that I want you to do end to end.
+[87:02] Speaker 3:  There you go, guys. That's it.
+[87:04] Speaker 3:  I just copied the install prompt, install, uh, the skill installation prompt from Skill Hunter, pasted it right inside of this, and I said, "Rewrite this into a human style." And you know what?
+[87:17] Speaker 3:  It's going to get inside of it. Rework, build the whole thing, and rewrite the whole article for me using the skill that we have installed.
+[87:30] Speaker 3:  I did this yesterday. You can look at this.
+[87:33] Speaker 3:  It went through all of it. It took 27 different steps right inside of it.
+[87:38] Speaker 3:  And look at this. It built an article.
+[87:40] Speaker 3:  It changed the voice, the bold ribbons, the rhetorical tells, the headings, the em dashes, what it did not change, things to check. It did all this work and rebuilt this whole blog in a way it was written like a human.
+[87:56] Speaker 3:  Look at this. You can clearly see the difference.
+[87:58] Speaker 3:  How it is written neatly, cleanly, no fancy words, no fancy stuff, and the whole report is right here in a humanized way. The reason why I talk about prompt library and tools like Skill Hunter is for you to realize that for you to get unfair advantages, you have a lot of plugins/tools that you can use to get an unfair advantage.
+[88:23] Speaker 3:  So, I'm trying to go beyond just talking about Claude. Yes.
+[88:30] Speaker 3:  Yes. Now that we have this blog article, should we take it to the next level?
+[88:35] Speaker 3:  What if I convert this blog article into slides? Wouldn't that be awesome?
+[88:40] Speaker 3:  Let's do that very quickly. Okay, I can click on the share button, copy the private link, go to a new Claude window, paste the link of the blog article that we humanized just now, and I can say, "Hey, could you quickly go through this article that we have written and convert this into a 10-slide presentation so that I can present this as a new workshop tomorrow?
+[89:05] Speaker 3:  Make sure it is super detailed, data-driven, and looks absolutely stunning." That's it, guys.
+[89:12] Speaker 3:  Like I told you, Claude artifacts has the ability to build slides as well. So, if I just say make it into slides, it will automatically use the artifacts and it will automatically use the slide option.
+[89:27] Speaker 3:  Or I could simply, instead of saying this, I could simply go inside of artifacts, click on the add button, click on slides, come here. There's something called as design system that I will quickly talk about.
+[89:40] Speaker 3:  Come here and paste it inside of the slides. You know what?
+[89:44] Speaker 3:  AI will get working. AI will get working and start building the presentation just for you guys.
+[89:52] Speaker 3:  You can see this. It has already started the work.
+[89:54] Speaker 3:  You can see the cursor of AI right now. It will go through the article, understand what is in there, and literally build this into an incredible presentation.
+[90:05] Speaker 3:  Now again, right, just to save time, I did this some time back and you can literally see this. Let let it quickly load.
+[90:12] Speaker 3:  I literally gave the article and I said, "Hey, can you convert this into a presentation?" And folks, look at the presentation it just created.
+[90:21] Speaker 3:  The last job description, becoming, uh, becoming an AI orchestrator. Look at how beautiful this presentation is.
+[90:32] Speaker 3:  All done end to end by Claude.
+[90:37] Speaker 3:  The document, the research, and now the presentation. Folks, how many of you guys are thinking web this prom this this presentation is great?
+[90:48] Speaker 3:  But you know what? I work for Microsoft, I work for Google, I work for TCS, I work for this company, and my presentations are supposed to be in my own brand language.
+[90:59] Speaker 3:  It has to be like my company's presentation, not like someone else's presentation. How many of you guys have this question and you want me to solve that problem for you so that you can build presentation inside of Claude exactly in your own brand company style?
+[91:15] Speaker 3:  Exactly like in your own company style. You can literally do that.
+[91:20] Speaker 3:  It's not just that you can build presentation inside of Claude, guys. You can literally build presentations in your own company style.
+[91:29] Speaker 3:  And for that, you have to build something called as a design system. You can teach Claude how people inside of your company design.
+[91:37] Speaker 3:  How do you do that? Well, you click on this add button and you see something called as design system.
+[91:44] Speaker 3:  You can literally teach Claude to design like any company that you want. In this case, I have Cred, Door Dash, Lodha, Multi, Outskill, a bunch of them, Paper Boat, a bunch of them, right?
+[91:53] Speaker 3:  You can create your own. You can click on new design system and you say using Claude.
+[92:02] Speaker 3:  Once I come inside of this, I can just say, "Hey, for you to be able to build a kickass design system for my company, the company that I want you to build a design system for is called as Outskill and the website is outskill.com. I want you to go through the website, go through every single page out there, go through all the information out there and understand how we design, understand the style of design and build a super extensive design system for outskill.com.
+[92:33] Speaker 3:  That's it. That's it, guys.
+[92:35] Speaker 3:  I just have to give the website URL and I have to say build a design system. You know what it will do?
+[92:40] Speaker 3:  It will go into the website, download the code, go download the images, understand how my company designs, and literally build a design system. That is what it will end up doing.
+[92:52] Speaker 3:  And you know what? I literally got this done yesterday.
+[92:57] Speaker 3:  I literally got this done yesterday. And look at this.
+[93:00] Speaker 3:  It literally built the design system for Outskill for me. The voice, the colors that we use, you don't even need to know what this is.
+[93:08] Speaker 3:  The layouts that we use, the shape, imagery, motion, states, logo. Again, you can see it built pick picked up all the colors of my company right here of Outskill.
+[93:18] Speaker 3:  The text format, how much size do we use, how we use the borders, everything, guys. It is a design system.
+[93:26] Speaker 3:  The typography, how what kind of fonts we use, the spacing, my goodness, look at the borders. It literally knows everything.
+[93:34] Speaker 3:  The icons that we use, the logos, the testimonials, the sections that it can learn from. It literally has understood everything from our website to replicate the design style.
+[93:50] Speaker 3:  Now that it knows my design style completely, I could simply go inside, select the design system. In this case, let's say Outskill Design System 2.0.
+[94:00] Speaker 3:  And I can say the same thing. I can simply say now that I selected the Outskill Design System right here by clicking on the add button, I can simply say build me a presentation like this.
+[94:12] Speaker 3:  Click on the send button. And this is what you will end up landing on, guys.
+[94:18] Speaker 3:  This is what is the presentation that it ended up building in the Outskill brand style. How cool is this?
+[94:29] Speaker 3:  Look at this.
+[94:32] Speaker 3:  I don't know why it is not changing. Okay, let me do this.
+[94:39] Speaker 3:  Look at this executive summary. Look at these presentations, guys.
+[94:45] Speaker 3:  All designed in the Outskill brand style. The same presentation that we created before for orchestrator now designed end to end in the branding of Outskill.
+[95:00] Speaker 3:  How cool is this? In fact, obviously the presentation that you're seeing right now is also designed end to end by Claude.
+[95:11] Speaker 3:  So you not only can build presentations, you can literally build presentations exactly in your own branding. And one other thing that I wanted to show you which is very cool according to me is the fact that you can literally build whiteboards as well.
+[95:26] Speaker 3:  If you go to Claude, if you go to artifacts, you can build something called as whiteboard. Now, you might not see this yet, right?
+[95:34] Speaker 3:  Because it's again an early feature. But if I go to a whiteboard and click on show chat, give the same document that I gave to PDF, and I can say build this to me into a whiteboard.
+[95:45] Speaker 3:  And you know what? It can do a incredible job.
+[95:48] Speaker 3:  I can just give the blog article and I can say build this into me a whiteboard. And I did that yesterday.
+[95:54] Speaker 3:  So I can show it to you. And look at this.
+[95:56] Speaker 3:  I gave the blog article and I said build this into a fun Claude whiteboard. That's it.
+[96:02] Speaker 3:  And it built me this whiteboard, guys. Let it load.
+[96:06] Speaker 3:  Give it a second. Look at this.
+[96:07] Speaker 3:  It built me the whole whiteboard for me. How cool is this?
+[96:15] Speaker 3:  I can zoom in. I can zoom out.
+[96:18] Speaker 3:  It's like a proper whiteboard that it has built for me inside of Claude. I don't know if you guys use tools like Miro and all that or XC draw or stuff like that.
+[96:29] Speaker 3:  Whiteboards are a very interesting way to learn new things. I'll give you a very interesting idea.
+[96:34] Speaker 3:  If you're taking notes using Whisper Flow, you pull all those notes, give it to Claude, and say convert the workshop notes into a whiteboard. You will see how everything that we learned today could be mapped together into a beautiful whiteboard which will help you practice everything.
+[96:51] Speaker 3:  That's a very cool idea, right? So guys, it's very very powerful when you're able to get AI deliver tasks for you.
+[96:59] Speaker 3:  And that is what we literally did. That is what we literally did right now, folks.
+[97:04] Speaker 3:  We got our AI or our LLM to deliver tasks for us by building presentations, by building slides, by building, uh, you know, whiteboards, by building everything around it, and getting AI to do the task end to end. Of course, by now you also know LLM can build things for you because you saw we built a dashboard as well.
+[97:25] Speaker 3:  In the same way, you can build websites as well. And here's one very quick one as we get into it, right?
+[97:30] Speaker 3:  When it comes to website, you can go to claude.ai. And when you are building things like websites, what I will recommend you to do is instead of staying in chat, I will recommend you guys to go to Claude Code.
+[97:43] Speaker 3:  This is an option which will allow you allow the best version of Claude to be the programmer or the software engineer for you. And you don't need to be a software engineer to be able to use it.
+[97:56] Speaker 3:  You just have to explain what you want and it will build. For example, you remember I had my, uh, like I downloaded my, you can see this.
+[98:07] Speaker 3:  This is my LinkedIn profile basically. Sorry, my resume basically.
+[98:11] Speaker 3:  I downloaded my resume. I can simply download my resume again.
+[98:16] Speaker 3:  Okay. Drag it right inside of, uh, you know, Claude Code.
+[98:20] Speaker 3:  You can see we are on Claude Code right now. And of course, I can add a design system as well.
+[98:25] Speaker 3:  I could literally say now that it has my resume, hey, uh, you have access to my resume right now. I want you to use my resume and convert that information into a stunning website for me in the Outskill design system style.
+[98:41] Speaker 3:  This is going to be a personal website for me. So make sure it is kickass.
+[98:45] Speaker 3:  I'm not going to overcomplicate the prompt right now. I'm going to keep it simple.
+[98:49] Speaker 3:  That's it, guys. I gave my LinkedIn profile.
+[98:51] Speaker 3:  I just said use the Outskill design system because I wanted the website to be in the Outskill design style. And I just said build me a kickass website.
+[98:58] Speaker 3:  And you know what? Again, something that I did yesterday.
+[99:02] Speaker 3:  I literally said that make this personal website in Outskill design system 2.0 style. Make it awesome.
+[99:07] Speaker 3:  That's all I said. I didn't want to complicate it.
+[99:09] Speaker 3:  And you know what? It worked for a bunch of time.
+[99:12] Speaker 3:  And this is the website that it ended up building, guys. Just from a LinkedIn PDF, just from a resume.
+[99:20] Speaker 3:  Look at the website that it ended up building. A nice little graph.
+[99:25] Speaker 3:  What I have done, two layoffs that have happened with me. Why?
+[99:29] Speaker 3:  What was my story line was 15 years of growth work because I've been working for the last 15 years. I have 15 years of work.
+[99:37] Speaker 3:  Everything is right here into a beautiful website and all the companies that I've invested in. Look at that.
+[99:46] Speaker 3:  As an angel investor, everything, all the awards I got, all the skills that I have, everything has been built into a incredible website for me. And you know what?
+[99:56] Speaker 3:  Just to play with it, because I had the Cred design system as well, I asked it to build me a website using the Cred design system. I wanted to show you the power of a design system.
+[100:07] Speaker 3:  When we teach AI to design like someone, you probably, guys, if you guys are from India, you might have heard of Cred. If you guys are out of India, Cred is the company that is run by that was run by Kunal Shah, who today is the CEO of WhatsApp, right?
+[100:22] Speaker 3:  And I taught the Cred design system as well. It's a fintech app.
+[100:25] Speaker 3:  And look at this, guys. It built me this website in the Cred style.
+[100:31] Speaker 3:  Isn't this so awesome? Isn't this so awesome?
+[100:35] Speaker 3:  Drop in a heart if you think this is awesome so that my team knows it. The same information, the same resume has been converted into a website in the Cred design system.
+[100:51] Speaker 3:  That's it. It's so beautiful.
+[100:52] Speaker 3:  Anyways, the reason why I wanted to tap into all of these things and give you context is because I truly believe, I truly believe that you need to have the ability to build. Everybody needs to be a builder.
+[101:04] Speaker 3:  So we built a dashboard and now we learned how to build a simple website. Of course, you can build apps, mobile apps, desktop apps, and everything around it.
+[101:13] Speaker 3:  But that would mean going into that for 10 more hours, which we don't have time for, but that is level four. And finally, guys, the level for all the people who stuck around and learned so far.
+[101:26] Speaker 3:  How can you delegate your task completely to your LLM so that it can do things automatically? We have learned so many things.
+[101:37] Speaker 3:  By the way, based on everything that we have learned so far, how has the session gone from a scale of 1 to 10? I would love for our team to kind of pick this information as you drop it in the chat.
+[101:51] Speaker 3:  We I have invested hours of time to make sure we give you incredible value for the two and a half hours that you are willing to spend with us. And I hope you guys are really enjoying.
+[102:03] Speaker 3:  I hope you guys learned a ton of things. I can I really hope you're able to use all this information to get out there.
+[102:12] Speaker 3:  Now, let's take it to the next level. If you guys have rated 8, 9, 10, let's make it into a 100.
+[102:21] Speaker 3:  I'm going to teach you how to build an automated AI employee right now. Are you guys ready for this?
+[102:29] Speaker 3:  And for you to learn how to build an automated AI employee, what we're going to do is very, very cool. Okay, we are going to take the example of something that a lot of you people would love to enjoy and learn, and that is what if we build an AI employee that will wake up at 9:00 in the morning every single day, look through the internet, see your resume, and find five very cool jobs that you should consider applying for that has opened up in the
+[103:06] Speaker 3:  last 12 last 24 hours. Find you the five jobs that opened up in the last 24 hours based on your resume. Once it identifies these five jobs, it researches about each one of the job, researches about the founder, researches about the company, finds the email ID of the decision makers inside of that company, writes a cold email, personalizes your resume for that job description, and sends an email automatically from your Gmail by doing all the research end to end.
+[103:41] Speaker 3:  So it will find five jobs for you. It will research about each one of the role.
+[103:45] Speaker 3:  It will rewrite your resume. It will rewrite your cover letter.
+[103:49] Speaker 3:  It will find the email ID of the person who is a decision maker. Research about the company, write the cold email, and send the email automatically if you want to.
+[104:01] Speaker 3:  And it will do every single day at 9:00 in the morning. How many of you guys want to learn how to make this happen?
+[104:11] Speaker 3:  How many of you guys want to learn how to make this happen, guys?
+[104:19] Speaker 3:  We are learning how to become an orchestrator. I taught you the beginner and intermediate stuff so far so that you can understand how things work.
+[104:29] Speaker 3:  Time to get into some magic. Now, for this, I'm not going to be using the Claude web app.
+[104:36] Speaker 3:  For this, I'm going to be using the Claude desktop app. Okay.
+[104:39] Speaker 3:  So, I'm going to go open my Claude desktop app because that is way more powerful, guys. The Claude desktop app is way, way more powerful.
+[104:50] Speaker 3:  Okay, I quickly opened the Claude desktop app. You can see this right on my screen.
+[104:54] Speaker 3:  And instead of using Claude chat, I usually prefer using Claude Code for something like this. But of course, you can use Claude chat as well.
+[105:03] Speaker 3:  It doesn't matter. Anything advanced, I prefer using Claude Code.
+[105:06] Speaker 3:  I go inside of Claude Code. And you know what?
+[105:10] Speaker 3:  In plugins, if you see this, I've installed a plugin called as Indeed. You all know what Indeed is.
+[105:17] Speaker 3:  Indeed is a job search platform. So, I've connected my Indeed account as a plugin inside of my Claude, and I'm going to use Indeed to find the jobs for me.
+[105:27] Speaker 3:  So, what I'm going to do, I'm going to go back to Claude Code. You remember I downloaded my resume.
+[105:34] Speaker 3:  So, I'm going to pull that resume. Open Claude Code.
+[105:38] Speaker 3:  Looks like my agent is asking access to my Zomato account. Okay, there you go.
+[105:43] Speaker 3:  I've dropped my resume right inside of Claude Code. Okay, now that I've dropped it, I can simply ask a question.
+[105:52] Speaker 3:  Hey, what I want you to do is act like my expert career advisor. I want you to go through my resume to understand who I'm and what I do and what kind of jobs that I could fit really well in.
+[106:03] Speaker 3:  And once you understand that, I want you to use Indeed plugin that I've connected to you to find me five relevant jobs that I could consider applying that has gone live in the last 24 hours. Now, here is one thing that I want you to remember.
+[106:20] Speaker 3:  Forget about just the resume, right? I'll tell you what kind of jobs I want to do.
+[106:24] Speaker 3:  I'm an AI orchestrator. I'm a hands-on AI guy, but I don't know how to code.
+[106:29] Speaker 3:  So, I'm looking for roles where I can use my AI skills to add value to the company, but it should be possible to do that without writing code using hands. Of course, I can wipe code.
+[106:40] Speaker 3:  That's not a problem. So, find me jobs exactly like that.
+[106:44] Speaker 3:  And also, I'm looking for jobs in the US. Uh, so find me jobs in the US which will pay me at least a minimum of $250,000 per year.
+[106:55] Speaker 3:  That is the five roles that I want you to look for. If not 24 hours, you can go up to 72 hours.
+[107:01] Speaker 3:  Please do this task end to end for me. That's it, guys.
+[107:06] Speaker 3:  That is it. I gave my resume.
+[107:10] Speaker 3:  I asked it to use the Indeed plugin to go inside of it and find me all the information that there is.
+[107:21] Speaker 3:  And you know what? AI got to help.
+[107:23] Speaker 3:  AI got the work. And you can see this.
+[107:25] Speaker 3:  It's using job. It's using Indeed to find jobs.
+[107:28] Speaker 3:  It's literally going through all of them and it's going to find me a bunch of roles right here. Okay.
+[107:35] Speaker 3:  Now, looks like it has hit a rate limit because I've been using it quite a lot. But yesterday I ran this.
+[107:41] Speaker 3:  Yesterday I ran this to save time. And here is what it came up with.
+[107:46] Speaker 3:  I said, "Go through Indeed. Find me the same thing."
+[107:48] Speaker 3:  It ran for about 10 minutes if I'm not wrong and found me these 10 roles, guys. GTM operations AI manager DocuSign agent deployment strategist conduct AI AI adoption and enablement lead Ralph Lauren head of AI transformations and a bunch of other roles right here.
+[108:08] Speaker 3:  You can see this. It went through Indeed, went through my resume and found the top five roles.
+[108:13] Speaker 3:  But this is not it. I want to be able to write cold emails to all these guys.
+[108:20] Speaker 3:  Find their email IDs, research, write my cover letter. How do I do that?
+[108:24] Speaker 3:  Listen to the prompt that I'm going to use. I come here and I use a new prompt.
+[108:30] Speaker 3:  All right. Now that I have the top five roles that you think I should consider applying, what I want you to do right now is I want you to spin up five different AI agents or five different mini employees for me.
+[108:46] Speaker 3:  Spin up five different AI employees or AI agents for me. And each of the AI employee is tasked with the following thing.
+[108:54] Speaker 3:  You have to give each of the AI employee that you open up or the AI agent each one of those role. Focus on the first three of them.
+[109:02] Speaker 3:  Let's say the first one you're giving the first role. Now it knows the company.
+[109:06] Speaker 3:  It knows the job description. The things that the agent is supposed to do, each one of the agent is supposed to do is to take care of operations for one role end to end.
+[109:16] Speaker 3:  The things that I want it to do is number one, research about the company. Number two, find the top decision makers for this specific role in the company.
+[109:27] Speaker 3:  Who could be the manager? Who could be the hiring person?
+[109:29] Speaker 3:  Figure out. Number three, use Apollo the connector using compose.io instant.
+[109:36] Speaker 3:  Use Apollo to find the email IDs of those decision makers. I want at least three decision makers.
+[109:44] Speaker 3:  Once you have found all these three information, I want you to write a stunning cold email requesting them that I'm considering applying for the job to the decision maker. And also based on the job description, rewrite my resume and write a cover letter.
+[110:00] Speaker 3:  Make sure you don't sound like AI. Save this as save them as PDFs as well.
+[110:07] Speaker 3:  Use my Gmail connector. Create a draft inside of my Gmail and save the cold email for me.
+[110:14] Speaker 3:  It should have the cold email that is written. It should have the attachment of the cover letter.
+[110:18] Speaker 3:  It should have the attachment of the resume that you have personalized based on the job description, the subject line, and also the email ID of the person that you found. I want all of these things to be done end to end for the top three roles.
+[110:34] Speaker 3:  And for each one of the role, assign one AI agent or one AI employee so that it doesn't get confused. Only create drafts in my email.
+[110:44] Speaker 3:  Don't send the email. Obviously, guys, I don't want you to end up sending an email right now.
+[110:49] Speaker 3:  But that's it. I'm again the whole process of doing this is this.
+[110:53] Speaker 3:  But here's the beauty, right, of Claude Code. The beauty of Claude Code is that you I can literally ask AI to make three different AI agents, guys.
+[111:04] Speaker 3:  I can literally ask AI to make three different AI agents. And you can look at this on the sidebar.
+[111:10] Speaker 3:  You're able to see that's using all this information to pull that off. And very soon you will see it will launch multiple AI agents as well.
+[111:20] Speaker 3:  So it's trying to figure out which tool to use, how, where, and everything around it. It has created a task list.
+[111:27] Speaker 3:  Then it will launch one agent per role, review each agent's output, and then conform the three Gmail drafts. It will do everything end to end.
+[111:38] Speaker 3:  And now I know you must be wondering, but how will it do every single day? I'll get to that.
+[111:42] Speaker 3:  Have patience. I'll get to that.
+[111:44] Speaker 3:  But now I'm in the process of teaching my mini employee how to do a work for me. And that is what it is doing.
+[111:52] Speaker 3:  It's figuring out if it has access to Gmail. It's figuring out if it has access to this tool called as Apollo.
+[111:58] Speaker 3:  Apollo is this tool using which it can find email IDs of people. It's a connector.
+[112:02] Speaker 3:  It's figuring out it can use PDF to create resume and all or not. And that's what it's pulling off.
+[112:08] Speaker 3:  It's figuring out the process right now. Once it figures out the process, what it will end up doing is it will launch multiple agents.
+[112:18] Speaker 3:  Look at this. It says running subagent right now.
+[112:25] Speaker 3:  It will basically run multiple subagents. It has not started the task yet.
+[112:31] Speaker 3:  Okay. It will run three agents for all the three roles at this point of time.
+[112:36] Speaker 3:  And look at this. It has started the plan right now.
+[112:38] Speaker 3:  It has not launched agents. It will literally launch three different agents right now, guys, parallelly.
+[112:44] Speaker 3:  And look at that, folks. The first agent has already kicked in.
+[112:49] Speaker 3:  I'm not doing any of it. It is re is researching, writing the prompt, and doing everything all by itself.
+[112:56] Speaker 3:  I'm not doing anything. It's going to be running subagents right now, which is mini employees for each of the task.
+[113:03] Speaker 3:  And look at this. DocuSign application pack is the agent name.
+[113:08] Speaker 3:  Conduct AI application pack is agent name number two.
+[113:14] Speaker 3:  And it's going to run one more subagent as well for the third role. My bad.
+[113:22] Speaker 3:  Right. And once it does all of this, it will look at this, guys.
+[113:27] Speaker 3:  Three background tasks are running. Can you see this right here?
+[113:31] Speaker 3:  DocuSign application pack, Conduct AI application pack, and Ralph Lauren application pack. That means it is literally running three different AI employees right now.
+[113:41] Speaker 3:  And I can literally see what it's doing. If I tap on this, you can see it is working on this job of, uh, DocuSign role.
+[113:49] Speaker 3:  That is the job of this employee. Conduct AI is working on the Conduct AI role.
+[113:53] Speaker 3:  Ralph Lauren is working on Ralph Lauren. And something also failed, but I'm sure it's going to figure out itself.
+[113:57] Speaker 3:  I don't have to break my head. Now, let it do its job.
+[114:01] Speaker 3:  Let it do its job. It's going to take some time.
+[114:04] Speaker 3:  Uh, it's going to take about 5 to 10 minutes. And then I'm going to teach you how we can automate it as well.
+[114:10] Speaker 3:  But as it is doing this, I don't want to waste time, and I want to teach you more. As it is doing this, I want to teach you more.
+[114:17] Speaker 3:  How many of you guys, while I taught you how you can run three different AI agents parallelly, how many of you guys want multiple different AI models to work together for you to get a work done for you? For example, in this case, right, I'm just getting Claude to do all the work for me.
+[114:36] Speaker 3:  What if I tell you I can get ChatGPT, Gemini, Claude, Kimi K3.1, or any AI model to compete with each other and get a work done for me? Well, you see, you have to realize as it is doing the work, right?
+[114:54] Speaker 3:  I wanted to tell you this. You have to realize there's a platform called as Open Router.
+[114:58] Speaker 3:  This is Open Router. Okay.
+[114:59] Speaker 3:  There are 472 AI models in the world. 472, guys. And what are we doing?
+[115:07] Speaker 3:  We are thinking about AI is ChatGPT, Clon, and everything else. So, a best AI orchestrator has the ability to use the right AI models.
+[115:16] Speaker 3:  But how the hell would you use these 472 AI models? Well, like I told you, we are in Open Router right now.
+[115:23] Speaker 3:  I could just add 500 of credits inside of Open Router. And once I've added it, I can use a platform like Multi.
+[115:31] Speaker 3:  Multi can connect to Open Router. As a result, you can use all the 400 AI models all at once.
+[115:38] Speaker 3:  And Multi basically is a one-time fee that you have to pay for this tool. And once you do that, you can basically connect your Open Router to be able to get the most out of all the AI models out there.
+[115:50] Speaker 3:  Now, guys, as Claude is doing the task, do you guys want to see how I use multiple AI models to get stuff done? Drop in a heart.
+[116:01] Speaker 3:  My team can see that, uh, you guys are excited to learn this. Incredible.
+[116:08] Speaker 3:  Guys, the reason why I keep asking people to drop in heart is so that we can take this feedback and we know what people like, what people don't like so that going forward we can do better stuff. So, your reactions are usually data inputs that we take to make our sessions better, right?
+[116:24] Speaker 3:  We measure all of these things. Awesome.
+[116:28] Speaker 3:  Any which ways, as Claude Code is doing the hard work for me here, let me show you the power of Multi. Once you have taken Open Router, added like 500 of credits, once you have subscription of Multi, once you sign in, this is how it looks like.
+[116:42] Speaker 3:  You see, it has something called as chat. It has something called as playground.
+[116:47] Speaker 3:  It has something called as compare where you can compare multiple AI models. For example, let's say I come to compare and I say explain a hard idea in a simple way.
+[116:55] Speaker 3:  Obviously, I'm just giving up an example. I'm just making stuff up right now, right?
+[117:00] Speaker 3:  Simple prompt. I can literally select, guys, which AI models do I want to use where I can compare among each one of them.
+[117:09] Speaker 3:  I have access to all the 800 A 400 AI models right here. Let's say I'm doing this for research.
+[117:14] Speaker 3:  I can select this and I can select all these AI models right here. I can select any AI model that I want and compare results of them.
+[117:22] Speaker 3:  I can select up to, I don't know, some 10, 15 AI models at once and compare the same answer. In this case, I'll not do a custom combo.
+[117:30] Speaker 3:  Let's say I'll do a fast lane where I'll compare four different AI models and click on compare. And you see this, the moment I asked explain a simple idea hard, I can see four different AI models parallelly giving me the answer.
+[117:45] Speaker 3:  Instead of going to four different tools, I went through four different AI models and gave me the answer. Now, let's say I don't know which one I like.
+[117:54] Speaker 3:  I'm confused. I can literally ask Multi, help me choose.
+[117:58] Speaker 3:  And you know what? Multi will deploy one more AI model to go through all the answers and it'll tell you which is the best model.
+[118:05] Speaker 3:  And you can see it says keep Gemini. It says keep Gemini and continue.
+[118:11] Speaker 3:  I can click on keep Gemini and continue. And you know what?
+[118:14] Speaker 3:  Multi is going to pull the answer, keep the Gemini one, and so that I can continue to make the chat. So if I don't know which AI model to use out of 470 AI models, I can literally ask Multi to tell me which AI model to use.
+[118:29] Speaker 3:  It's going to do the job and everything. Now, here's one thing that I love about Multi.
+[118:33] Speaker 3:  Okay, it has something called a second opinion. Let's say you came up with an answer and you're still not sure.
+[118:38] Speaker 3:  You want to get a second opinion. I can simply click on the second opinion button and Multi will send this answer to a bunch of other AI models.
+[118:47] Speaker 3:  Go through this answer and it will give you second opinion on this answer so that you can never go wrong. Isn't this just wild?
+[118:59] Speaker 3:  In the same way, it also has something called as council. You know what council is?
+[119:04] Speaker 3:  Let's say I I have this question. Buy a home now or rent or invest the difference.
+[119:11] Speaker 3:  I don't know what I should do and I want multiple AIs to debate among themselves and tell me the answer. It's called as council.
+[119:19] Speaker 3:  So a team of AI models will sit together for you and debate with each other to tell you the final verdict. Let's say I will go with highest quality in this case.
+[119:30] Speaker 3:  Click on the send. Guys, I'm giving you basic ideas, right?
+[119:34] Speaker 3:  Buy a home or rent or invest. But you obviously use this for important tasks where you cannot go wrong.
+[119:40] Speaker 3:  I can't show those examples. So what did I say?
+[119:43] Speaker 3:  I got I got Claude GPT, Grok, and Gemini to debate among each other on if I should buy a home now, rent, or invest differently. So all four of them will come up with their answers, debate with each other, and give me a final verdict based on what each of these big people think about what I should do.
+[120:09] Speaker 3:  It's like having the smartest minds available for you 24/7 debating for you.
+[120:19] Speaker 3:  Isn't that absolutely nuts? Isn't that absolutely insane?
+[120:24] Speaker 3:  Isn't that absolutely nuts? Look at that.
+[120:26] Speaker 3:  All the four answers have come. I can click on convene the judge.
+[120:29] Speaker 3:  And you know what the judge will do? The judge will look at all the conversations that each of these AI models had with each other.
+[120:37] Speaker 3:  It will convene all the reports that have come in. And once it has done, it will basically give me the verdict.
+[120:46] Speaker 3:  Guys, I know you lot of you people might be thinking what the hell is even happening while people are thinking about using one AI model. Here we are getting multiple AI models to debate with each other.
+[121:01] Speaker 3:  How insane is that? Look at that.
+[121:03] Speaker 3:  It says the panel decision is clear. I'll click on the see panel decision.
+[121:06] Speaker 3:  Look at this, guys. The judge weighs every voice, the consensus, the contradictions, the partial coverage, the unique insights, the blind spots, everything that was done, and then reveal the final verdict.
+[121:20] Speaker 3:  When I click on the reveal the final verdict, here is the final verdict that the council has given me. The whole final verdict is right here.
+[121:31] Speaker 3:  And you know what? I can just continue talking to the council right here.
+[121:37] Speaker 3:  And it's also telling me how much value of reasoning did each of these models give me. And it costed me $0.2 to do this task.
+[121:50] Speaker 3:  That is, my friends, the power of Multi. And as we are talking about that, guess what just happened in the background, folks?
+[122:01] Speaker 3:  AI just wrapped up the whole work for us. Look at this.
+[122:05] Speaker 3:  I started three parallel agents, one for each of the role. They're running parallelly and it did all this work for me.
+[122:11] Speaker 3:  And look at this. It has done it.
+[122:12] Speaker 3:  The Gmail draft, the opening line, the contacts, the files, the credits. It says everything is done right here.
+[122:19] Speaker 3:  It said it found all these contacts of people, found their email IDs, created everything for me, and the drafts are here as well. You can see this.
+[122:28] Speaker 3:  I can click on one button. Let this is opening my Gmail right now.
+[122:35] Speaker 3:  Let's see if it has created the draft or not.
+[122:40] Speaker 3:  Folks, look at that. Let me just go to the drafts right away.
+[122:44] Speaker 3:  Look at this, guys. It has created all the drafts for me for all the three roles.
+[122:51] Speaker 3:  Isn't this just insane? For example, for the Ralph Lauren, found the email ID of the right person, wrote the subject line, wrote the email ID, and here is the personalized resume as well that it created just for that specific role and also created a cover letter all automated and it has created all these three drafts for me right here.
+[123:20] Speaker 3:  Guys, if you think this is mind-blowing, you know what you need to do. We basically got our AI to find the job roles, research about them, find email IDs of those people using this plugin.
+[123:35] Speaker 3:  Guys, by the way, if you guys are wondering, this is a tool that I use. It's called Apollo.io.
+[123:39] Speaker 3:  I use the free version of this tool and I connected that to Claude and that is how it found the email IDs of those people. Use the Gmail connector, recreated the resume, recreated the cover letter, and basically created the draft for me inside of my Gmail because I didn't want that email to be sent.
+[123:59] Speaker 3:  I could have said just send those emails as well and it could have. But I told you it needs to work as an automation.
+[124:07] Speaker 3:  I told you that it needs to work as an automation. I promised you that every single day 9:00 in the morning it will wake up and this and it will do it end to end for me.
+[124:17] Speaker 3:  How will I make that happen? Well, now that I've gone through this process, I can simply type /schedule.
+[124:26] Speaker 3:  In fact, /schedule is gone. I don't need to do it.
+[124:28] Speaker 3:  I can just say, "Hey, now that you've learned the whole process of finding the top jobs that have gone live in the last 24 hours based on my resume, based on the requirements that I have, and once you find the top three, everything that you need to do by spinning up multiple AI agents and whatnot, I want you to convert the whole thing into a schedule. I want you to do this every single day at 9:00 in the morning.
+[124:57] Speaker 3:  You wake up at 9:00 in the morning. Use Indeed.
+[125:01] Speaker 3:  Find the top three jobs that I should consider applying based on my resume, based on my requirements. Once you find it, spin up these three AI agents to do the research, find their email IDs, uh, rewrite my resume, rewrite my cover letter, come up with a great email ID, come up with a great cold email, find the email ID of the right person using Apollo, create the draft and save it on my Gmail.
+[125:25] Speaker 3:  And once you have done all of this, also ping me on my Slack that you have basically done all the drafts and I can review it so that when I wake up, I can literally review it and send the emails that I want to. That is the schedule that I want you to create.
+[125:42] Speaker 3:  And make sure you test this workflow end to end as well and let me know once everything is done. Guys, that's it.
+[125:50] Speaker 3:  I basically said make it into a schedule. So Claude has something called as schedule tasks.
+[125:57] Speaker 3:  The moment as I make it into schedule, right, you will be able to see scheduled tasks. You'll be able to see a bunch of scheduled tasks that I'm running, right?
+[126:08] Speaker 3:  In the same way, you will be able to see a scheduled task right here where it will basically run this task for me end to end. And folks, let it run.
+[126:22] Speaker 3:  Let it create the schedule right now. And, uh, it's going to take about 5 minutes.
+[126:27] Speaker 3:  I'm going to quickly show you once the schedule is done. But I wanted to give you a download and I I want to show you how the schedule looks like also and everything around it so you can see how it works and everything around.
+[126:38] Speaker 3:  But that is what level five is all about. But as it is scheduling the task, I wanted to take a couple of minutes to share a very powerful story with you guys.
+[126:49] Speaker 3:  As it is scheduling the task, I can see it right here. Folks, you know I recently visited San Francisco.
+[126:58] Speaker 3:  SF is something that I visit every six months. But the trip that I had, you know, a few months back literally changed me completely.
+[127:06] Speaker 3:  And I wanted to genuinely share the learnings I've had so that you can make use of all those learnings as our AI is doing the job of scheduling the task. You see, every time I visit SF because of the content following that I have, because of followership that I have and whatnot, I have access to something very interesting.
+[127:25] Speaker 3:  I run an AI company. I run multiple AI companies and I also create content, right?
+[127:28] Speaker 3:  I get a chance to meet some incredible AI founders. I met people like Arvind Srinivas, who's a founder of Perplexity, founder of Notion, founder of Emergent, founder of Whisperflow, and whatnot.
+[127:39] Speaker 3:  And not just not just that I met these founders, I also shot videos. A few of them are live inside of my YouTube channel.
+[127:46] Speaker 3:  Not just the founder of these AI companies, but I also got chance to meet AI leaders at the top labs. For example, uh, I got a chance to meet Alex Wong sometime back who heads Meta AI, Adam Moseri who runs Meta or who runs Instagram, Alex Himmel who runs Meta Glasses or everything wearables.
+[128:05] Speaker 3:  And I also got to see Mark Zuckerberg up close. And not just at Meta, right?
+[128:09] Speaker 3:  I also went to Google. I met Logan.
+[128:12] Speaker 3:  I met Josh who runs head of Google Gemini. I met Demis Hassabis last time around who is a Nobel laureate, right?
+[128:20] Speaker 3:  Who heads Google DeepMind. Not just that, in this trip I ended up meeting Sam Altman.
+[128:25] Speaker 3:  In fact, I did a podcast. You could see that inside of my YouTube.
+[128:28] Speaker 3:  I I went into the OpenAI office, spent a lot of time walking around. I met Tibo.
+[128:33] Speaker 3:  Tibo, he's the head of ChatGPT. And to all these people, right, I had an incredible time to ask some very important questions.
+[128:42] Speaker 3:  Guys, access like this is probably available to, I don't know, 20 people in the world. I was the first person that I know of who OpenAI allowed me to go inside of their office, walk around, and shoot a video, get access to Sam, get access to Ribo, and things like that.
+[129:01] Speaker 3:  Of course, very few people in the world have access to it. I have this unfair advantage of having access to the labs and the founders of these companies.
+[129:08] Speaker 3:  So, I end up asking them very important questions on your behalf. And I realized one thing.
+[129:15] Speaker 3:  High quality AI education has always been expensive. And this era, we want AI orchestrators to be built end to end.
+[129:25] Speaker 3:  We are living in an era of AI orchestrator and our programs are very expensive. So, I was like we have to do everything possible to make our education very affordable.
+[129:33] Speaker 3:  And that's exactly that's exactly why I do these sessions for free so that every single person, irrespective they have money or not, if they have intent to learn, they can learn. And guys, can you be honest if you guys have attended workshops before?
+[129:50] Speaker 3:  Have you attended a more valuable workshop ever before? Paid or free doesn't matter.
+[129:56] Speaker 3:  Have you ever attended a more valuable workshop? That is what we do.
+[130:01] Speaker 3:  That is what we do. We give 100% because we value your time.
+[130:07] Speaker 3:  And that is what I learned, guys. The biggest skill in the age of AI is the ability to learn.
+[130:14] Speaker 3:  That is the biggest skill. And that is why I continue to teach today.
+[130:18] Speaker 3:  That is why I continue to teach today in spite of the fact that I run this company. In spite of the fact that I probably don't need to teach.
+[130:28] Speaker 3:  I have a 400 people company. I continue to teach today because I believe I can add a lot of value to people as I teach.
+[130:41] Speaker 3:  And folks, here's the thing. I need you to understand this very, very clearly and that is you have already seen how powerful Claude is.
+[130:53] Speaker 3:  You have already seen how powerful Claude is. I truly believe you should go beyond of one tool.
+[130:58] Speaker 3:  And that is exactly why that is exactly why we recommend use so many tools.
+[131:08] Speaker 3:  We I want you to go through multiple tools. This is exactly why we do that.
+[131:12] Speaker 3:  You see, the thing that you need to understand is what you learned in the last 2 and a half hours today usually takes months for people to accomplish. Literally months.
+[131:23] Speaker 3:  But just knowing this information and giving up is not good enough, guys. I will strongly recommend you to continue to continue to learn.
+[131:32] Speaker 3:  Claude is just the beginning. What I taught you is the foundations of orchestrator.
+[131:36] Speaker 3:  The power of AI. If you truly become an AI orchestrator, you will truly get an absolute unfair advantage no matter who you are.
+[131:43] Speaker 3:  You could be a working professional, you could be a student, you could be a founder. And we want you guys to get an unfair advantage because we have seen people getting insane unfair advantages of people who were part of our program.
+[131:56] Speaker 3:  Do you guys want to see some stories? I'm pretty sure this will this will motivate you to continue to learn and give you 100% because AI today gives you an unfair advantage.
+[132:07] Speaker 3:  These are people just like you guys. These are people honestly just like you.
+[132:12] Speaker 3:  Someone like Pavni who was uh who didn't have a job who was in San Diego in the US and was looking for a job was navigating job search and whatnot came to us learned her way around AI learned her general skills and her orchestrator skills guess what she built a AI job search tool and a interview preparation workflow got six different interviews three different offers in 22 days landed a full-time job in Amazon and on top of that took this workflow she got her job great
+[132:44] Speaker 3:  she went into Amazon L6 role very high paying role she took this and you know what she did she started to sell this workflow to people by the time we spoke she had sold it to five different customers already and three of them landed jobs. What I'm trying to tell you is AI is not just for you to help you improve your job. You can use these skills to be able to become an AI freelancer and an AI consultant as well, which is super valuable.
+[133:09] Speaker 3:  Or someone like Angela who's from Philippines, right? Again, was stuck in her career.
+[133:14] Speaker 3:  She was not able to move. She was not able to land the roles that she wanted to.
+[133:18] Speaker 3:  Use AI, learned AI workflows, learned automations from us. And you know what she did?
+[133:23] Speaker 3:  She used those workflows inside of her job, told her CEO what she was capable of. Her CEO made her the face of the venture fund from scratch.
+[133:34] Speaker 3:  She became the face of a venture front because of the things that he showed to her CEO. And now she ships automations, agents, and solves the business problems.
+[133:44] Speaker 3:  And she's growing faster than ever. Or someone like Vidya.
+[133:48] Speaker 3:  Vidya's story is absolutely insane. She is a non-technical person, learned AI from us, started a company, and sold that company for $1.4 million.
+[133:58] Speaker 3:  That's 14 crore rupees in one year. Learned AI, built a company, and also sold the company in a year.
+[134:07] Speaker 3:  Or someone like a Faisal Rehman who who was in a job has never coded built a company called as hey finance.ai using Claude code now has got a investment offer of $500,000 which he declined it saying that we are living in an era of AI I don't need investment I can run this business and I can build this business on my own I don't want investors to come and sit on my head half a million dollars of investment 5 crore investment he rejected for a company that
+[134:35] Speaker 3:  he built using Claude code and this person has never coded in his life. I want these stories to inspire you because these are people just like you guys who have big aspirations, big ambitions, learned AI but implemented. That is the most important fact.
+[134:52] Speaker 3:  They implemented. They gave their 100% and the outcomes are happening.
+[134:56] Speaker 3:  Someone like Parimala who learned AI from us continues to have a full-time job and now does consulting where she charges $5,000 per consulting gigs. Someone like Push who moved from a doctor to being an AI consultant.
+[135:10] Speaker 3:  Someone like Ganesh again from no client, no company to starting a business and getting her getting his clients. Some like someone like Saiba who built an AI solution in 14 days.
+[135:19] Speaker 3:  Someone like Max who used AI to build information which helped him to raise $100,000 in investment. So there are stories of working professionals.
+[135:29] Speaker 3:  There are stories of there are stories of founders. There are stories of freelancers and consultants.
+[135:34] Speaker 3:  Everybody is getting incredible value. You have seen what an AI professional can do.
+[135:42] Speaker 3:  You saw a glimpse in the demo session that we did today on how powerful AI could be in the last 2 and a half hours. How many of you guys want us to help you to become a truly AI first professional and truly become an AI orchestrator?
+[135:59] Speaker 3:  Drop a heart if that is you. And as you're dropping heart if that is you, let me show you something that happened in the backend.
+[136:08] Speaker 3:  Now that we asked it to continue to make it into schedule, it worked on the whole task and created this schedule called as daily job hunt. Guys, this is the daily job hunt.
+[136:18] Speaker 3:  It literally created a schedule which is doing that task end to end for us right now. Every single day at 9:00 in the morning, it will get started without me being bothered about it.
+[136:33] Speaker 3:  And that is how I automated the task as well. I wanted to quickly show you that as well so that you get a sense.
+[136:40] Speaker 3:  That's it. And honestly, you guys are going to get access to all the prompts and everything just in a while.
+[136:47] Speaker 3:  Okay, just in a while. But for people who are on this call, how many of you guys want us to teach you?
+[136:54] Speaker 3:  Go deeper into things. You enjoyed the last 2 and half hours, 2 and a half hours of free session that we did for you.
+[137:00] Speaker 3:  Think of it like a demo. How many of you guys want to continue to learn like this from us, from the best teachers out there so that you can truly become an AI orchestrator?
+[137:10] Speaker 3:  For all of those people, for all of those people, I'm super excited to introduce you to the AI orchestrator program. A program designed to keep you ahead in the super intelligence era.
+[137:23] Speaker 3:  For the next one year, you don't need any coding experience. This is a program that will help you truly to become an AI orchestrator.
+[137:32] Speaker 3:  If you are interested to know more about this program, you can stay on the call because today we are going to give a very special prize to each and every one of you who are going to take action quickly. And let me tell you one thing very clearly.
+[137:47] Speaker 3:  The price that you will see today is something that will make you feel how the hell are these guys even pulling that off. It's going to cost you less than going out on a weekend per month.
+[137:59] Speaker 3:  That is how inexpensive or affordable that we wanted to make this program. But obviously we are doing the special flash offer today inside of this session only.
+[138:11] Speaker 3:  And if you guys are interested, if you guys want to join, if you want to get the special price for this program, you can stay back on the call. We're going to give you the details all of it right now in the next 10, 15 minutes.
+[138:23] Speaker 3:  But let me be very honest and let me be very clear. If that is not you, if you are one of those people who are like web, I'm not interested.
+[138:32] Speaker 3:  I don't even care if this program is exempt from GST because of course we have a partnership with NSDC, National Skill Development of India and Skill India. As a result, the government of India has exempted this program from GST.
+[138:45] Speaker 3:  You don't even pay GST on this. Just imagine that.
+[138:49] Speaker 3:  And you also get a certificate from NSDC as generalist orchestrator as you finish the program from Skill India and National Skill Development Corporation of India, which is the government of India. You could be someone who will be like web.
+[139:03] Speaker 3:  I'm not interested in this. I was here just for the free session.
+[139:06] Speaker 3:  I got enough value. Thank you so much.
+[139:09] Speaker 3:  If you're not interested in this program, if you're not interested in what I'm going to talk about, if you're not interested even in the fact that we're going to give a very special price, I will recommend you happily drop off from the call. Happily drop off from the call because I've taught everything that I want to.
+[139:25] Speaker 3:  In fact, you can stay back for the next couple of next 5 minutes. My team is going to pull all the notes and all the resources and share that in the chat if you would like.
+[139:33] Speaker 3:  You can stay back for the next 5 minutes as my team is preparing. And once you get that, you can drop off from the call as well.
+[139:39] Speaker 3:  Or in fact, we will try emailing you the details as well. So make sure you check your spam promotions tab as well.
+[139:45] Speaker 3:  In the next 24 hours, we will email you all the resources and everything as well. If you're not interested, I don't want to waste a single minute of your time because on our landing page, you must have read it.
+[139:56] Speaker 3:  We truly value your time. When we are teaching, we are focused on teaching.
+[140:01] Speaker 3:  Once the teaching is done, we take your permission to talk about a program. Once we take your permission, we give you the option to drop off from the call because here I will not be teaching anything any further.
+[140:13] Speaker 3:  I've done everything to make sure I don't waste anybody's one minute time. For resources and everything, we're going to try emailing you as well.
+[140:20] Speaker 3:  If you don't want to wait for the email, you can wait the call for the next 5, 6 minutes. My team will put everything together and share it here as well.
+[140:27] Speaker 3:  I've given you all the options because you know what? It hurts a lot, guys.
+[140:31] Speaker 3:  When a few people go out there and say we did everything or the whole session was a sales pitch. It really hurts us because we give try giving so much value.
+[140:40] Speaker 3:  Yet there are unreasonable humans in this world who say things like that which really hurts us. That's why we be upfront unlike everybody else.
+[140:49] Speaker 3:  We're going to talk about a program. If you guys are interested, stay on the call.
+[140:53] Speaker 3:  If you guys are not interested, feel free to drop off from the call. We totally understand it's not for everyone.
+[140:59] Speaker 3:  Not everybody has the motivation to, uh, you know, go into a program, continue to make the learning, whatever. You might have your reasons.
+[141:07] Speaker 3:  Okay. I saw about, uh, I I'm assuming a lot of people must have dropped off from the call right now.
+[141:12] Speaker 3:  Whoever is not interested, can I take this as an approval from everyone on the call that I can talk about a paid program right now in front of you guys? Drop a approved in the chat or you can give me a thumbs up or a heart in the chat as well.
+[141:33] Speaker 3:  I don't want to waste any time of anyone.
+[141:39] Speaker 3:  Incredible. Incredible.
+[141:41] Speaker 3:  Folks, like I told you, like I told you, I'm super excited to introduce you to the AI generalist orchestrator program. You're going to get a very special price.
+[141:52] Speaker 3:  Trust me, for people who are trusting us and staying back, you guys are going to thank yourself. That is what we have done today and you will see that very, very soon.
+[141:59] Speaker 3:  With that being said, who is this program for? I'm going to make it very quick.
+[142:02] Speaker 3:  Okay, this program is for people who are working professionals. If you're a working professional or if you are a founder or a business owner, if you are a freelancer or a consultant, right, or anyone who is keen.
+[142:19] Speaker 3:  Second, I don't know what just happened.
+[142:24] Speaker 3:  Okay. Uh, if you're a freelancer or a creator as well who wants to create content, who wants to get into AI consulting and things like that, or if you are a student who just got into their job or want to switch their careers, it's perfect for no matter who you are.
+[142:39] Speaker 3:  And the best part about this program is you don't need to be a technical person. It doesn't matter if you know how to write code or you don't know how to write code.
+[142:46] Speaker 3:  If your job revolves around a computer, you can do this program. So if you are fitting into one of these buckets, you can stay back on the call.
+[142:55] Speaker 3:  But folks, this program is unlike anything that you have ever seen. We built this program to be the most affordable program possible with the highest quality of education possible.
+[143:07] Speaker 3:  We are doing so much you will very soon realize this is a change that happened after the US trip. Like I said, the AI orchestrator program has 12 different parts to it.
+[143:19] Speaker 3:  12. Not one, not two.
+[143:21] Speaker 3:  It's unlike anything that you have seen. Okay.
+[143:23] Speaker 3:  The part number one, it starts with the 7-day live AI orchestrator boot camp. 7-day live AI orchestrator boot camp. What is that?
+[143:33] Speaker 3:  Well, in these seven days, you will spend almost 50 hours in live sessions with us where we'll teach you everything that will take you a good 9 months to learn in just 7 days. Guys, the biggest unfair advantage that you can get in this AI era is to be able to learn things well before everybody else.
+[143:56] Speaker 3:  How many of you guys agree with that? Your unfair advantage is your knowledge.
+[144:00] Speaker 3:  Everybody is going to learn everything in 2 years. If you know that 2 years before, that's when you get an unfair advantage.
+[144:06] Speaker 3:  And we want to give you that unfair advantage starting with the 7-day AI orchestrator boot camp. What you learn in these seven days.
+[144:13] Speaker 3:  Well, we're going to go deep into everything that you saw today, guys. It starts with day zero, which happens on a Sunday.
+[144:19] Speaker 3:  We will onboard you, get ready for your build, get you all your softwares and everything installed on day zero, which is on a Sunday. On day one, which is going to be on a Monday, you can see the timings on IST and EST as well because people from all over the world attend this orchestrator program.
+[144:35] Speaker 3:  You learn the AI basics and the AI toolkit. Now, what is the AI basics and the AI toolkit?
+[144:41] Speaker 3:  You learn your way around context engineering, prompt engineering, how playground works, how can you get top P value, top K value, and everything around it. And on top of that, we take you through to build your own AI toolkit.
+[144:55] Speaker 3:  We're going to expose you to 15 different AI tools. Right tool for the right task.
+[145:02] Speaker 3:  Just knowing one tool, two tool is not enough according to me. Knowing the right AI tool for the right problem statement.
+[145:08] Speaker 3:  What tool do you use for data analysis? What tool do you use for content?
+[145:11] Speaker 3:  What tool do you use for the specific job that you have? Is what we will teach you right inside of building your AI toolkit.
+[145:18] Speaker 3:  You'll literally learn 15 different AI tools right here. On day two, we go deep into advanced skills, connectors, and something called as plugins.
+[145:28] Speaker 3:  Today, we taught you how to create a skill. Today, we touch base on a connector.
+[145:32] Speaker 3:  What we will teach you here is how can you build advanced skills where three or four different skills are connected to each other which will flow in like a process. Step number one is skill number one.
+[145:44] Speaker 3:  Step number two is skill number two. Step number three is skill number three.
+[145:46] Speaker 3:  Step number four is skill number four. It can go in a sequence.
+[145:49] Speaker 3:  That is called as advanced skill making. Next is connectors.
+[145:52] Speaker 3:  I already showed you how to connect and ask questions. What else is there?
+[145:55] Speaker 3:  Well, what if you want to automate something where a cloud connector doesn't exist? You need to create your own connector.
+[146:04] Speaker 3:  And you can create your own connector without writing a single line of code. And that is what you will learn here.
+[146:10] Speaker 3:  How can you use skills and connectors together to do some incredible stuff? And finally, we teach you something called as plugins.
+[146:17] Speaker 3:  What is a plugin? A plugin is a package of a bunch of skills and a bunch of connectors together which will work in symphony.
+[146:27] Speaker 3:  And you will learn how to build these plugins. And you do all of this without writing a single line of code.
+[146:35] Speaker 3:  Skills, connectors, and plugins. Guys, let me make it very clear.
+[146:38] Speaker 3:  We will not be teaching you only Claude here. We'll go into Gemini.
+[146:42] Speaker 3:  We will go into Chat GPT. We'll go into Grock.
+[146:44] Speaker 3:  We'll teach you the most powerful things across the board. Okay, that is what will happen on day two.
+[146:50] Speaker 3:  On day three, now that you learned AI basics and AI toolkit, skills, connectors, plugins, and advanced level, we teach you how to build AI workflows. Today, we built a very simple AI workflow to apply for jobs.
+[147:04] Speaker 3:  We want you to give the ability to automate 80% of your work. Up to 80% of the work depends on who you are.
+[147:11] Speaker 3:  The work that you don't enjoy doing, get an AI to do it and you become the CEO of that. For that, you need to learn how to build workflows.
+[147:18] Speaker 3:  Workflow for data, workflow for presentations, workflow for reporting, workflows for anything that you want to make. We're going to teach you the foundations of how to build AI workflows.
+[147:28] Speaker 3:  How can you use AI basics, AI toolkit, skills, connectors, plugins all together to automate your life? That's what is happening on day three.
+[147:36] Speaker 3:  On an IST level, it's 7:00 p.m. to 10:00 p.m. On an EST level, it's 9:30 a.m. to 1:00 p.m.
+[147:42] Speaker 3:  That's not it, guys. On day four, we go deep into image, video, and audio.
+[147:47] Speaker 3:  For you to become a very good AI orchestrator, you need to get your hands around image, video, and audio as well. It is important.
+[147:54] Speaker 3:  How do you do that? Well, we teach you how to use these incredible tools like Google Flow, like Higgsfields of the world, like CapCuts of the world, like Sunos of the world to build incredible audio, video, images, and everything around it so that you can truly go multimodal.
+[148:11] Speaker 3:  On day five, we teach you how to build your own voice agents and vibe coding. What is that?
+[148:17] Speaker 3:  We're going to learn how to build an agent which can make phone calls on your behalf and can take phone calls for you on your behalf which can automate calling for you. You will literally build a product end to end, a web app end to end, a single line of code.
+[148:37] Speaker 3:  That is day five, guys, where you learn voice vibe coding and building your own voice AI agents. On day six, which is going to be a Saturday, and it's going to be a full day.
+[148:46] Speaker 3:  You can see a Saturday is going to be 10:00 a.m. to 7:00 p.m. It's going to be a full dedicated day where I'll come back.
+[148:53] Speaker 3:  All the five days will be done by different mentors. They're top notch.
+[148:56] Speaker 3:  You don't have to worry about it. On day six, I come back and I teach you how to build an advanced AI employee.
+[149:03] Speaker 3:  Today, I taught you how to build a mini AI employee. Here, you're going to learn how to build an advanced AI employee.
+[149:08] Speaker 3:  You know what you're going to learn? I'm going to teach you how to build an AI employee that I have for myself.
+[149:13] Speaker 3:  Again, I go back to the same example of LinkedIn, but you'll see the power of this. This AI employee will wake up every single day at 9:00 in the morning.
+[149:21] Speaker 3:  Go do research on the internet. Go look at all the meetings that I've attended and see what all I have spoken in those meetings.
+[149:29] Speaker 3:  Go read all my Slack messages and emails to understand if I've spoken anything. Accumulates all this information to come up with five great content ideas that I can post inside of my LinkedIn.
+[149:40] Speaker 3:  It researches the internet. It also looks for things that I've spoken in one of those meetings because every meeting my AI attends.
+[149:47] Speaker 3:  Once this is done, it takes those five ideas, spins up five different AI employees, goes through the thousands of pieces of content that I've created in the past to rate each one of them from a scale of one to 10 on the potential of it to go viral based on my past data. Once it has identified the top three posts, what it does is it literally gives me a phone call on my phone and says, "Sir, WebHub, these are the three posts that we have decided to
+[150:15] Speaker 3:  make LinkedIn pieces of content pieces on. Could you please tell if you have any personal thoughts or ideas?" On the phone call, I'm going to tell the AI, "Hey, for this topic, I have these ideas.
+[150:26] Speaker 3:  For this topic, I have these ideas." So that I'm able to give my personal thoughts.
+[150:30] Speaker 3:  AI will give me a call on my phone live during the session and you'll see it. It will take all those thoughts.
+[150:36] Speaker 3:  Now that we have taught it how to write like me, it will write a LinkedIn post exactly in my own style and schedule the piece of content inside of my LinkedIn by dropping a message on my Slack as well saying, "This message has been scheduled this time. If you have any changes that you need to make, you have 3 hours to do it.
+[150:55] Speaker 3:  If I don't make any changes, it automatically posts it right inside of my LinkedIn." How insane do you think that is, guys?
+[151:04] Speaker 3:  If you think this is insane, drop a heart so that I know or my team knows that you guys would find a lot of value in this. You're going to learn how to build an AI employee like this and you can use this for anything that you want.
+[151:18] Speaker 3:  It's going to be super advanced. It's going to blow your mind.
+[151:21] Speaker 3:  It will put you directly in the top one person. And of course, AI automations.
+[151:24] Speaker 3:  And on day seven, we get into teaching you how you can make money using AI. Now that you learned all these skills, how can you translate those skills into becoming an AI consultant, AI freelancer?
+[151:36] Speaker 3:  What are the opportunities out there? How can you solve problems using AI orchestrator and whatnot?
+[151:41] Speaker 3:  So folks, that is how the seven days look like. What do you guys think of the seven days from a scale of 1 to 10?
+[151:49] Speaker 3:  And also in the reactions, we would love to know so that we can mine into this data and understand what you think about it. How do you think from a scale of 1 to 10?
+[151:57] Speaker 3:  How does the seven-day structure look like? Team, I hope you guys are looking at the chat and taking notes.
+[152:05] Speaker 3:  With that being said, this is this program or the seven days is relevant for everyone, technical and non-technical people as well. It doesn't matter who you are.
+[152:15] Speaker 3:  It doesn't matter if you're an engineer or not an engineer. This program is perfect for you.
+[152:20] Speaker 3:  With that being said, I'm going to ask you guys to focus a little right now on the screen because these are the dates when the seven-day thing is starting. You have two slots that you can select from.
+[152:32] Speaker 3:  You can see those two slots right on your screen. You can pick any of these.
+[152:37] Speaker 3:  And let's say if one of these slots don't work for you, you can still pick one of these slots and move to the future slot because we run a cohort every 30 days. So you can always move to a future cohort.
+[152:49] Speaker 3:  If it doesn't work, we allow one movement for free. And the timings, like a quick reminder, uh, for people, you can see that right inside of the screen.
+[152:58] Speaker 3:  Weekdays, it's going to be basically, uh, you know, uh, post-work and weekends, it's going to be full day, which is 10:00 a.m. to 7:00 p.m. Recordings to all the sessions will be available so that you will never miss a single thing.
+[153:12] Speaker 3:  Let me make that very clear. Recordings to everything is available.
+[153:16] Speaker 3:  With that being said, for whatever reason, let's say if these two dates don't work for you, what will you do? If the dates that were on the screen don't work for you, don't worry about it.
+[153:25] Speaker 3:  You can take one of the slots that you think possibly could work for you. We can move you to a future month as well to get started with your onboarding.
+[153:34] Speaker 3:  Folks, that is the seven days. But all seven days, you are just learning.
+[153:39] Speaker 3:  For you to get an unfair advantage, you need to build. You need to get hands-on.
+[153:45] Speaker 3:  So, we dedicated the next seven days into a build sprint so that everything that you learned in the first seven days, you're going to execute it in the seven-day build sprint live. End of 14 days, you literally have your proof of work ready.
+[154:02] Speaker 3:  We've thought about it, guys. We've thought about it.
+[154:04] Speaker 3:  On day one of the build sprint, you build your context. You build your AI toolkit.
+[154:08] Speaker 3:  On your day two, you build your own AI workflows with connectors and skills. On day three, you play with AI images and videos.
+[154:15] Speaker 3:  On day four, you learn how to vibe code a solution. In fact, you will vibe code a solution yourself with mentors around to solve your problems.
+[154:23] Speaker 3:  On day five, you will build your own AI employee. Okay, everything is done.
+[154:28] Speaker 3:  What happens on day six and day seven? Day six and day seven is where we do a competition.
+[154:36] Speaker 3:  People from all over the world are part of this, like I told you. How about we see who is good, who is not?
+[154:42] Speaker 3:  So, everything that you have learned over the course of the last le last 12 days, we will put you guys into a hackathon that you can participate with people all over the world together, and you'll compete to solve a problem using AI end to end. You're learning, you're building, you're competing in 14 days.
+[155:05] Speaker 3:  I can tell you one thing for most of our learners because there is always that one person learner who we can never do anything to satisfy them. So, for most of our learners, like I can say like 98, 99% of the learners who really learn, implement, and do everything around it, the level of knowledge that you get in these 14 days, if you truly focus and not give up, will take you at least 12 months ahead.
+[155:35] Speaker 3:  I can tell you that for a fact. It will literally put you in the top 1%.
+[155:39] Speaker 3:  While the whole world thinks AI is Chat GPT, they're using it like Google Search, you'll be using it like an engine to give you an unfair advantage. And that is what we are trying to do here.
+[155:50] Speaker 3:  Yes, incredible, guys. The third part of it is your personal AI roadmap.
+[155:57] Speaker 3:  Now that you've gone through 14 days, we want to give you some time for reflection. So, we get on a one-on-one call with you to direct you based on the job that you are in, based on what you're doing right now, what are the next steps that you should take so that you can continue your learning journey after the 14 days is over.
+[156:15] Speaker 3:  Now, for this roadmap to be prepared, which is going to be a one-on-one roadmap just for you, we ask you about 30 to 40 odd questions about your job, about what you want to do, what your aspirations are. We take all this information to build a personalized roadmap for you.
+[156:30] Speaker 3:  And using that personalized roadmap, someone from our team is going to get on a call and explain you the roadmap step by step so that you can continue to make your climb, continue to make your learning. Now, as you get this roadmap and a one-on-one call with one of our teammate, you might be like, "WebHub, but how will I continue learning?"
+[156:48] Speaker 3:  14 days is over, right? You continue to learn because you get access to AI Vault.
+[156:54] Speaker 3:  Guys, AI Vault has 54 plus courses completely recorded across 10 tracks, and we are adding new ones every single week. Imagine this.
+[157:05] Speaker 3:  Take this second OTT, a Netflix for AI, where you have access to all the cutting-edge AI content. And when you see the content, you'll be like, "This is insane."
+[157:15] Speaker 3:  Because a team of literally 100 people work on this content every single day. And this is an effort of the last 6 months of time.
+[157:26] Speaker 3:  Nobody can pull off what we have just done. It costs us crores of rupees to build this content library.
+[157:32] Speaker 3:  If you see the production level, it will just blow your mind. There are experts sitting reviewing content, building building the workflows, the content team sitting and building this incredible content that we have spent literally crores on building will be accessible for you.
+[157:50] Speaker 3:  These are 54 plus courses across, uh, foundations, Claude deep dive, uh, research, everyday work, build without code, automation and agents, creative career income strategy completely recorded. You have access to this for one year.
+[158:04] Speaker 3:  Each of those courses are just on point, crisp, 1 hour, 1 and a half hour piece of content, which is extremely valuable. And you get access to these hundreds hours, hundreds of hours of prerecorded content for you to be able to consume at your own pace over the course of next 12 months.
+[158:24] Speaker 3:  And here is everything that you learn, guys. As I go deep into each one of them, I will take a minute each.
+[158:31] Speaker 3:  I want you guys to do me a favor. Whichever ones that you like more, I want you to drop heart.
+[158:38] Speaker 3:  Even those people who didn't drop a heart so far, this is going to be super helpful for us because this will tell us what direction should we create more content on. Whatever you see, if you like something, if you hear something nice that feels exciting for you, drop in a heart so that our team can take all this data of reactions and see what are the buckets that we should focus more on because we are not going to stop at 54 closes.
+[159:01] Speaker 3:  We're going to continue to ship every single week. I hope we have a deal.
+[159:05] Speaker 3:  With that being said, the first one in the AI vault is the foundations where you have courses on AI stack, where you have courses on context engineering masterclass, we have courses on how to become a Chat GPT operator, Claude power user, Gemini power user, Copilot, Microsoft Copilot power user, and everything around that. It has seven plus courses already and we are adding more to this.
+[159:27] Speaker 3:  Two, the Claude deep dive track where you do Claude skills mastery, Claude mods mastery, Claude code for everyone. Even if you're not an engineer, delegate to Claude.
+[159:38] Speaker 3:  Even we are building courses on Claude Duet and everything around it. That is the second part.
+[159:42] Speaker 3:  The third one is on research and knowledge where you can do deep research lab, learn anything lab, social pulse, and of course how can you use do client work and do it faster all using AI. And then comes the AI vault of everyday work where we teach you how you can use AI to convert data into decisions.
+[160:02] Speaker 3:  How can you convert your formulas for free using Excel so that you can use AI inside of your Excel? How can you build dashboards of Power BI, Tableau, or anywhere using AI in a much more detailed way?
+[160:13] Speaker 3:  How can you autopilot your meetings so that you can get your AI to attend meetings on your behalf and take notes and how to write like a leader? That is everyday work solved using AI.
+[160:24] Speaker 3:  And then there is something called as build without code. I don't know how many of you guys really like to build solutions because it doesn't matter if you're an engineer or not an engineer.
+[160:33] Speaker 3:  Having the ability to build is a superpower and I want all of you guys to have it. We have a bunch of courses right inside of it.
+[160:40] Speaker 3:  How can you build an app using AI? A going deep dive into Cursor, Codex, Google Builder lab, and of course how can you launch your first AI product and set it up to sale even if you have never written a single line of code.
+[160:52] Speaker 3:  That is the build without code AI vault. Next comes automations and agents where we teach you how to build a bunch of automations.
+[160:59] Speaker 3:  How to build your automation engine. First AI agent, 247 assistant, uh, agent workflows.
+[161:05] Speaker 3:  We're going to go deep into Lizer, Manus, and agentic browsing and a bunch of other things as well. And finally, we go deep into creative as well.
+[161:14] Speaker 3:  How can you use how can you use AI to generate stunning images? Design without designers.
+[161:19] Speaker 3:  How can you build a full video with a prompt? How can you build your own AI twin?
+[161:24] Speaker 3:  How can you edit videos using AI? How can you build incredible sounds using AI?
+[161:28] Speaker 3:  And how can you grow on your Instagram and YouTube all using AI? And not just that, we have the career and income where using AI to get hired, building a LinkedIn authority using AI.
+[161:42] Speaker 3:  How can you do cold emailing? How can you negotiate?
+[161:44] Speaker 3:  How can you become an AI freelancer? How can you become a AI first business?
+[161:48] Speaker 3:  The roadmap towards that as well. And finally, for all the leaders out there, we also have dedicated focus on strategy, safety, and leadership where you have the AI ROI playbook, how to become an AI first leader, how do you talk about private AI, the money clarity and investment of AI inside of the org and everything around it.
+[162:07] Speaker 3:  And for all the software engineers out there, people who can code, this is just for you. We are building a specific track of AI vault for AI engineering.
+[162:16] Speaker 3:  Claude code, LLM APIs, MCPs, RAGs, fine-tuning and AI model. A a bunch of new things are coming in so that even people who can code can go deep into this.
+[162:29] Speaker 3:  This is only for the AI engineering thing is only for people who can code. Non-engineers will not understand this.
+[162:35] Speaker 3:  Let me make that very clear, folks. 54 plus courses, 200 hours of content, and you can watch it at your own pace. And this is part of the content library that you guys are getting access to.
+[162:49] Speaker 3:  Do you guys think this is going to be valuable? The whole content library that we imagined spent last 6 months building it.
+[162:57] Speaker 3:  I I can't even tell you how much money we have spent on this. You will laugh at it, right?
+[163:02] Speaker 3:  Like that's it's ridiculous amount of money that was spent to build this so that we give you guys an unfair advantage and the content production is just going to blow your mind. Yes.
+[163:13] Speaker 3:  Incredible, guys. With that being said, this is the courses, right?
+[163:17] Speaker 3:  Next, a promise. The sixth part, fifth part of it is that I told you that we work with AI companies.
+[163:23] Speaker 3:  We I work with Google, OpenAI, uh, Anthropic. Right now, we are figuring out Grok and Anthropic as well.
+[163:29] Speaker 3:  Pretty much a very large AI lab. We are working with them.
+[163:31] Speaker 3:  And because we're working with them, we have access to all the AI tools before time. While we cannot teach you the AI tools when we are on an embargo, we use this time to test, validate, and build content so that the moment the tool goes live in 48 hours, we can drop a recorded course on that.
+[163:48] Speaker 3:  That way, before even the world realizes a tool is out there, you're learning directly from us. What do you think of that?
+[163:56] Speaker 3:  Nobody, I think, I can imagine, can pull off this because we get access to most of the AI updates before the world. We're able to build this content library and keep it ready for you as the release happens.
+[164:07] Speaker 3:  So you get that unfair advantage the moment release happens. But you know what?
+[164:12] Speaker 3:  Let's say you're going through all this content, watching and whatnot, and you have doubts. What who's going to solve your problems after the 14 days are over?
+[164:20] Speaker 3:  What if I told you every single day for the next 365 days, of course, except for the national holidays, we will do a doubt clearing session. I know if your guys, if your minds are blown, there's a reason why it should be blown because I told you we are pulling off things that nobody can pull off.
+[164:40] Speaker 3:  We did this because imagine tomorrow you're on a job, you're stuck with a problem and you want AI to solve that for you and you could not figure it out. There has to be someone you should be reach out to, right?
+[164:49] Speaker 3:  You can literally join the daily AI office hours, raise your hand, ask a question, get your questions answered, get unblocked, and that is available for you for the next 365 days. This, my friends, is your unfair advantage.
+[165:03] Speaker 3:  Having someone to solve your AI problems on a call for you for the next 365 days. I hope you find it valuable because it's very hard to pull off something like this.
+[165:14] Speaker 3:  It's a commitment for one full year every single day and we are taking that. Guys, do you think this is going to be helpful and valuable?
+[165:21] Speaker 3:  Again, please give us feedback using your reaction so that we know. If you think this is this will be valuable, give me a thumbs up and a heart.
+[165:27] Speaker 3:  Uh, so that my team can take the data and understand. Okay, next is AI community on Slack.
+[165:35] Speaker 3:  Of course, guys, you get access to a community. Your network is your network, right?
+[165:41] Speaker 3:  Inside of this community, you can ask questions, get answers. You will see people all over the world right inside of this community.
+[165:48] Speaker 3:  You can ask questions, get your blocked questions answered. It's so global, you will not even believe.
+[165:53] Speaker 3:  We're going to play a video today towards the end so that you'll get a sense. Every if there's a country that has access to the internet, there's a learner who is part of uh outskill from that country and you have access to them.
+[166:06] Speaker 3:  That's a community that we are building and that is what you get access to. You'll also get access to weekly AI workshops.
+[166:13] Speaker 3:  You know what? You attend this workshop right now.
+[166:14] Speaker 3:  It's a free session, but there are a bunch of AI updates that are happening every single week and we want you guys to stay on top. So we we do every week a live workshop talking about all the AI updates of that week and new things that you should learn based on the things that released that week.
+[166:31] Speaker 3:  Let's say Jev released a few weeks back. We did a workshop with them.
+[166:34] Speaker 3:  Neon released a few weeks back. We did a workshop on them.
+[166:37] Speaker 3:  Anti-gravity got updated. We got a workshop on them.
+[166:40] Speaker 3:  Every week we look at the biggest update and create a workshop on that so you're always updated for the next one year. You don't have to pay for any workshops.
+[166:49] Speaker 3:  And not just that, not just the fact that you're going to get daily uh weekly AI workshops one every week. Of course, recordings to this will be available.
+[166:57] Speaker 3:  We send you daily AI briefs as well. Everything that happened in the world of AI, you get it as a brief.
+[167:03] Speaker 3:  You get a AI mentor as well, which is an AI mentor which is available 24/7 for you. It knows who you are.
+[167:10] Speaker 3:  It has access to all the content. It's been trained with all the information of all the content.
+[167:15] Speaker 3:  It connects to your Gmail and everything so that it knows who you are. It connects to your LinkedIn so it understands who you are and will give you personalized answers as well.
+[167:23] Speaker 3:  And we also give you access to a bunch of AI projects and playbooks so that you can continue to build so that you're continuing to build, continuing to focus on not just learning but also building. And finally, once you finish all of this towards the end of the year, we do an exam.
+[167:41] Speaker 3:  And if you clear that exam, you will literally be certified as a certified AI orchestrator by Outskill. Only for people who clear the exam, they get the certificate.
+[167:50] Speaker 3:  And you know what? Every single large company we work with, or they know us, and they know how intensive our programs are and the real value what we do.
+[167:59] Speaker 3:  This is not a random certificate. This is a certificate that you earn after finishing and clearing an exam.
+[168:05] Speaker 3:  And it's a authority of stamp that you get access to. And this, my friends, is everything that you get access to inside of the AI orchestrator program.
+[168:17] Speaker 3:  What do you guys think of that? What do you guys think of this?
+[168:21] Speaker 3:  The 7-day AI orchestrator, 7-day build sprint, uh, your personal AI roadmap, AI vault, uh, daily AI office hours, community, weekly AI workshops, daily AI brief projects, and a certified AI orchestrator certificate. Now, a lot of you people are wondering, dude, this is insane.
+[168:40] Speaker 3:  I want to join. Share the payment link and tell me what is the cost.
+[168:43] Speaker 3:  I told you we're going to give you a crazy price, right? But before we get there, I have a big surprise.
+[168:53] Speaker 3:  Before I tell you the price, I have a big surprise for you guys. Are you guys ready for this?
+[169:00] Speaker 3:  Trust me when I say this, you guys are not ready for this because I didn't even mention this. I didn't even mention about the surprise when I asked people to drop off because I wanted only those people who are very serious about learning to stick around and know about this.
+[169:16] Speaker 3:  And you guys are lucky, folks. We realized to give you guys an unfair advantage.
+[169:22] Speaker 3:  We to give you guys an absolute unfair advantage. You need access to the right AI tools.
+[169:27] Speaker 3:  So we partnered with some. We have built our own AI tools as well and we're giving you access to a ton of them for free today.
+[169:36] Speaker 3:  Everyone who joins this program today for a very special price in a limited time will get one year free access to Skill Hunter. Skill Hunter, the same tool where you can one click deploy one out of the 5,000 skills that is out there and start using inside of your Claude, ChatGPT, Grok, whatever you use.
+[169:56] Speaker 3:  And if you thought this is it, you also get one year access to Mod Serena. Mods are the ones that you saw inside of Claude on the sidebar.
+[170:04] Speaker 3:  You saw that sidebar, right? That's a mod inside of Claude code.
+[170:07] Speaker 3:  There are hundreds of mods like that which is right inside of Mod Serena. We give you access for one year for free of Mod Serena.
+[170:15] Speaker 3:  I told you we have built incredible partnership with large AI companies and we have partnered with Google for all of you people. As a result, you get Google AI Plus for one year for free when you join the program.
+[170:28] Speaker 3:  You get your notebook LM, Google Gemini, Neons of the World, Anti-Gravity of the World. It's all yours.
+[170:34] Speaker 3:  You also get the prompt library for one year. The same tool that we used to rewrite our prompts like the prompt engineer and has 10,000 prompts and you get it for free.
+[170:46] Speaker 3:  Not just that, you get access to automate IQ as well which has a ton of automations all built out one click and you can deploy them as well. And also a very special one.
+[170:56] Speaker 3:  For this one, I had to make some request to a friend of mine. I have a friend, his name is Raj Shamani.
+[171:02] Speaker 3:  A few years back, we ended up creating an incredible course on how you can build your influence by just speaking. It was a paid program then.
+[171:11] Speaker 3:  I requested Raj and I said, "In the era of AI, communication is one of the most important thing. So can we pass this course on as a bonus to all our learners?"
+[171:21] Speaker 3:  He agreed. You're getting speak to influence.
+[171:25] Speaker 3:  And guys, this course was created by Raj when he was not even big. Today, he's the biggest podcaster in the world.
+[171:31] Speaker 3:  So you have proof of this. But this was shot a few years back, I think 3 years back.
+[171:36] Speaker 3:  Uh, it was a paid program. You get it for free and you learn from authentic Raj right inside of this recorded course.
+[171:42] Speaker 3:  And on my behalf, I give you the Growth School app for free as well. So today when you join the program, you're literally getting bonus worth 70,000 if you individually buy them.
+[171:56] Speaker 3:  And this is just a bonus, guys. We wanted to honestly do something absolutely mind-blowing for everyone.
+[172:03] Speaker 3:  And I told you when I made that US trip, I wanted to do something so that every single person who is remotely serious about using AI should be able to afford our highest quality AI education in our country. So we did the partnership with the government.
+[172:20] Speaker 3:  We built this program exclusively for our country. And you know what?
+[172:25] Speaker 3:  This program, we wanted to bring the price down as much as possible so that everybody can afford it. If you individually stack each and every thing of the things that I mentioned here, and I'm not just making up the value, right?
+[172:40] Speaker 3:  If you just individually buy each and every one of them and if I just add them up, it comes to 5 lakh rupees. Obviously, it's very expensive because a lot of you people might have just bought the 7-day AI boot camp and the build sprint for 1 lakh.
+[172:53] Speaker 3:  A lot of people must have done that, right? We sell this AI vault individually for 5K a month as well.
+[172:58] Speaker 3:  A lot of people might have taken that, right? So we individually buy a lot of sell a lot of these.
+[173:03] Speaker 3:  We packed all our best things into a single package, called it the AI orchestrator program for one year. It's worth almost 5.52 lakh rupees.
+[173:11] Speaker 3:  But will you pay 5.52 lakhs? Absolutely not.
+[173:14] Speaker 3:  In fact, we launched this program globally for 1.95 lakh rupees or $2,400. This was a global launch discounted price that we did, but we wanted not even at 1.95 lakh rupees for you guys.
+[173:30] Speaker 3:  We wanted to do something super special for people who are on this workshop. But let me make one thing very clear.
+[173:38] Speaker 3:  The price that you're going to see is just going to blow your minds. And I can promise that everyone on the call who's even remotely interested should be able to afford it.
+[173:47] Speaker 3:  Most of them should be able to afford it. That is how inexpensive we have made it.
+[173:50] Speaker 3:  But the special price will be valid for 15 minutes only. Only for 15 minutes it will be valid.
+[173:58] Speaker 3:  Once the 15-minute timer is over, there'll be a link that will be shared which will be disabled and it will not be enabled again because this is a flash offer we are running. And guys, for all the people within those 15 minutes for managing to join, they're gonna get everything that I just spoke about, including the bonus for 24,000 for the whole year.
+[174:21] Speaker 3:  You're not paying 5 lakhs. You're not paying 1.95 lakh rupees.
+[174:25] Speaker 3:  You're paying 24,000. And not just that, you don't even have to pay 24,000 right now.
+[174:30] Speaker 3:  All you have to do is pay 2,000 to block your seat. That's it.
+[174:35] Speaker 3:  That's why I said all you have to do is pay 2,000. That is 1999 or if you're outside of India $100 to block your seat.
+[174:45] Speaker 3:  And once you blocked your seat by paying 2,000, you can complete your rest of the amount over the course of next 24 to 48 hours. Now, for the remaining amount, I told you the price of the program is 24,000.
+[174:57] Speaker 3:  So the remaining 22,000 for people in India or $500 for people outside of India, you can either pay the remaining amount at one shot if you guys have the capital or if you don't have the money or to pay all of it at once or it will become difficult for you. You can set up an easy EMI plan of 12 months for 2,000 a month.
+[175:22] Speaker 3:  The 24,000 price was designed in a way you it effectively for the one year thing it effectively cost you 2,000 a month. Something that you'll end up spending on a weekend.
+[175:34] Speaker 3:  And for those 2,000 per month for the next 12 months which is 24,000, either you can pay at one shot or you can pay using EMIs. We have a bunch of payment partners.
+[175:43] Speaker 3:  If you have a credit card, debit card, or whatever that is. Uh, we have a few, uh, NBFCs as well.
+[175:48] Speaker 3:  You can take any of them to block your seat. Literally, guys, 24,000 split over 12 months is 2,000 a month.
+[175:58] Speaker 3:  For that, you're getting a live session every single day. You're getting weekly workshops every single week.
+[176:04] Speaker 3:  You're getting content library of 200 hours where we add new course every single week. You're getting 14 days of live training that puts you on the top 1%.
+[176:14] Speaker 3:  Forget about everything else, right? All this content learning, you're getting bonuses worth 70,000.
+[176:19] Speaker 3:  Like I told you, we wanted to make something absolutely no-brainer for everyone to be able to afford. But obviously, if we continue to keep this offer forever, we'll go bankrupt.
+[176:29] Speaker 3:  As a result, the price is valid for the first 15 minutes only. And once the 15-minute period is over, the price will be changed to 50,000 till the end of today.
+[176:38] Speaker 3:  We're still doing a special price of 50K after the first 15 minutes is over. Once the flash sale is over, the price will.
